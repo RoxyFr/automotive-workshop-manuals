@@ -1,0 +1,28 @@
+{
+  "status": "missing",
+  "updated": "2026-12-07",
+  "id": "eng-removal",
+  "title": "Dépose et repose du moteur",
+  "summary": "Procédure de dépose et de repose de l’ensemble moteur-boîte.",
+  "todo": [
+    "Procédure de dépose/repose (ordre des opérations, points d’élingage, supports moteur).",
+    "Couples des supports moteur."
+  ],
+  "keywords": [
+    "dépose moteur",
+    "repose",
+    "support moteur",
+    "silentbloc"
+  ],
+  "related": [
+    "eng-overview",
+    "gen-safety"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Aucune source publique fiable et réutilisable n’a été trouvée pour cette rubrique. Elle reste à documenter ; rien n’a été inventé pour la remplir."
+    }
+  ]
+}

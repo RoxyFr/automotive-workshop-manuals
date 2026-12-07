@@ -1,0 +1,27 @@
+{
+  "status": "missing",
+  "updated": "2026-12-07",
+  "id": "body-locking",
+  "title": "Système de verrouillage",
+  "summary": "Serrures, barillets et verrouillage centralisé.",
+  "todo": [
+    "Dépose des serrures et barillets.",
+    "Verrouillage centralisé : composants et diagnostic."
+  ],
+  "keywords": [
+    "serrure",
+    "verrouillage centralisé",
+    "barillet",
+    "clé"
+  ],
+  "related": [
+    "body-care"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Aucune source publique fiable et réutilisable n’a été trouvée pour cette rubrique. Elle reste à documenter ; rien n’a été inventé pour la remplir."
+    }
+  ]
+}

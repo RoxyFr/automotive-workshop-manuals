@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Manuels d'atelier automobile : caractéristiques, couples de serrage, procédures et diagnostic." />
+    <meta name="theme-color" content="#0d5c6e" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Workshop Manuals</title>
+    <script>
+      // Applique le thème avant le premier rendu (évite un flash clair en mode sombre).
+      try {
+        var t = localStorage.getItem('awm.theme.v1');
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Cette application nécessite JavaScript.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

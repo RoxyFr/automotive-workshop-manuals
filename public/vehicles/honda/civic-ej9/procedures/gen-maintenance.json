@@ -1,0 +1,130 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "gen-maintenance",
+  "title": "Entretien périodique",
+  "summary": "Contrôles à effectuer par l’utilisateur et définition des conditions d’utilisation sévères.",
+  "keywords": [
+    "entretien",
+    "révision",
+    "contrôle",
+    "niveau",
+    "pression des pneus",
+    "conditions sévères",
+    "plan d’entretien",
+    "intervalle"
+  ],
+  "blocks": [
+    {
+      "type": "table",
+      "caption": "Contrôles courants",
+      "columns": [
+        "Contrôle",
+        "Fréquence"
+      ],
+      "rows": [
+        [
+          "Niveau d’huile moteur",
+          {
+            "value": "À chaque plein de carburant",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Niveau de liquide de refroidissement (vase d’expansion)",
+          {
+            "value": "À chaque plein de carburant",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Liquide de lave-glace",
+          {
+            "value": "Mensuel ; à chaque plein par mauvais temps",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Niveau d’ATF (boîte automatique)",
+          {
+            "value": "Mensuel",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Niveau de liquide de frein et d’embrayage",
+          {
+            "value": "Mensuel",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Pression et état des pneumatiques",
+          {
+            "value": "Mensuel",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Fonctionnement de l’éclairage",
+          {
+            "value": "Mensuel",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "État de la batterie et des cosses",
+          {
+            "value": "Mensuel",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Conditions d’utilisation sévères"
+    },
+    {
+      "type": "text",
+      "text": "Le manuel Honda prévoit un programme d’entretien renforcé si le véhicule est utilisé principalement dans l’une des conditions suivantes :"
+    },
+    {
+      "type": "list",
+      "items": [
+        "trajets de moins de 8 km, ou de moins de 16 km par temps de gel ;",
+        "températures supérieures à 32 °C ;",
+        "ralenti prolongé ou circulation en accordéon ;",
+        "galerie de toit chargée ou conduite en montagne ;",
+        "routes boueuses, poussiéreuses ou salées."
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "title": "Intervalles d’entretien",
+      "text": "Le plan d’entretien kilométrique européen de l’EJ9 (vidange, filtres, bougies, courroie de distribution, liquides) n’a pas été trouvé dans une source fiable. Les intervalles ne sont pas indiqués."
+    }
+  ],
+  "related": [
+    "gen-fluids",
+    "eng-lubrication",
+    "eng-timing",
+    "el-battery"
+  ],
+  "sources": [
+    "honda-om-1999"
+  ],
+  "todo": [
+    "Plan d’entretien européen (carnet d’entretien Honda EJ9).",
+    "Intervalle de remplacement de la courroie de distribution."
+  ]
+}

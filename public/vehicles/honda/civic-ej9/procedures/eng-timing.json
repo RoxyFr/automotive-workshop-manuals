@@ -1,0 +1,62 @@
+{
+  "status": "missing",
+  "updated": "2026-12-07",
+  "id": "eng-timing",
+  "title": "Distribution",
+  "summary": "Distribution par courroie et arbre à cames unique.",
+  "applies": "Moteurs D14",
+  "keywords": [
+    "courroie de distribution",
+    "distribution",
+    "calage",
+    "arbre à cames",
+    "tendeur",
+    "pompe à eau",
+    "PMH"
+  ],
+  "blocks": [
+    {
+      "type": "specs",
+      "items": [
+        {
+          "label": "Type",
+          "value": "SOHC, entraînement par courroie",
+          "confidence": "verified",
+          "source": "wiki-d-engine"
+        },
+        {
+          "label": "Ordre d’allumage",
+          "value": "1-3-4-2",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "La procédure de remplacement de la courroie, les repères de calage, la tension et l’intervalle de remplacement n’ont pas été trouvés dans une source fiable. Une erreur de calage peut détruire le moteur : aucune valeur approximative n’est donnée."
+    },
+    {
+      "type": "figure",
+      "src": "",
+      "title": "Implantation de la courroie de distribution et repères de calage",
+      "kind": "pending"
+    }
+  ],
+  "related": [
+    "eng-overview",
+    "eng-cylinder-head",
+    "eng-cooling",
+    "gen-maintenance"
+  ],
+  "sources": [
+    "wiki-d-engine",
+    "ej9ru"
+  ],
+  "todo": [
+    "Intervalle de remplacement de la courroie.",
+    "Repères de calage vilebrequin / arbre à cames.",
+    "Procédure de pose et de tension."
+  ]
+}

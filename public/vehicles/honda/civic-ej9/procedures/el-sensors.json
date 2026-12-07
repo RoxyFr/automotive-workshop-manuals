@@ -1,0 +1,124 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "el-sensors",
+  "title": "Capteurs de gestion moteur",
+  "summary": "Capteurs surveillés par l’autodiagnostic du système PGM-FI.",
+  "keywords": [
+    "capteur",
+    "sonde",
+    "MAP",
+    "TDC",
+    "CKP",
+    "CYP",
+    "ECT",
+    "IAT",
+    "TPS",
+    "lambda",
+    "sonde à oxygène",
+    "cliquetis",
+    "capteur de vitesse",
+    "IACV"
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Les capteurs ci-dessous sont ceux désignés par les codes d’autodiagnostic Honda. Leur présence et leur implantation exactes sur un D14 européen restent à confirmer."
+    },
+    {
+      "type": "table",
+      "caption": "Capteurs et actionneurs surveillés",
+      "source": "carpros-obd1",
+      "columns": [
+        "Élément",
+        "Abréviation",
+        "Code"
+      ],
+      "rows": [
+        [
+          "Sonde à oxygène chauffée",
+          "HO2S",
+          "1"
+        ],
+        [
+          "Capteur de pression absolue du collecteur",
+          "MAP",
+          "3, 5"
+        ],
+        [
+          "Capteur de position du vilebrequin",
+          "CKP",
+          "4"
+        ],
+        [
+          "Capteur de température du liquide de refroidissement",
+          "ECT",
+          "6"
+        ],
+        [
+          "Capteur de position du papillon",
+          "TPS",
+          "7"
+        ],
+        [
+          "Capteur de point mort haut",
+          "TDC",
+          "8"
+        ],
+        [
+          "Capteur de position du cylindre n° 1",
+          "CYP",
+          "9"
+        ],
+        [
+          "Capteur de température d’air d’admission",
+          "IAT",
+          "10"
+        ],
+        [
+          "Capteur de pression atmosphérique",
+          "BARO",
+          "13"
+        ],
+        [
+          "Vanne de régulation du ralenti (actionneur)",
+          "IACV",
+          "14"
+        ],
+        [
+          "Capteur de vitesse du véhicule",
+          "VSS",
+          "17"
+        ],
+        [
+          "Détecteur de charge électrique",
+          "ELD",
+          "20"
+        ],
+        [
+          "Capteur de cliquetis",
+          "KS",
+          "23"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Valeurs de contrôle (résistances, tensions) et emplacements des capteurs non documentés."
+    }
+  ],
+  "related": [
+    "diag-codes",
+    "diag-self-test",
+    "el-wiring"
+  ],
+  "sources": [
+    "carpros-obd1",
+    "danny-obd1"
+  ],
+  "todo": [
+    "Emplacement de chaque capteur sur le D14.",
+    "Valeurs de contrôle."
+  ]
+}

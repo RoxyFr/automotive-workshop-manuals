@@ -1,0 +1,28 @@
+{
+  "status": "missing",
+  "updated": "2026-12-07",
+  "id": "ch-rear-suspension",
+  "title": "Suspension arrière",
+  "summary": "Architecture et entretien de la suspension arrière.",
+  "todo": [
+    "Type de suspension arrière (à confirmer par une source fiable).",
+    "Géométrie et couples de serrage.",
+    "Vue éclatée."
+  ],
+  "keywords": [
+    "suspension arrière",
+    "amortisseur arrière",
+    "bras",
+    "ressort"
+  ],
+  "related": [
+    "ch-front-suspension"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Aucune source publique fiable et réutilisable n’a été trouvée pour cette rubrique. Elle reste à documenter ; rien n’a été inventé pour la remplir."
+    }
+  ]
+}

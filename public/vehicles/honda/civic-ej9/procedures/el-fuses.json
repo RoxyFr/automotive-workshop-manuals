@@ -1,0 +1,89 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "el-fuses",
+  "title": "Fusibles et relais",
+  "summary": "Emplacement des boîtes à fusibles et procédure de contrôle.",
+  "keywords": [
+    "fusible",
+    "boîte à fusibles",
+    "relais",
+    "pince à fusibles",
+    "calibre",
+    "ampérage"
+  ],
+  "blocks": [
+    {
+      "type": "figure",
+      "src": "illustrations/fuse-boxes.svg",
+      "title": "Emplacement des boîtes à fusibles",
+      "kind": "schematic",
+      "basedOn": "manuel du propriétaire Honda Civic 1999 (conduite à gauche)",
+      "caption": "Emplacements de la Civic 1999 US, de même génération et à conduite à gauche. À confirmer sur EJ9.",
+      "legend": [
+        {
+          "n": "1",
+          "label": "Boîte sous le tableau de bord, côté conducteur"
+        },
+        {
+          "n": "2",
+          "label": "Boîte du compartiment moteur, à côté de la batterie"
+        },
+        {
+          "n": "3",
+          "label": "Boîte ABS, compartiment moteur côté passager (si ABS)"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Contrôler et remplacer un fusible"
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Contact coupé, projecteurs et accessoires éteints."
+        },
+        {
+          "text": "Retirer le couvercle de la boîte à fusibles. Le schéma d’affectation figure sur le couvercle."
+        },
+        {
+          "text": "Contrôler les gros fusibles du compartiment moteur en regardant le filament par le dessus (dépose avec un tournevis cruciforme)."
+        },
+        {
+          "text": "Retirer les petits fusibles avec la pince rangée dans la boîte intérieure et vérifier le filament."
+        },
+        {
+          "text": "Remplacer un fusible grillé par un fusible de calibre identique ou inférieur."
+        },
+        {
+          "text": "Si le fusible neuf grille rapidement, laisser le circuit hors service et faire contrôler l’installation."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "warning",
+      "text": "Ne jamais monter un fusible de calibre supérieur : risque de dommages au faisceau et d’incendie."
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "title": "Affectation des fusibles",
+      "text": "Le tableau d’affectation et de calibre des fusibles de l’EJ9 n’a pas été trouvé dans une source fiable."
+    }
+  ],
+  "related": [
+    "el-wiring",
+    "el-starting",
+    "diag-no-start"
+  ],
+  "sources": [
+    "honda-om-1999"
+  ],
+  "todo": [
+    "Affectation et calibre de chaque fusible et relais EJ9."
+  ]
+}

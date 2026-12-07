@@ -1,0 +1,142 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "gen-fluids",
+  "title": "Liquides et capacités",
+  "summary": "Huile moteur, liquide de refroidissement, liquides de boîte, de frein, d’embrayage et de direction.",
+  "keywords": [
+    "vidange",
+    "huile",
+    "5W-30",
+    "10W-30",
+    "MTF",
+    "ATF",
+    "DOT 3",
+    "DOT 4",
+    "liquide de frein",
+    "antigel",
+    "liquide de refroidissement",
+    "carburant",
+    "réservoir",
+    "PSF",
+    "direction assistée"
+  ],
+  "blocks": [
+    {
+      "type": "table",
+      "caption": "Lubrifiants et liquides",
+      "columns": [
+        "Circuit",
+        "Produit préconisé",
+        "Capacité"
+      ],
+      "rows": [
+        [
+          "Huile moteur",
+          {
+            "value": "Huile détergente de qualité API SJ, de préférence 5W-30 ; 10W-30 admise si la température ne descend jamais sous −7 °C",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          },
+          {
+            "value": "3,6 L (avec filtre)",
+            "confidence": "unverified",
+            "source": "ej9ru",
+            "note": "auto-abc.eu : 3,3 L. Le manuel US 1999 donne 3,6 L ou 3,3 L selon le moteur D16."
+          }
+        ],
+        [
+          "Refroidissement",
+          {
+            "value": "Antigel Honda, mélange 50 % antigel / 50 % eau ; ne jamais utiliser d’antigel pur ni d’eau seule",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          },
+          {
+            "value": "Vase d’expansion : 0,4 L",
+            "confidence": "platform",
+            "source": "honda-om-1999",
+            "note": "Capacité totale EJ9 non trouvée (manuel US : 3,1 L en boîte manuelle, moteur D16)."
+          }
+        ],
+        [
+          "Boîte manuelle",
+          {
+            "value": "Honda MTF ; à défaut, huile moteur API SG/SH/SJ 10W-30 ou 10W-40 en dépannage",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          },
+          {
+            "value": "Non trouvée",
+            "confidence": "missing"
+          }
+        ],
+        [
+          "Boîte automatique",
+          {
+            "value": "Honda Premium Formula ATF ; à défaut, Dexron III en dépannage",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          },
+          {
+            "value": "Non trouvée",
+            "confidence": "missing"
+          }
+        ],
+        [
+          "Freins et embrayage",
+          {
+            "value": "Liquide Honda DOT 3 ; à défaut DOT 3 ou DOT 4 d’un bidon scellé. Le DOT 5 est incompatible.",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          },
+          "—"
+        ],
+        [
+          "Direction assistée",
+          {
+            "value": "Liquide Honda PSF",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          },
+          {
+            "value": "Non trouvée",
+            "confidence": "missing"
+          }
+        ],
+        [
+          "Carburant",
+          {
+            "value": "Sans plomb (voir [Caractéristiques techniques](page:gen-specifications))",
+            "source": "ej9ru"
+          },
+          {
+            "value": "45 L",
+            "confidence": "unverified",
+            "source": "ej9ru",
+            "note": "ej9.ru mentionne aussi 46,5 L ; auto-abc.eu : 55 L."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "caution",
+      "text": "Un liquide de remplacement « en dépannage » doit être vidangé et remplacé par le produit préconisé dès que possible : le manuel Honda signale un passage de vitesses plus dur (boîte manuelle), une qualité de passage dégradée (boîte automatique) et un risque de corrosion (freins)."
+    }
+  ],
+  "related": [
+    "eng-lubrication",
+    "eng-cooling",
+    "tr-manual",
+    "ch-brakes",
+    "gen-maintenance"
+  ],
+  "sources": [
+    "honda-om-1999",
+    "ej9ru"
+  ],
+  "todo": [
+    "Capacités EJ9 : refroidissement, boîte S40, boîte S4PA, direction assistée."
+  ]
+}

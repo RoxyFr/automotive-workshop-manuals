@@ -1,0 +1,27 @@
+{
+  "status": "missing",
+  "updated": "2026-12-07",
+  "id": "body-seats",
+  "title": "Sièges",
+  "summary": "Dépose des sièges et ceintures de sécurité.",
+  "todo": [
+    "Dépose des sièges avant et de la banquette.",
+    "Couples des ancrages de ceintures."
+  ],
+  "keywords": [
+    "siège",
+    "banquette",
+    "ceinture de sécurité",
+    "glissière"
+  ],
+  "related": [
+    "body-care"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Aucune source publique fiable et réutilisable n’a été trouvée pour cette rubrique. Elle reste à documenter ; rien n’a été inventé pour la remplir."
+    }
+  ]
+}

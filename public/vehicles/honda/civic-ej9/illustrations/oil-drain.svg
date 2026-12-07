@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-labelledby="t">
+  <title id="t">Vidange moteur : carter d’huile, bouchon de vidange, rondelle et filtre à huile</title>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 Z" fill="#0d5c6e"/></marker>
+  </defs>
+  <style>
+    .o{fill:#ffffff;stroke:#1b2026;stroke-width:1.8;stroke-linejoin:round}
+    .f{fill:#e9edf0;stroke:#1b2026;stroke-width:1.6;stroke-linejoin:round}
+    .d{fill:none;stroke:#1b2026;stroke-width:1;stroke-linecap:round}
+    .h{fill:none;stroke:#7a838c;stroke-width:.9;stroke-dasharray:5 4}
+    .oil{fill:#d9c58a;stroke:none;opacity:.55}
+    .flow{fill:none;stroke:#0d5c6e;stroke-width:1.6;marker-end:url(#ar)}
+    .lead{fill:none;stroke:#1b2026;stroke-width:.9}
+    .call circle{fill:#fff;stroke:#1b2026;stroke-width:1.4}.call text{font-family:'IBM Plex Sans',Arial,sans-serif;font-size:13px;font-weight:600;text-anchor:middle;fill:#1b2026}
+    .lbl{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:14px;fill:#1b2026}
+    .tq{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:14px;font-weight:600;fill:#0d5c6e}
+    .sm{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:12px;fill:#5b6570}
+  </style>
+  <!-- Bas du bloc moteur -->
+  <rect class="f" x="140" y="40" width="520" height="70"/>
+  <text class="sm" x="160" y="80">Bloc-cylindres</text>
+  <!-- Carter d'huile (coupe de principe) -->
+  <path class="o" d="M150 110 H650 L620 230 H500 L490 260 H290 L280 230 H180 Z"/>
+  <path class="oil" d="M190 200 H612 L604 230 H500 L490 258 H292 L282 230 H188 Z"/>
+  <!-- Bossage et bouchon -->
+  <rect class="f" x="372" y="258" width="36" height="12"/>
+  <!-- Bouchon de vidange éclaté -->
+  <g transform="translate(390 330)">
+    <path class="f" d="M-22 0 H22 V14 H-22 Z"/>
+    <path class="o" d="M-9 -38 H9 V0 H-9 Z"/>
+    <path class="d" d="M-9 -32 H9 M-9 -26 H9 M-9 -20 H9 M-9 -14 H9 M-9 -8 H9"/>
+  </g>
+  <!-- Rondelle -->
+  <g transform="translate(390 305)">
+    <rect class="f" x="-16" y="-3" width="32" height="6"/>
+  </g>
+  <path class="h" d="M390 272 V296"/>
+  <path class="flow" d="M390 360 C390 390 380 410 360 425"/>
+  <text class="sm" x="230" y="440">Écoulement vers le récipient</text>
+  <!-- Filtre à huile monté sur le bloc -->
+  <g transform="translate(720 75)">
+    <rect class="f" x="-10" y="-18" width="20" height="36"/>
+    <rect class="o" x="10" y="-38" width="110" height="76" rx="6"/>
+    <path class="d" d="M30 -38 V38 M50 -38 V38 M70 -38 V38 M90 -38 V38"/>
+  </g>
+  <path class="h" d="M660 75 H710"/>
+  <!-- Repères -->
+  <path class="lead" d="M560 165 L700 165"/><g class="call" transform="translate(714 165)"><circle r="12"/><text y="4.5">1</text></g>
+  <path class="lead" d="M402 345 L520 345"/><g class="call" transform="translate(534 345)"><circle r="12"/><text y="4.5">2</text></g>
+  <path class="lead" d="M406 305 L520 300"/><g class="call" transform="translate(534 300)"><circle r="12"/><text y="4.5">3</text></g>
+  <path class="lead" d="M790 113 L790 150"/><g class="call" transform="translate(790 164)"><circle r="12"/><text y="4.5">4</text></g>
+  <text class="tq" x="556" y="380">Bouchon : 44 N·m, rondelle neuve</text>
+  <text class="sm" x="556" y="398">Valeur plateforme (Civic 1999 US) — à confirmer sur D14</text>
+  <text class="sm" x="40" y="22">Coupe de principe, non à l’échelle. Formes du carter et du filtre non relevées sur un moteur D14.</text>
+</svg>

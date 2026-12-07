@@ -1,0 +1,55 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "tr-clutch",
+  "title": "Embrayage",
+  "summary": "Commande hydraulique et contrôle du niveau de liquide d’embrayage.",
+  "applies": "Boîte manuelle",
+  "keywords": [
+    "embrayage",
+    "émetteur",
+    "récepteur",
+    "liquide d’embrayage",
+    "pédale",
+    "purge"
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Les versions à boîte manuelle disposent d’un réservoir de liquide d’embrayage distinct de celui des freins, à bouchon gris, ce qui indique une commande hydraulique."
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Contrôler mensuellement le niveau : il doit se situer entre les repères MIN et MAX du réservoir."
+        },
+        {
+          "text": "Compléter si nécessaire avec le même liquide que les freins (Honda DOT 3)."
+        },
+        {
+          "text": "Un niveau bas peut révéler une fuite : faire contrôler le circuit."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Garde et hauteur de pédale, purge du circuit et remplacement du mécanisme non documentés."
+    }
+  ],
+  "related": [
+    "gen-fluids",
+    "ch-brakes",
+    "tr-manual"
+  ],
+  "sources": [
+    "honda-om-1999"
+  ],
+  "todo": [
+    "Réglage de la pédale.",
+    "Procédure de purge.",
+    "Dépose du mécanisme et du disque."
+  ]
+}

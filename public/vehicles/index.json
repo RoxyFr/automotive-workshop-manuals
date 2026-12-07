@@ -1,0 +1,18 @@
+{
+  "vehicles": [
+    {
+      "id": "honda-civic-ej9-eu",
+      "path": "honda/civic-ej9",
+      "brand": "Honda",
+      "model": "Civic",
+      "variant": "1.4i et 1.4iS (moteurs D14)",
+      "chassis": "EJ9",
+      "generation": "6e génération",
+      "body": "Hayon 3 portes",
+      "market": "Europe",
+      "years": "1996 – 2000",
+      "image": "illustrations/vehicle-profile.svg",
+      "imageAlt": "Silhouette de profil de la Honda Civic EJ9 à hayon trois portes"
+    }
+  ]
+}

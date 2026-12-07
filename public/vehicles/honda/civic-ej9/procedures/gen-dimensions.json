@@ -1,0 +1,147 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "gen-dimensions",
+  "title": "Dimensions et masses",
+  "summary": "Encombrement, empattement, voies, masses et volume de coffre de la Civic EJ9.",
+  "applies": "Hayon 3 portes",
+  "keywords": [
+    "longueur",
+    "largeur",
+    "hauteur",
+    "empattement",
+    "voie",
+    "poids",
+    "masse à vide",
+    "PTAC",
+    "coffre",
+    "volume"
+  ],
+  "blocks": [
+    {
+      "type": "figure",
+      "src": "illustrations/dimensions.svg",
+      "title": "Cotes principales",
+      "kind": "schematic",
+      "caption": "Silhouette de principe ; les cotes reportées sont celles du tableau ci-dessous.",
+      "basedOn": "valeurs de ej9.ru et Wikipedia",
+      "legend": [
+        {
+          "n": "A",
+          "label": "Longueur hors tout"
+        },
+        {
+          "n": "B",
+          "label": "Empattement"
+        },
+        {
+          "n": "C",
+          "label": "Hauteur"
+        },
+        {
+          "n": "D",
+          "label": "Largeur"
+        },
+        {
+          "n": "E",
+          "label": "Voie avant"
+        },
+        {
+          "n": "F",
+          "label": "Voie arrière"
+        }
+      ]
+    },
+    {
+      "type": "specs",
+      "caption": "Dimensions",
+      "items": [
+        {
+          "label": "A — Longueur",
+          "value": "4 180 mm",
+          "confidence": "unverified",
+          "source": "ej9ru",
+          "note": "Wikipedia : 4 178 mm (1995–1998) et 4 171 mm (1999–2000) ; encycarpedia : 4 190 mm."
+        },
+        {
+          "label": "B — Empattement",
+          "value": "2 620 mm",
+          "confidence": "verified",
+          "source": "ej9ru",
+          "note": "Concorde avec Wikipedia et encycarpedia."
+        },
+        {
+          "label": "C — Hauteur",
+          "value": "1 375 mm",
+          "confidence": "verified",
+          "source": "ej9ru",
+          "note": "Concorde avec encycarpedia."
+        },
+        {
+          "label": "D — Largeur",
+          "value": "1 695 mm",
+          "confidence": "unverified",
+          "source": "ej9ru",
+          "note": "Wikipedia : 1 695 mm (Japon) ou 1 704 mm (international)."
+        },
+        {
+          "label": "E — Voie avant",
+          "value": "1 478 mm",
+          "confidence": "unverified",
+          "source": "ej9ru",
+          "note": "La même source mentionne aussi 1 475 mm."
+        },
+        {
+          "label": "F — Voie arrière",
+          "value": "1 488 mm",
+          "confidence": "unverified",
+          "source": "ej9ru",
+          "note": "La même source mentionne aussi 1 475 mm."
+        }
+      ]
+    },
+    {
+      "type": "specs",
+      "caption": "Masses et volumes",
+      "items": [
+        {
+          "label": "Masse à vide",
+          "value": "950 à 1 040 kg selon équipement",
+          "confidence": "unverified",
+          "source": "ej9ru",
+          "note": "encycarpedia : 1 040 kg (1.4iS)."
+        },
+        {
+          "label": "Poids total autorisé en charge",
+          "value": "1 540 kg",
+          "confidence": "verified",
+          "source": "ej9ru",
+          "note": "Concorde avec auto-abc.eu."
+        },
+        {
+          "label": "Volume de coffre",
+          "value": "225 L",
+          "confidence": "verified",
+          "source": "ej9ru",
+          "note": "Concorde avec encycarpedia."
+        },
+        {
+          "label": "Volume, banquette rabattue",
+          "value": "600 L",
+          "confidence": "unverified",
+          "source": "encycarpedia",
+          "note": "ej9.ru indique 825 L."
+        }
+      ]
+    }
+  ],
+  "related": [
+    "gen-specifications",
+    "ch-wheels"
+  ],
+  "sources": [
+    "ej9ru",
+    "wiki-civic6",
+    "encycarpedia"
+  ]
+}

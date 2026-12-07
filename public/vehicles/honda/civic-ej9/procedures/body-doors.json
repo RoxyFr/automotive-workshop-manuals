@@ -1,0 +1,27 @@
+{
+  "status": "missing",
+  "updated": "2026-12-07",
+  "id": "body-doors",
+  "title": "Portes",
+  "summary": "Dépose des garnitures de porte, réglage et remplacement des portes.",
+  "todo": [
+    "Dépose de la garniture de porte.",
+    "Réglage des charnières et de la gâche."
+  ],
+  "keywords": [
+    "porte",
+    "charnière",
+    "gâche",
+    "garniture de porte"
+  ],
+  "related": [
+    "body-care"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Aucune source publique fiable et réutilisable n’a été trouvée pour cette rubrique. Elle reste à documenter ; rien n’a été inventé pour la remplir."
+    }
+  ]
+}

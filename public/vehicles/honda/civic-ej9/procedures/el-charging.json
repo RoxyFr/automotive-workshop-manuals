@@ -1,0 +1,56 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "el-charging",
+  "title": "Alternateur et charge",
+  "summary": "Comportement à adopter quand le témoin de charge s’allume.",
+  "keywords": [
+    "alternateur",
+    "charge",
+    "témoin de charge",
+    "courroie d’accessoires",
+    "régulateur",
+    "tension"
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Le témoin de charge s’allume contact mis et doit s’éteindre après le démarrage. S’il s’allume franchement moteur tournant, le système de charge ne recharge plus la batterie."
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Couper immédiatement les consommateurs : autoradio, chauffage, climatisation, dégivrage arrière."
+        },
+        {
+          "text": "Éviter d’utiliser les commandes électriques (lève-vitres)."
+        },
+        {
+          "text": "Laisser le moteur tourner sans le caler : un redémarrage déchargerait rapidement la batterie."
+        },
+        {
+          "text": "Rejoindre un garage : en limitant la consommation, quelques kilomètres restent possibles."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Caractéristiques de l’alternateur (débit, tension régulée), tension de courroie et procédure de dépose non documentées."
+    }
+  ],
+  "related": [
+    "el-battery",
+    "diag-warning-lamps"
+  ],
+  "sources": [
+    "honda-om-1999"
+  ],
+  "todo": [
+    "Débit et tension de régulation.",
+    "Dépose/repose de l’alternateur.",
+    "Tension de la courroie d’accessoires."
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "ch-front-suspension",
+  "title": "Suspension avant",
+  "summary": "Architecture de la suspension avant.",
+  "keywords": [
+    "suspension",
+    "double triangulation",
+    "triangle",
+    "amortisseur",
+    "ressort",
+    "rotule",
+    "géométrie",
+    "parallélisme"
+  ],
+  "blocks": [
+    {
+      "type": "specs",
+      "items": [
+        {
+          "label": "Type",
+          "value": "Double triangulation",
+          "confidence": "unverified",
+          "source": "wiki-civic6",
+          "note": "Wikipedia présente cette génération comme la dernière Civic à double triangulation avant."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Géométrie (carrossage, chasse, parallélisme), couples de serrage et procédures de dépose non documentés."
+    },
+    {
+      "type": "figure",
+      "src": "",
+      "title": "Vue éclatée de la suspension avant",
+      "kind": "pending"
+    }
+  ],
+  "related": [
+    "ch-rear-suspension",
+    "ch-steering",
+    "tr-driveshafts"
+  ],
+  "sources": [
+    "wiki-civic6"
+  ],
+  "todo": [
+    "Valeurs de géométrie.",
+    "Couples de serrage.",
+    "Vue éclatée."
+  ]
+}

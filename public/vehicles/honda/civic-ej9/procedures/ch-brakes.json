@@ -1,0 +1,92 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "ch-brakes",
+  "title": "Freinage",
+  "summary": "Composition du système de freinage, liquide de frein et témoin.",
+  "keywords": [
+    "frein",
+    "freinage",
+    "disque",
+    "tambour",
+    "plaquette",
+    "ABS",
+    "liquide de frein",
+    "DOT 3",
+    "étrier",
+    "maître-cylindre"
+  ],
+  "blocks": [
+    {
+      "type": "specs",
+      "items": [
+        {
+          "label": "Freins avant",
+          "value": "Disques ventilés, Ø 240 mm ou 262 mm selon version",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        },
+        {
+          "label": "Freins arrière",
+          "value": "Tambours",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        },
+        {
+          "label": "ABS",
+          "value": "En option",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        },
+        {
+          "label": "Circuit",
+          "value": "Double circuit",
+          "confidence": "platform",
+          "source": "honda-om-1999"
+        },
+        {
+          "label": "Liquide",
+          "value": "Honda DOT 3 (DOT 4 en dépannage ; DOT 5 interdit)",
+          "confidence": "platform",
+          "source": "honda-om-1999"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Contrôler mensuellement le niveau dans le réservoir de liquide de frein (bouchon gris) : entre MIN et MAX."
+        },
+        {
+          "text": "Un niveau au repère MIN ou en dessous signale un besoin d’intervention : faire rechercher une fuite ou des plaquettes usées."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "warning",
+      "text": "Si la pédale s’enfonce plus que d’habitude, le système fonctionne sur un seul circuit : distances d’arrêt fortement allongées. Ralentir avec le frein moteur, s’arrêter en sécurité et faire remorquer le véhicule."
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Épaisseurs minimales des disques et plaquettes, couples des étriers et procédure de purge non documentés."
+    }
+  ],
+  "related": [
+    "gen-fluids",
+    "diag-warning-lamps",
+    "ch-wheels"
+  ],
+  "sources": [
+    "ej9ru",
+    "honda-om-1999"
+  ],
+  "todo": [
+    "Cotes d’usure des disques, plaquettes et tambours.",
+    "Couples de serrage des étriers et supports.",
+    "Ordre de purge."
+  ]
+}

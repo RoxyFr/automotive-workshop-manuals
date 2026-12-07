@@ -1,0 +1,30 @@
+{
+  "status": "missing",
+  "updated": "2026-12-07",
+  "id": "tr-driveshafts",
+  "title": "Arbres de transmission (cardans)",
+  "summary": "Dépose et repose des arbres de transmission, soufflets de joints homocinétiques.",
+  "todo": [
+    "Procédure de dépose/repose.",
+    "Couple de l’écrou de moyeu.",
+    "Remplacement des soufflets."
+  ],
+  "keywords": [
+    "cardan",
+    "transmission",
+    "joint homocinétique",
+    "soufflet",
+    "écrou de moyeu"
+  ],
+  "related": [
+    "tr-differential",
+    "ch-front-suspension"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Aucune source publique fiable et réutilisable n’a été trouvée pour cette rubrique. Elle reste à documenter ; rien n’a été inventé pour la remplir."
+    }
+  ]
+}

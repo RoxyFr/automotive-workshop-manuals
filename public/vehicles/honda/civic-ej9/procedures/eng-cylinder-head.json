@@ -1,0 +1,82 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "eng-cylinder-head",
+  "title": "Culasse et soupapes",
+  "summary": "Jeu aux soupapes, joint de culasse et chambre de combustion.",
+  "applies": "Moteurs D14",
+  "keywords": [
+    "culasse",
+    "soupape",
+    "jeu aux soupapes",
+    "jeu aux culbuteurs",
+    "réglage",
+    "joint de culasse",
+    "chambre de combustion",
+    "compression",
+    "admission",
+    "échappement"
+  ],
+  "blocks": [
+    {
+      "type": "specs",
+      "caption": "Valeurs disponibles",
+      "items": [
+        {
+          "label": "Jeu aux soupapes d’admission (à froid)",
+          "value": "0,20 mm",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        },
+        {
+          "label": "Jeu aux soupapes d’échappement (à froid)",
+          "value": "0,25 mm",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        },
+        {
+          "label": "Épaisseur du joint de culasse",
+          "value": "0,71 mm",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        },
+        {
+          "label": "Volume de la chambre de combustion",
+          "value": "34,6 cm³",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        },
+        {
+          "label": "Pression de compression",
+          "value": "Nominale 13,0 ; minimale 9,5 (unité non précisée) ; écart maxi entre cylindres 2,0",
+          "confidence": "unverified",
+          "source": "ej9ru",
+          "note": "Valeurs vraisemblablement en kgf/cm², unité non indiquée par la source."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "caution",
+      "text": "Les jeux aux soupapes ci-dessus proviennent d’une source unique non constructeur. Ne réglez pas les soupapes sur cette seule base : contrôlez la valeur dans la documentation Honda."
+    },
+    {
+      "type": "figure",
+      "src": "",
+      "title": "Vue éclatée de la culasse D14",
+      "kind": "pending"
+    }
+  ],
+  "related": [
+    "eng-overview",
+    "eng-timing"
+  ],
+  "sources": [
+    "ej9ru"
+  ],
+  "todo": [
+    "Procédure de réglage du jeu aux soupapes (position PMH, ordre de réglage).",
+    "Couple et ordre de serrage des vis de culasse.",
+    "Vue éclatée de la culasse."
+  ]
+}

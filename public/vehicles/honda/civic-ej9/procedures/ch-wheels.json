@@ -1,0 +1,135 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "ch-wheels",
+  "title": "Roues et pneumatiques",
+  "summary": "Serrage des roues, lecture du marquage des pneumatiques et roue de secours temporaire.",
+  "keywords": [
+    "roue",
+    "pneu",
+    "pneumatique",
+    "écrou de roue",
+    "serrage en croix",
+    "roue de secours",
+    "galette",
+    "pression",
+    "crevaison",
+    "dimension pneu"
+  ],
+  "blocks": [
+    {
+      "type": "torque",
+      "items": [
+        {
+          "fastener": "Écrous de roue",
+          "nm": "108",
+          "kgfm": "11",
+          "lbfft": "80",
+          "confidence": "platform",
+          "source": "honda-om-1999"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "src": "illustrations/wheel-tightening.svg",
+      "title": "Ordre de serrage en croix des écrous de roue",
+      "kind": "schematic",
+      "caption": "Serrer en plusieurs passes, en croix, jusqu’au couple final.",
+      "basedOn": "manuel du propriétaire Honda Civic 1999 (serrage en croix)",
+      "legend": [
+        {
+          "n": "1",
+          "label": "Premier écrou"
+        },
+        {
+          "n": "2",
+          "label": "Écrou opposé"
+        },
+        {
+          "n": "3",
+          "label": "Troisième écrou"
+        },
+        {
+          "n": "4",
+          "label": "Écrou opposé au troisième"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Roue de secours temporaire"
+    },
+    {
+      "type": "specs",
+      "items": [
+        {
+          "label": "Pression de la roue de secours temporaire",
+          "value": "420 kPa (4,2 kgf/cm², 60 psi)",
+          "confidence": "platform",
+          "source": "honda-om-1999"
+        },
+        {
+          "label": "Dimensions et pressions des pneus EJ9",
+          "value": "Non trouvées",
+          "confidence": "missing",
+          "note": "Se reporter à l’étiquette apposée sur le véhicule."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Lire le marquage d’un pneumatique"
+    },
+    {
+      "type": "figure",
+      "src": "illustrations/tyre-marking.svg",
+      "title": "Marquage normalisé d’un pneumatique (exemple)",
+      "kind": "schematic",
+      "caption": "Exemple de marquage pour la lecture ; ce n’est pas la monte d’origine de l’EJ9.",
+      "legend": [
+        {
+          "n": "1",
+          "label": "Largeur de section en mm"
+        },
+        {
+          "n": "2",
+          "label": "Série : hauteur du flanc en % de la largeur"
+        },
+        {
+          "n": "3",
+          "label": "Structure radiale"
+        },
+        {
+          "n": "4",
+          "label": "Diamètre de jante en pouces"
+        },
+        {
+          "n": "5",
+          "label": "Indice de charge"
+        },
+        {
+          "n": "6",
+          "label": "Indice de vitesse"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "text": "Une pression se mesure pneus froids. Après roulage, elle est normalement supérieure de 30 à 40 kPa : ne pas dégonfler à chaud."
+    }
+  ],
+  "related": [
+    "gen-torque",
+    "ch-brakes",
+    "gen-maintenance"
+  ],
+  "sources": [
+    "honda-om-1999"
+  ],
+  "todo": [
+    "Dimensions de pneumatiques et jantes d’origine par version.",
+    "Pressions de gonflage EJ9."
+  ]
+}

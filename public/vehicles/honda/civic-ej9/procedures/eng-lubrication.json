@@ -1,0 +1,148 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "eng-lubrication",
+  "title": "Lubrification et vidange",
+  "summary": "Huile préconisée, contrôle du niveau et remplacement de l’huile et du filtre.",
+  "keywords": [
+    "vidange",
+    "huile moteur",
+    "filtre à huile",
+    "bouchon de vidange",
+    "jauge",
+    "niveau d’huile",
+    "pression d’huile"
+  ],
+  "blocks": [
+    {
+      "type": "specs",
+      "caption": "Données",
+      "items": [
+        {
+          "label": "Huile préconisée",
+          "value": "API SJ, 5W-30 de préférence",
+          "confidence": "platform",
+          "source": "honda-om-1999",
+          "note": "10W-30 admise si la température reste au-dessus de −7 °C. Aucun additif nécessaire."
+        },
+        {
+          "label": "Capacité de vidange avec filtre",
+          "value": "3,6 L",
+          "confidence": "unverified",
+          "source": "ej9ru",
+          "note": "auto-abc.eu : 3,3 L."
+        },
+        {
+          "label": "Couple du bouchon de vidange",
+          "value": "44 N·m",
+          "confidence": "platform",
+          "source": "honda-om-1999",
+          "note": "Rondelle neuve à chaque vidange."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Contrôler le niveau"
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Véhicule sur sol plat, moteur arrêté depuis quelques minutes."
+        },
+        {
+          "text": "Retirer la jauge (anneau orange), l’essuyer, la réinsérer à fond puis la retirer."
+        },
+        {
+          "text": "Le niveau doit se situer entre les deux repères. Compléter par le bouchon de remplissage du couvre-culasse si nécessaire.",
+          "note": "Attendre quelques minutes et recontrôler. Ne jamais dépasser le repère supérieur."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Remplacer l’huile et le filtre"
+    },
+    {
+      "type": "figure",
+      "src": "illustrations/oil-drain.svg",
+      "title": "Bouchon de vidange et filtre à huile",
+      "kind": "schematic",
+      "basedOn": "manuel du propriétaire Honda Civic 1999 (principe)",
+      "legend": [
+        {
+          "n": "1",
+          "label": "Carter d’huile"
+        },
+        {
+          "n": "2",
+          "label": "Bouchon de vidange"
+        },
+        {
+          "n": "3",
+          "label": "Rondelle d’étanchéité (à remplacer)"
+        },
+        {
+          "n": "4",
+          "label": "Filtre à huile"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Faire chauffer le moteur jusqu’à sa température de fonctionnement, puis l’arrêter."
+        },
+        {
+          "text": "Placer le véhicule sur un pont élévateur. Retirer le bouchon de remplissage."
+        },
+        {
+          "text": "Déposer le bouchon de vidange et sa rondelle ; laisser l’huile s’écouler dans un récipient adapté."
+        },
+        {
+          "text": "Déposer le filtre à huile (clé spécifique) et laisser s’écouler l’huile restante."
+        },
+        {
+          "text": "Monter un filtre neuf selon les instructions de son fabricant."
+        },
+        {
+          "text": "Reposer le bouchon de vidange avec une rondelle neuve. Serrer à **44 N·m** (valeur plateforme, voir [Couples de serrage](page:gen-torque))."
+        },
+        {
+          "text": "Remplir avec l’huile préconisée. Reposer le bouchon de remplissage."
+        },
+        {
+          "text": "Démarrer : le témoin de pression d’huile doit s’éteindre en moins de cinq secondes. Sinon, arrêter le moteur et contrôler."
+        },
+        {
+          "text": "Laisser tourner quelques minutes et vérifier l’absence de fuite au bouchon et au filtre."
+        },
+        {
+          "text": "Arrêter le moteur, attendre quelques minutes et compléter le niveau jusqu’au repère supérieur."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "text": "Rapporter l’huile usagée dans un point de collecte ; ne jamais la jeter dans les ordures ou la nature."
+    }
+  ],
+  "related": [
+    "gen-fluids",
+    "gen-torque",
+    "diag-warning-lamps"
+  ],
+  "sources": [
+    "honda-om-1999",
+    "ej9ru"
+  ],
+  "todo": [
+    "Référence du filtre à huile et couple de serrage du filtre.",
+    "Pression d’huile au ralenti et à 3 000 tr/min."
+  ]
+}

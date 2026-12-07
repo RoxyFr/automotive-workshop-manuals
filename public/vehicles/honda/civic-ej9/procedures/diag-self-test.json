@@ -1,0 +1,82 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "diag-self-test",
+  "title": "Lecture des codes défaut",
+  "summary": "Lecture des codes clignotants du système PGM-FI par le témoin moteur, sans appareil de diagnostic.",
+  "keywords": [
+    "code défaut",
+    "code panne",
+    "autodiagnostic",
+    "témoin moteur",
+    "check engine",
+    "clignotement",
+    "connecteur de service",
+    "SCS",
+    "OBD",
+    "effacer les codes",
+    "shunt"
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Le calculateur PGM-FI mémorise les défauts détectés. En reliant les deux bornes du connecteur de service, il les restitue par des clignotements du témoin de dysfonctionnement moteur."
+    },
+    {
+      "type": "callout",
+      "kind": "caution",
+      "text": "Procédure et codes issus de sources communautaires couvrant les Honda OBD1 (1992–1995 à 2000 selon les sources). Wikipedia classe les D14A3/D14A4 en « OBD2-a ». L’emplacement exact du connecteur sur l’EJ9 n’est pas confirmé."
+    },
+    {
+      "type": "figure",
+      "src": "illustrations/blink-codes.svg",
+      "title": "Lecture d’un code clignotant",
+      "kind": "schematic",
+      "caption": "Un clignotement long vaut 10, un clignotement court vaut 1. Exemple : 1 long + 4 courts = code 14.",
+      "basedOn": "2CarPros et Danny’s Engine Portal"
+    },
+    {
+      "type": "steps",
+      "source": "carpros-obd1",
+      "items": [
+        {
+          "text": "Repérer le connecteur de service à deux voies, sous la planche de bord côté passager.",
+          "note": "Une source le décrit bleu, près du panneau inférieur ; une autre le situe dans le plancher côté passager ou sous la boîte à gants."
+        },
+        {
+          "text": "Contact coupé, relier les deux bornes du connecteur avec un shunt."
+        },
+        {
+          "text": "Mettre le contact sans démarrer le moteur."
+        },
+        {
+          "text": "Compter les clignotements du témoin moteur : chaque clignotement long vaut 10, chaque court vaut 1 (ex. 1 long + 4 courts = 14).",
+          "note": "Les deux sources décrivent différemment les codes à un chiffre (courts seuls, ou longs seuls). Compter plusieurs cycles en cas de doute."
+        },
+        {
+          "text": "Pour relancer la séquence, couper puis remettre le contact."
+        },
+        {
+          "text": "Relever chaque code et se reporter à la [table des codes](page:diag-codes)."
+        },
+        {
+          "text": "Après réparation, effacer les codes en débranchant la borne négative de la batterie pendant au moins 30 secondes.",
+          "note": "Le débranchement efface aussi d’autres mémoires (autoradio codé, par exemple)."
+        }
+      ]
+    }
+  ],
+  "related": [
+    "diag-codes",
+    "el-sensors",
+    "diag-warning-lamps"
+  ],
+  "sources": [
+    "carpros-obd1",
+    "danny-obd1",
+    "wiki-d-engine"
+  ],
+  "todo": [
+    "Confirmer l’emplacement et la couleur du connecteur de service sur EJ9."
+  ]
+}

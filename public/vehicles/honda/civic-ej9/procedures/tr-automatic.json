@@ -1,0 +1,95 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "tr-automatic",
+  "title": "Boîte automatique S4PA",
+  "summary": "Rapports et contrôle du niveau d’ATF de la boîte automatique 4 rapports (1.4iS).",
+  "applies": "1.4iS à boîte automatique",
+  "keywords": [
+    "boîte automatique",
+    "S4PA",
+    "ATF",
+    "jauge",
+    "niveau",
+    "rapports"
+  ],
+  "blocks": [
+    {
+      "type": "table",
+      "caption": "Rapports de la boîte S4PA",
+      "source": "ej9ru",
+      "columns": [
+        "Rapport",
+        "Démultiplication"
+      ],
+      "rows": [
+        [
+          "1re",
+          "2,722"
+        ],
+        [
+          "2e",
+          "1,555"
+        ],
+        [
+          "3e",
+          "0,972"
+        ],
+        [
+          "4e",
+          "0,738"
+        ],
+        [
+          "Marche arrière",
+          "1,954"
+        ],
+        [
+          "Couple final",
+          "3,937"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "text": "Rapports issus d’une source unique (ej9.ru), non recoupés."
+    },
+    {
+      "type": "heading",
+      "text": "Contrôler le niveau d’ATF"
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Moteur à température de fonctionnement, véhicule sur sol plat. Arrêter le moteur."
+        },
+        {
+          "text": "Retirer la jauge (anneau jaune) et l’essuyer avec un chiffon propre."
+        },
+        {
+          "text": "Réinsérer la jauge à fond, la retirer et lire le niveau : il doit être entre les repères supérieur et inférieur."
+        },
+        {
+          "text": "Si le niveau est sous le repère inférieur, compléter par l’orifice de la jauge avec de l’ATF Honda Premium Formula jusqu’au repère supérieur."
+        },
+        {
+          "text": "Réinsérer la jauge à fond."
+        }
+      ]
+    }
+  ],
+  "related": [
+    "gen-fluids",
+    "tr-differential"
+  ],
+  "sources": [
+    "ej9ru",
+    "honda-om-1999"
+  ],
+  "todo": [
+    "Capacité d’ATF.",
+    "Codes défaut de la boîte automatique."
+  ]
+}

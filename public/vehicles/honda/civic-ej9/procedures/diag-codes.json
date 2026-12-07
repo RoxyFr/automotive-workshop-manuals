@@ -1,0 +1,207 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "diag-codes",
+  "title": "Table des codes défaut",
+  "summary": "Codes clignotants Honda PGM-FI et système désigné.",
+  "keywords": [
+    "code défaut",
+    "code panne",
+    "table des codes",
+    "DTC",
+    "PGM-FI",
+    "check engine",
+    "calculateur",
+    "ECU",
+    "ECM"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "kind": "caution",
+      "text": "Table générique Honda issue de sources communautaires. Tous les codes ne concernent pas un moteur D14 (le VTEC, par exemple, n’existe pas sur ce moteur). Un code désigne un circuit à contrôler, pas forcément une pièce à remplacer."
+    },
+    {
+      "type": "codes",
+      "source": "carpros-obd1",
+      "items": [
+        {
+          "code": "0",
+          "system": "Calculateur moteur (ECM)"
+        },
+        {
+          "code": "1",
+          "system": "Sonde à oxygène chauffée (HO2S)"
+        },
+        {
+          "code": "3",
+          "system": "Capteur de pression absolue du collecteur (MAP)"
+        },
+        {
+          "code": "4",
+          "system": "Capteur de position du vilebrequin (CKP)"
+        },
+        {
+          "code": "5",
+          "system": "Capteur de pression absolue du collecteur (MAP)"
+        },
+        {
+          "code": "6",
+          "system": "Capteur de température du liquide de refroidissement (ECT)"
+        },
+        {
+          "code": "7",
+          "system": "Capteur de position du papillon (TPS)"
+        },
+        {
+          "code": "8",
+          "system": "Capteur de point mort haut (TDC)"
+        },
+        {
+          "code": "9",
+          "system": "Capteur de position du cylindre n° 1 (CYP)"
+        },
+        {
+          "code": "10",
+          "system": "Capteur de température d’air d’admission (IAT)"
+        },
+        {
+          "code": "11",
+          "system": "Calculateur moteur (ECM)"
+        },
+        {
+          "code": "12",
+          "system": "Recirculation des gaz d’échappement (EGR)",
+          "note": "Système non mentionné pour le D14 dans les sources consultées."
+        },
+        {
+          "code": "13",
+          "system": "Capteur de pression atmosphérique (BARO)"
+        },
+        {
+          "code": "14",
+          "system": "Vanne de régulation du ralenti (IACV) ou calculateur"
+        },
+        {
+          "code": "15",
+          "system": "Signal de sortie d’allumage"
+        },
+        {
+          "code": "16",
+          "system": "Injecteurs"
+        },
+        {
+          "code": "17",
+          "system": "Capteur de vitesse du véhicule (VSS)"
+        },
+        {
+          "code": "19",
+          "system": "Électrovanne de pontage (boîte automatique)"
+        },
+        {
+          "code": "20",
+          "system": "Détecteur de charge électrique (ELD)"
+        },
+        {
+          "code": "21",
+          "system": "Électrovanne VTEC",
+          "note": "Sans objet sur D14 (moteur sans VTEC)."
+        },
+        {
+          "code": "22",
+          "system": "Pressostat VTEC",
+          "note": "Sans objet sur D14 (moteur sans VTEC)."
+        },
+        {
+          "code": "23",
+          "system": "Capteur de cliquetis (KS)"
+        },
+        {
+          "code": "30",
+          "system": "Signal FI / boîte automatique"
+        },
+        {
+          "code": "41",
+          "system": "Réchauffeur de la sonde à oxygène"
+        },
+        {
+          "code": "43",
+          "system": "Circuit d’alimentation en carburant"
+        },
+        {
+          "code": "45",
+          "system": "Dosage du carburant"
+        },
+        {
+          "code": "48",
+          "system": "Sonde à oxygène chauffée"
+        },
+        {
+          "code": "61",
+          "system": "Sonde à oxygène chauffée amont"
+        },
+        {
+          "code": "63",
+          "system": "Sonde à oxygène chauffée aval"
+        },
+        {
+          "code": "65",
+          "system": "Réchauffeur de la sonde à oxygène aval"
+        },
+        {
+          "code": "67",
+          "system": "Catalyseur"
+        },
+        {
+          "code": "70",
+          "system": "Boîte de vitesses automatique"
+        },
+        {
+          "code": "71",
+          "system": "Raté de combustion, cylindre 1"
+        },
+        {
+          "code": "72",
+          "system": "Raté de combustion, cylindre 2"
+        },
+        {
+          "code": "73",
+          "system": "Raté de combustion, cylindre 3"
+        },
+        {
+          "code": "74",
+          "system": "Raté de combustion, cylindre 4"
+        },
+        {
+          "code": "80",
+          "system": "Recirculation des gaz d’échappement (EGR)"
+        },
+        {
+          "code": "86",
+          "system": "Température du liquide de refroidissement"
+        },
+        {
+          "code": "92",
+          "system": "Système antiévaporation (EVAP)"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "text": "Les codes 2, 9, 13, 19, 20, 30, 41, 45, 48, 61, 63, 65, 70, 80, 86 et 92 ne figurent que dans une seule des deux sources consultées. Les codes 75 et 76 (cylindres 5 et 6) sont omis : le D14 n’a que quatre cylindres."
+    }
+  ],
+  "related": [
+    "diag-self-test",
+    "el-sensors",
+    "diag-warning-lamps"
+  ],
+  "sources": [
+    "carpros-obd1",
+    "danny-obd1"
+  ],
+  "todo": [
+    "Procédures de contrôle par code pour le D14."
+  ]
+}

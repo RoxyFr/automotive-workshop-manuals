@@ -1,0 +1,76 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "gen-torque",
+  "title": "Couples de serrage",
+  "summary": "Couples de serrage disponibles dans des sources vérifiables. La liste est volontairement limitée.",
+  "keywords": [
+    "couple de serrage",
+    "serrage",
+    "clé dynamométrique",
+    "écrou de roue",
+    "bouchon de vidange",
+    "bougie",
+    "N·m",
+    "kgf·m",
+    "lbf·ft"
+  ],
+  "blocks": [
+    {
+      "type": "torque",
+      "caption": "Valeurs disponibles",
+      "items": [
+        {
+          "fastener": "Écrous de roue",
+          "nm": "108",
+          "kgfm": "11",
+          "lbfft": "80",
+          "confidence": "platform",
+          "source": "honda-om-1999",
+          "note": "Serrer en croix. Voir [Roues et pneumatiques](page:ch-wheels)."
+        },
+        {
+          "fastener": "Bouchon de vidange d’huile moteur (rondelle neuve)",
+          "nm": "44",
+          "kgfm": "4,5",
+          "lbfft": "33",
+          "confidence": "platform",
+          "source": "honda-om-1999",
+          "note": "Valeur des moteurs D16 « DX/LX » du manuel US ; le même manuel donne 39 N·m pour une autre version. Non confirmée pour le D14."
+        },
+        {
+          "fastener": "Bougies d’allumage",
+          "nm": "18",
+          "kgfm": "1,8",
+          "lbfft": "13",
+          "confidence": "platform",
+          "source": "honda-om-1999",
+          "note": "Sans clé dynamométrique : 2/3 de tour après contact avec la culasse."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "title": "Couples non documentés",
+      "text": "Les couples de culasse, bielles, paliers, poulies, étriers de frein, rotules et organes de suspension n’ont pas été trouvés dans une source publique fiable. Ils ne sont pas donnés ici : utilisez la documentation officielle Honda pour ces serrages critiques."
+    },
+    {
+      "type": "callout",
+      "kind": "warning",
+      "text": "Les valeurs marquées « Plateforme » proviennent du manuel du propriétaire Honda de la Civic 1999 US (même génération, moteurs D16). Vérifiez-les avant tout serrage sur une EJ9."
+    }
+  ],
+  "related": [
+    "ch-wheels",
+    "eng-lubrication",
+    "eng-ignition"
+  ],
+  "sources": [
+    "honda-om-1999"
+  ],
+  "todo": [
+    "Couples moteur (culasse, chapeaux de paliers et de bielles, poulie de vilebrequin, poulie d’arbre à cames).",
+    "Couples train roulant (étriers, rotules, bras, amortisseurs)."
+  ]
+}

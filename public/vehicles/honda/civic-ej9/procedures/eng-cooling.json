@@ -1,0 +1,145 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "eng-cooling",
+  "title": "Refroidissement",
+  "summary": "Contrôle, appoint et remplacement du liquide de refroidissement.",
+  "keywords": [
+    "refroidissement",
+    "liquide de refroidissement",
+    "antigel",
+    "radiateur",
+    "bouchon de radiateur",
+    "vase d’expansion",
+    "purge",
+    "ventilateur",
+    "vidange circuit"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "kind": "warning",
+      "text": "Ne jamais retirer le bouchon de radiateur moteur chaud : le liquide sous pression peut jaillir et provoquer de graves brûlures."
+    },
+    {
+      "type": "specs",
+      "items": [
+        {
+          "label": "Liquide",
+          "value": "Antigel Honda, 50 % antigel / 50 % eau",
+          "confidence": "platform",
+          "source": "honda-om-1999",
+          "note": "À défaut, antigel sans silicate de grande marque pour moteurs aluminium, en dépannage seulement. Aucun additif anticorrosion."
+        },
+        {
+          "label": "Capacité du vase d’expansion",
+          "value": "0,4 L",
+          "confidence": "platform",
+          "source": "honda-om-1999"
+        },
+        {
+          "label": "Capacité totale",
+          "value": "Non trouvée pour l’EJ9",
+          "confidence": "missing"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Appoint"
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Si le niveau du vase d’expansion est au repère MIN ou en dessous, compléter jusqu’au repère MAX avec le mélange préconisé."
+        },
+        {
+          "text": "Rechercher une fuite sur le circuit."
+        },
+        {
+          "text": "Si le vase est vide, contrôler aussi le niveau dans le radiateur, moteur froid."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Remplacer le liquide"
+    },
+    {
+      "type": "figure",
+      "src": "illustrations/radiator-cap.svg",
+      "title": "Ouverture du bouchon de radiateur en deux temps",
+      "kind": "schematic",
+      "basedOn": "manuel du propriétaire Honda Civic 1999 (principe)",
+      "legend": [
+        {
+          "n": "1",
+          "label": "Tourner sans appuyer jusqu’à la butée : la pression s’échappe"
+        },
+        {
+          "n": "2",
+          "label": "Appuyer et tourner pour retirer le bouchon"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Contact mis, régler la commande de température du chauffage au maximum. Couper le contact. Moteur et radiateur doivent être froids."
+        },
+        {
+          "text": "Retirer le bouchon de radiateur : le tourner sans appuyer jusqu’à la butée pour libérer la pression, puis appuyer et tourner pour le retirer."
+        },
+        {
+          "text": "Desserrer le bouchon de vidange au bas du radiateur ; le liquide s’écoule par l’ouverture du carénage inférieur."
+        },
+        {
+          "text": "Retirer le vase d’expansion de son support, le vider et le remettre en place."
+        },
+        {
+          "text": "Quand l’écoulement cesse, resserrer le bouchon de vidange."
+        },
+        {
+          "text": "Préparer le mélange : antigel et eau purifiée ou distillée à parts égales."
+        },
+        {
+          "text": "Remplir le radiateur jusqu’à la base du goulot. Faire tourner le moteur environ 30 secondes puis l’arrêter."
+        },
+        {
+          "text": "Remplir le vase d’expansion jusqu’au repère MAX ; reposer son bouchon."
+        },
+        {
+          "text": "Compléter le radiateur si nécessaire. Reposer le bouchon jusqu’à la première butée."
+        },
+        {
+          "text": "Démarrer et laisser tourner jusqu’à ce que le motoventilateur se mette en marche deux fois. Arrêter le moteur."
+        },
+        {
+          "text": "Retirer le bouchon et compléter jusqu’à la base du goulot."
+        },
+        {
+          "text": "Démarrer et maintenir 1 500 tr/min jusqu’à la mise en marche du ventilateur. Arrêter, contrôler et compléter le niveau."
+        },
+        {
+          "text": "Serrer complètement le bouchon de radiateur. Ajuster le vase d’expansion au repère MAX."
+        }
+      ]
+    }
+  ],
+  "related": [
+    "diag-overheating",
+    "gen-fluids",
+    "gen-safety"
+  ],
+  "sources": [
+    "honda-om-1999"
+  ],
+  "todo": [
+    "Capacité du circuit EJ9.",
+    "Température d’ouverture du thermostat et tarage du bouchon de radiateur."
+  ]
+}

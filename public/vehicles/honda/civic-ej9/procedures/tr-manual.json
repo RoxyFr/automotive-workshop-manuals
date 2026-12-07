@@ -1,0 +1,106 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "tr-manual",
+  "title": "Boîte manuelle S40",
+  "summary": "Rapports de démultiplication et contrôle du niveau d’huile de la boîte manuelle 5 rapports.",
+  "applies": "Boîte manuelle 5 rapports",
+  "keywords": [
+    "boîte de vitesses",
+    "boîte manuelle",
+    "S40",
+    "rapports",
+    "démultiplication",
+    "MTF",
+    "huile de boîte",
+    "bouchon de remplissage"
+  ],
+  "blocks": [
+    {
+      "type": "table",
+      "caption": "Rapports de la boîte S40",
+      "source": "ej9ru",
+      "columns": [
+        "Rapport",
+        "Démultiplication"
+      ],
+      "rows": [
+        [
+          "1re",
+          "3,250"
+        ],
+        [
+          "2e",
+          "1,782"
+        ],
+        [
+          "3e",
+          "1,172"
+        ],
+        [
+          "4e",
+          "0,909"
+        ],
+        [
+          "5e",
+          "0,702"
+        ],
+        [
+          "Marche arrière",
+          "3,153"
+        ],
+        [
+          "Couple final",
+          {
+            "value": "4,058",
+            "confidence": "unverified"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "text": "Rapports issus d’une source unique (ej9.ru), non recoupés."
+    },
+    {
+      "type": "heading",
+      "text": "Contrôler le niveau d’huile"
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Boîte à température de fonctionnement, véhicule sur sol plat."
+        },
+        {
+          "text": "Déposer le bouchon de remplissage de la boîte."
+        },
+        {
+          "text": "Sentir du doigt le niveau : il doit affleurer le bord de l’orifice."
+        },
+        {
+          "text": "Sinon, ajouter du MTF Honda jusqu’à ce qu’il commence à déborder."
+        },
+        {
+          "text": "Reposer le bouchon et le serrer."
+        }
+      ]
+    }
+  ],
+  "related": [
+    "gen-fluids",
+    "tr-clutch",
+    "tr-differential"
+  ],
+  "sources": [
+    "ej9ru",
+    "honda-om-1999"
+  ],
+  "todo": [
+    "Capacité d’huile de la S40.",
+    "Couples des bouchons de vidange et de remplissage.",
+    "Dépose et vue éclatée."
+  ]
+}

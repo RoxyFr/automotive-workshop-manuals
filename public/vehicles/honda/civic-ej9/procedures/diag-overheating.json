@@ -1,0 +1,74 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "diag-overheating",
+  "title": "Surchauffe moteur",
+  "summary": "Conduite à tenir quand l’aiguille de température atteint la zone rouge.",
+  "keywords": [
+    "surchauffe",
+    "température moteur",
+    "vapeur",
+    "radiateur",
+    "liquide de refroidissement",
+    "zone rouge",
+    "symptôme",
+    "durite"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "kind": "warning",
+      "text": "Ne pas ouvrir le capot tant que de la vapeur s’échappe. Ne jamais retirer le bouchon de radiateur moteur chaud."
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "S’arrêter en sécurité, point mort ou P, frein de stationnement serré. Couper chauffage, climatisation et accessoires ; allumer les feux de détresse."
+        },
+        {
+          "text": "Si de la vapeur ou des projections sortent du capot, couper le moteur."
+        },
+        {
+          "text": "Sinon, laisser tourner le moteur et observer la température. Si la surchauffe vient d’une surcharge (longue côte par forte chaleur avec climatisation), elle doit baisser presque aussitôt ; reprendre la route une fois l’aiguille revenue à mi-course."
+        },
+        {
+          "text": "Si l’aiguille reste dans la zone rouge, couper le moteur."
+        },
+        {
+          "text": "Attendre qu’il n’y ait plus de vapeur, puis ouvrir le capot."
+        },
+        {
+          "text": "Rechercher une fuite évidente (durite fendue…). En cas de fuite, ne pas reprendre la route : faire remorquer."
+        },
+        {
+          "text": "Sans fuite visible, contrôler le vase d’expansion ; sous MIN, compléter à mi-chemin entre MIN et MAX."
+        },
+        {
+          "text": "Si le vase était vide, laisser refroidir jusqu’à ce que l’aiguille soit à mi-course ou plus bas avant de contrôler le radiateur."
+        },
+        {
+          "text": "Avec des gants ou un chiffon épais, tourner le bouchon de radiateur sans appuyer jusqu’à la première butée pour libérer la pression, puis appuyer et tourner pour le retirer."
+        },
+        {
+          "text": "Moteur tournant, chauffage au maximum, compléter le radiateur jusqu’à la base du goulot (de l’eau seule en dépannage ; refaire le mélange dès que possible)."
+        },
+        {
+          "text": "Reposer le bouchon. Si la température remonte dans le rouge, le moteur doit être réparé."
+        },
+        {
+          "text": "Si la température reste normale, recontrôler le vase d’expansion et compléter jusqu’à MAX."
+        }
+      ]
+    }
+  ],
+  "related": [
+    "eng-cooling",
+    "diag-warning-lamps",
+    "gen-safety"
+  ],
+  "sources": [
+    "honda-om-1999"
+  ]
+}

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="t">
+  <title id="t">Honda Civic EJ9, hayon 3 portes — silhouette schématique de profil</title>
+  <!-- Reconstruction schématique originale. Échelle approximative 1 px = 5 mm (longueur 4 180 mm, empattement 2 620 mm, hauteur 1 375 mm). Non officielle. -->
+  <style>
+    .o{fill:none;stroke:#1b2026;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+    .d{fill:none;stroke:#1b2026;stroke-width:1;stroke-linejoin:round;stroke-linecap:round}
+    .body{fill:#ffffff;stroke:#1b2026;stroke-width:1.8;stroke-linejoin:round}
+    .glass{fill:#dfe6ea;stroke:#1b2026;stroke-width:1.2;stroke-linejoin:round}
+    .tyre{fill:#2a3036}
+    .rim{fill:#e9edf0;stroke:#1b2026;stroke-width:1.2}
+    .lamp{fill:#cfd8de;stroke:#1b2026;stroke-width:1}
+    .lampr{fill:#c9a29c;stroke:#1b2026;stroke-width:1}
+    .ground{stroke:#8a939c;stroke-width:1}
+  </style>
+  <line class="ground" x1="30" y1="300" x2="930" y2="300"/>
+  <!-- Caisse -->
+  <path class="body" d="M70 262 C64 250 62 226 66 206 C70 189 80 179 97 175 C170 160 260 136 335 122 C380 95 430 50 470 32 C560 22 650 22 712 30 C770 45 830 80 868 112 L880 118 C892 140 898 170 898 195 L900 245 C900 258 894 266 884 268 L821 268 A72 72 0 1 0 687 268 L297 268 A72 72 0 1 0 163 268 L90 268 Z"/>
+  <!-- Vitrages latéraux -->
+  <path class="glass" d="M354 117 L466 43 C560 34 640 34 700 41 C745 56 785 80 806 102 L354 117 Z"/>
+  <path class="d" d="M590 112 L596 37"/>
+  <path class="d" d="M700 41 C705 65 712 88 720 107"/>
+  <!-- Porte -->
+  <path class="d" d="M348 119 C345 170 343 220 344 262"/>
+  <path class="d" d="M592 112 C596 160 598 215 596 262"/>
+  <path class="d" d="M344 262 L596 262"/>
+  <rect class="d" x="556" y="128" width="24" height="5" rx="1"/>
+  <!-- Rétroviseur -->
+  <path class="body" d="M358 116 L346 104 C350 99 360 98 366 101 L374 112 Z"/>
+  <!-- Moulure latérale et bas de caisse -->
+  <path class="d" d="M300 205 L686 202"/>
+  <path class="d" d="M306 252 L680 252"/>
+  <!-- Capot, hayon, boucliers -->
+  <path class="d" d="M97 175 C120 178 140 180 160 181"/>
+  <path class="d" d="M66 214 C90 212 120 212 150 213"/>
+  <path class="d" d="M808 106 C840 112 866 116 880 118"/>
+  <path class="d" d="M898 212 C880 214 860 216 840 216"/>
+  <!-- Feux -->
+  <path class="lamp" d="M73 192 C92 182 120 178 142 178 L140 188 C114 190 92 194 75 200 Z"/>
+  <path class="lampr" d="M882 124 L894 148 L897 186 L885 183 L877 142 Z"/>
+  <!-- Roues (175/70 R13 env. Ø 575 mm) -->
+  <g transform="translate(230 242.5)">
+    <circle class="tyre" r="57.5"/>
+    <circle class="rim" r="36"/>
+    <circle class="d" r="26"/>
+    <circle class="d" r="8"/>
+    <g fill="#1b2026"><circle cx="0" cy="-14" r="2.4"/><circle cx="14" cy="0" r="2.4"/><circle cx="0" cy="14" r="2.4"/><circle cx="-14" cy="0" r="2.4"/></g>
+  </g>
+  <g transform="translate(754 242.5)">
+    <circle class="tyre" r="57.5"/>
+    <circle class="rim" r="36"/>
+    <circle class="d" r="26"/>
+    <circle class="d" r="8"/>
+    <g fill="#1b2026"><circle cx="0" cy="-14" r="2.4"/><circle cx="14" cy="0" r="2.4"/><circle cx="0" cy="14" r="2.4"/><circle cx="-14" cy="0" r="2.4"/></g>
+  </g>
+</svg>

@@ -1,0 +1,65 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "diag-warning-lamps",
+  "title": "Témoins d’alerte",
+  "summary": "Signification et conduite à tenir pour les témoins de pression d’huile, de charge, de freinage et de dysfonctionnement moteur.",
+  "keywords": [
+    "témoin",
+    "voyant",
+    "pression d’huile",
+    "témoin de charge",
+    "témoin de frein",
+    "check engine",
+    "MIL",
+    "symptôme"
+  ],
+  "blocks": [
+    {
+      "type": "table",
+      "caption": "Témoins",
+      "source": "honda-om-1999",
+      "columns": [
+        "Témoin",
+        "Signification",
+        "Conduite à tenir"
+      ],
+      "rows": [
+        [
+          "Pression d’huile",
+          "Allumé fixe moteur tournant : perte de pression, risque de dommage grave quasi immédiat. Clignotant : chute momentanée.",
+          "S’arrêter et couper le moteur au plus vite. Après une minute, contrôler le niveau d’huile et compléter. Redémarrer : si le témoin ne s’éteint pas en 10 secondes, couper et faire remorquer."
+        ],
+        [
+          "Charge",
+          "Allumé moteur tournant : la batterie n’est plus rechargée.",
+          "Voir [Alternateur et charge](page:el-charging)."
+        ],
+        [
+          "Système de freinage",
+          "Allumé frein de stationnement desserré : le plus souvent niveau de liquide bas.",
+          "Tester la pédale. Normale : contrôler le niveau et faire inspecter. Pédale anormale : voir [Freinage](page:ch-brakes), faire remorquer."
+        ],
+        [
+          "Dysfonctionnement moteur",
+          "Allumé en dehors de la phase de contrôle à la mise du contact : défaut d’un système de dépollution ou de gestion moteur.",
+          "Après un plein, vérifier le bouchon de réservoir. Sinon, rouler modérément et faire contrôler ; [lire les codes](page:diag-self-test)."
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "text": "Sur la Civic 1999 US, un bouchon de réservoir mal serré allume ce témoin, qui ne s’éteint qu’après trois trajets. Comportement non confirmé sur un calculateur EJ9."
+    }
+  ],
+  "related": [
+    "diag-self-test",
+    "eng-lubrication",
+    "el-charging",
+    "ch-brakes"
+  ],
+  "sources": [
+    "honda-om-1999"
+  ]
+}

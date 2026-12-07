@@ -1,0 +1,27 @@
+{
+  "status": "missing",
+  "updated": "2026-12-07",
+  "id": "body-dashboard",
+  "title": "Tableau de bord",
+  "summary": "Dépose du tableau de bord et du combiné d’instruments.",
+  "todo": [
+    "Dépose du combiné d’instruments.",
+    "Dépose de la planche de bord."
+  ],
+  "keywords": [
+    "tableau de bord",
+    "planche de bord",
+    "compteur",
+    "combiné d’instruments"
+  ],
+  "related": [
+    "body-care"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Aucune source publique fiable et réutilisable n’a été trouvée pour cette rubrique. Elle reste à documenter ; rien n’a été inventé pour la remplir."
+    }
+  ]
+}

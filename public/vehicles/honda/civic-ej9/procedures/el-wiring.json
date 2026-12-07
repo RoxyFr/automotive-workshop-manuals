@@ -1,0 +1,35 @@
+{
+  "status": "missing",
+  "updated": "2026-12-07",
+  "id": "el-wiring",
+  "title": "Schémas électriques",
+  "summary": "Schémas de câblage des circuits du véhicule.",
+  "todo": [
+    "Schémas électriques EJ9 (alimentation, gestion moteur, éclairage, confort).",
+    "Brochage du calculateur moteur."
+  ],
+  "keywords": [
+    "schéma électrique",
+    "câblage",
+    "faisceau",
+    "connecteur",
+    "masse",
+    "calculateur"
+  ],
+  "related": [
+    "el-fuses",
+    "el-sensors"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Aucune source publique fiable et réutilisable n’a été trouvée pour cette rubrique. Elle reste à documenter ; rien n’a été inventé pour la remplir."
+    },
+    {
+      "type": "callout",
+      "kind": "caution",
+      "text": "Les schémas électriques ne sont pas reconstitués de mémoire ni par analogie avec d’autres modèles : un schéma faux est plus dangereux qu’un schéma absent."
+    }
+  ]
+}
