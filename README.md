@@ -3,6 +3,8 @@
 Plateforme web de consultation de manuels d'atelier automobile, en français.
 Premier véhicule documenté : **Honda Civic EJ9** (hayon 3 portes, marché Europe, 1996 – 2000, moteurs D14).
 
+**Consulter le site : https://roxyfr.github.io/automotive-workshop-manuals/**
+
 L'application est un site statique : aucune base de données, aucun compte utilisateur.
 Le contenu technique est stocké sous forme de fichiers JSON et SVG, séparé de l'interface,
 et chargé à l'exécution. Un nouveau véhicule s'ajoute en déposant ses fichiers, sans recompiler l'application.
@@ -57,12 +59,14 @@ L'application est servie sur http://localhost:5173.
 | `npm run build` | Validation des données, contrôle TypeScript puis build de production dans `dist/` |
 | `npm run preview` | Sert le build de production sur http://localhost:4173 |
 | `npm run zip` | Produit une archive `release/` contenant les sources et le build |
+| `npm run deploy` | Construit et publie le site sur GitHub Pages |
 
 ### Déploiement
 
 Le dossier `dist/` est autonome : il peut être copié sur n'importe quel hébergement statique
 (GitHub Pages, Netlify, serveur Apache ou Nginx), à la racine ou dans un sous-dossier.
 Le routage utilise des URL avec `#`, aucune configuration serveur n'est nécessaire.
+La commande `npm run deploy` construit le site et le publie sur GitHub Pages (branche `gh-pages`).
 
 ## Structure
 
