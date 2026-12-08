@@ -130,7 +130,9 @@ export function SearchDialog({ onClose }: { onClose: () => void }) {
             >
               <div className="result-cat">{h.category}</div>
               <div className="result-title">
-                <Highlight text={h.title} query={q} />
+                <span>
+                  <Highlight text={h.title} query={q} />
+                </span>
                 {h.status !== 'complete' && <PageStatusBadge value={h.status} />}
               </div>
               <div className="result-excerpt">
