@@ -3,31 +3,96 @@
   "updated": "2026-12-07",
   "id": "gen-torque",
   "title": "Couples de serrage",
-  "summary": "Couples de serrage disponibles dans des sources vérifiables. La liste est volontairement limitée.",
+  "summary": "Tableau des couples de serrage disponibles, moteur, boîte et train roulant.",
   "keywords": [
-    "couple de serrage",
-    "serrage",
-    "clé dynamométrique",
-    "écrou de roue",
+    "N·m",
     "bouchon de vidange",
     "bougie",
-    "N·m",
+    "clé dynamométrique",
+    "couple de serrage",
+    "culasse",
     "kgf·m",
-    "lbf·ft"
+    "lbf·ft",
+    "poulie",
+    "rotule",
+    "serrage",
+    "volant moteur",
+    "écrou de moyeu",
+    "écrou de roue",
+    "étrier"
   ],
   "blocks": [
     {
+      "type": "callout",
+      "kind": "warning",
+      "text": "Les valeurs « Plateforme » proviennent des documents Honda des Civic US de même génération (moteurs D16Y). Vérifiez-les avant tout serrage critique sur une EJ9."
+    },
+    {
       "type": "torque",
-      "caption": "Valeurs disponibles",
+      "caption": "Moteur",
       "items": [
         {
-          "fastener": "Écrous de roue",
-          "nm": "108",
-          "kgfm": "11",
-          "lbfft": "80",
+          "fastener": "Vis de culasse",
+          "nm": "20 / 49 / 67",
+          "kgfm": "2,0 / 5,0 / 6,8",
+          "lbfft": "14 / 36 / 49",
           "confidence": "platform",
-          "source": "honda-om-1999",
-          "note": "Serrer en croix. Voir [Roues et pneumatiques](page:ch-wheels)."
+          "source": "honda-sm-9600",
+          "note": "Quatre passes, voir [Culasse](page:eng-cylinder-head). Manuel d’atelier Honda US (moteurs D16Y), p. 158. À confirmer pour le D14."
+        },
+        {
+          "fastener": "Vis de poulie de vilebrequin",
+          "nm": "20 + 90°",
+          "kgfm": "2,0 + 90°",
+          "lbfft": "14 + 90°",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Pas de clé à chocs. Manuel d’atelier Honda US (moteurs D16Y), p. 128. À confirmer pour le D14."
+        },
+        {
+          "fastener": "Vis de poulie d’arbre à cames",
+          "nm": "37",
+          "kgfm": "3,8",
+          "lbfft": "27",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 131. À confirmer pour le D14."
+        },
+        {
+          "fastener": "Vis de réglage du tendeur de distribution",
+          "nm": "44",
+          "kgfm": "4,5",
+          "lbfft": "33",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 130. À confirmer pour le D14."
+        },
+        {
+          "fastener": "Carters de distribution (M6)",
+          "nm": "9,8",
+          "kgfm": "1,0",
+          "lbfft": "7,2",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 129. À confirmer pour le D14."
+        },
+        {
+          "fastener": "Contre-écrous de culbuteurs",
+          "nm": "20 (acier) / 18 (aluminium)",
+          "kgfm": "2,0 / 1,8",
+          "lbfft": "14 / 13",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 124. À confirmer pour le D14."
+        },
+        {
+          "fastener": "Rampe de culbuteurs 8 mm / 6 mm",
+          "nm": "20 / 12",
+          "kgfm": "2,0 / 1,2",
+          "lbfft": "14 / 8,7",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 157. À confirmer pour le D14."
         },
         {
           "fastener": "Bouchon de vidange d’huile moteur (rondelle neuve)",
@@ -39,6 +104,15 @@
           "note": "Valeur des moteurs D16 « DX/LX » du manuel US ; le même manuel donne 39 N·m pour une autre version. Non confirmée pour le D14."
         },
         {
+          "fastener": "Filtre à huile",
+          "nm": "22",
+          "kgfm": "2,2",
+          "lbfft": "16",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "À la main jusqu’au contact, puis 7/8 de tour. Manuel d’atelier Honda US (moteurs D16Y), p. 235. À confirmer pour le D14."
+        },
+        {
           "fastener": "Bougies d’allumage",
           "nm": "18",
           "kgfm": "1,8",
@@ -46,19 +120,194 @@
           "confidence": "platform",
           "source": "honda-om-1999",
           "note": "Sans clé dynamométrique : 2/3 de tour après contact avec la culasse."
+        },
+        {
+          "fastener": "Volant moteur (boîte manuelle)",
+          "nm": "118",
+          "kgfm": "12,0",
+          "lbfft": "87",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "En croix, en plusieurs passes. Manuel d’atelier Honda US (moteurs D16Y), p. 579. À confirmer pour le D14."
+        }
+      ]
+    },
+    {
+      "type": "torque",
+      "caption": "Embrayage et boîte manuelle S40",
+      "items": [
+        {
+          "fastener": "Mécanisme d’embrayage (M8)",
+          "nm": "25",
+          "kgfm": "2,6",
+          "lbfft": "19",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "En croix, en plusieurs passes. Manuel d’atelier Honda US, p. 579. Même génération de châssis."
+        },
+        {
+          "fastener": "Bouchon de remplissage S40",
+          "nm": "44",
+          "kgfm": "4,5",
+          "lbfft": "33",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Rondelle neuve. Manuel d’atelier Honda US, p. 584. Même génération de châssis."
+        },
+        {
+          "fastener": "Bouchon de vidange S40",
+          "nm": "39",
+          "kgfm": "4,0",
+          "lbfft": "29",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Rondelle neuve. Manuel d’atelier Honda US, p. 584. Même génération de châssis."
+        },
+        {
+          "fastener": "Contacteur de feux de recul",
+          "nm": "25",
+          "kgfm": "2,5",
+          "lbfft": "18",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 584. Même génération de châssis."
+        }
+      ]
+    },
+    {
+      "type": "torque",
+      "caption": "Accessoires",
+      "items": [
+        {
+          "fastener": "Vis de fixation de pompe de direction assistée",
+          "nm": "24",
+          "kgfm": "2,4",
+          "lbfft": "17",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 129. À confirmer pour le D14."
+        },
+        {
+          "fastener": "Vis de blocage de l’alternateur",
+          "nm": "24",
+          "kgfm": "2,4",
+          "lbfft": "17",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 129. À confirmer pour le D14."
+        },
+        {
+          "fastener": "Écrou de fixation de l’alternateur (M10)",
+          "nm": "44",
+          "kgfm": "4,5",
+          "lbfft": "33",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 129. À confirmer pour le D14."
+        },
+        {
+          "fastener": "Support de galet",
+          "nm": "24",
+          "kgfm": "2,4",
+          "lbfft": "17",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 129. À confirmer pour le D14."
+        }
+      ]
+    },
+    {
+      "type": "torque",
+      "caption": "Train roulant et freins",
+      "items": [
+        {
+          "fastener": "Écrous de roue",
+          "nm": "108",
+          "kgfm": "11",
+          "lbfft": "80",
+          "confidence": "platform",
+          "source": "honda-om-1999",
+          "note": "Serrer en croix. Voir [Roues et pneumatiques](page:ch-wheels)."
+        },
+        {
+          "fastener": "Écrou de moyeu (M22 × 1,5)",
+          "nm": "181",
+          "kgfm": "18,5",
+          "lbfft": "134",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Écrou neuf, portée huilée, à mater après serrage. Manuel d’atelier Honda US, p. 1136. Même génération de châssis."
+        },
+        {
+          "fastener": "Vis de support d’étrier avant (M12)",
+          "nm": "108",
+          "kgfm": "11,0",
+          "lbfft": "80",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 1136. Même génération de châssis."
+        },
+        {
+          "fastener": "Vis d’étrier avant (type 5410)",
+          "nm": "32",
+          "kgfm": "3,3",
+          "lbfft": "24",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 1166. Même génération de châssis."
+        },
+        {
+          "fastener": "Écrou crénelé de rotule inférieure (M12)",
+          "nm": "49 – 59",
+          "kgfm": "5,0 – 6,0",
+          "lbfft": "36 – 43",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Serrer à la valeur basse, puis juste assez pour aligner le trou de goupille. Manuel d’atelier Honda US, p. 1136. Même génération de châssis."
+        },
+        {
+          "fastener": "Écrou crénelé en haut du pivot (M10)",
+          "nm": "39 – 47",
+          "kgfm": "4,0 – 4,8",
+          "lbfft": "29 – 35",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Même règle d’alignement. Fonction (rotule supérieure) à confirmer. Manuel d’atelier Honda US, p. 1136. Même génération de châssis."
+        },
+        {
+          "fastener": "Vis de fixation du disque",
+          "nm": "9,8",
+          "kgfm": "1,0",
+          "lbfft": "7,2",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 1136. Même génération de châssis."
+        },
+        {
+          "fastener": "Vis de purge avant",
+          "nm": "9",
+          "kgfm": "0,9",
+          "lbfft": "6,5",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 1168. Même génération de châssis."
+        },
+        {
+          "fastener": "Vis de purge arrière (tambour / disque)",
+          "nm": "7 / 9",
+          "kgfm": "0,7 / 0,9",
+          "lbfft": "5,1 / 6,5",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 1168. Même génération de châssis."
         }
       ]
     },
     {
       "type": "callout",
       "kind": "missing",
-      "title": "Couples non documentés",
-      "text": "Les couples de culasse, bielles, paliers, poulies, étriers de frein, rotules et organes de suspension n’ont pas été trouvés dans une source publique fiable. Ils ne sont pas donnés ici : utilisez la documentation officielle Honda pour ces serrages critiques."
-    },
-    {
-      "type": "callout",
-      "kind": "warning",
-      "text": "Les valeurs marquées « Plateforme » proviennent du manuel du propriétaire Honda de la Civic 1999 US (même génération, moteurs D16). Vérifiez-les avant tout serrage sur une EJ9."
+      "text": "Couples des chapeaux de paliers et de bielles, de la suspension arrière et des amortisseurs non trouvés dans une source fiable.",
+      "title": "Couples non documentés"
     }
   ],
   "related": [
@@ -67,10 +316,12 @@
     "eng-ignition"
   ],
   "sources": [
-    "honda-om-1999"
+    "honda-om-1999",
+    "honda-sm-9600"
   ],
   "todo": [
-    "Couples moteur (culasse, chapeaux de paliers et de bielles, poulie de vilebrequin, poulie d’arbre à cames).",
-    "Couples train roulant (étriers, rotules, bras, amortisseurs)."
+    "Couples des chapeaux de paliers et de bielles.",
+    "Couples de la suspension arrière et des amortisseurs.",
+    "Confirmer les couples moteur pour le D14."
   ]
 }

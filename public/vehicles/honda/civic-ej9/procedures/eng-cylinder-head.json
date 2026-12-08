@@ -3,36 +3,57 @@
   "updated": "2026-12-07",
   "id": "eng-cylinder-head",
   "title": "Culasse et soupapes",
-  "summary": "Jeu aux soupapes, joint de culasse et chambre de combustion.",
+  "summary": "Réglage du jeu aux soupapes, serrage de la culasse et contrôle de planéité.",
   "applies": "Moteurs D14",
   "keywords": [
-    "culasse",
-    "soupape",
-    "jeu aux soupapes",
-    "jeu aux culbuteurs",
-    "réglage",
-    "joint de culasse",
+    "admission",
     "chambre de combustion",
     "compression",
-    "admission",
+    "contre-écrou",
+    "couvre-culasse",
+    "culasse",
+    "jeu aux culbuteurs",
+    "jeu aux soupapes",
+    "joint de culasse",
+    "ordre de serrage",
+    "planéité",
+    "réglage",
+    "soupape",
+    "vis de culasse",
     "échappement"
   ],
   "blocks": [
     {
       "type": "specs",
-      "caption": "Valeurs disponibles",
+      "caption": "Jeu aux soupapes et culasse",
       "items": [
         {
           "label": "Jeu aux soupapes d’admission (à froid)",
-          "value": "0,20 mm",
-          "confidence": "unverified",
-          "source": "ej9ru"
+          "value": "0,18 – 0,22 mm",
+          "confidence": "verified",
+          "source": "honda-sm-9600",
+          "note": "ej9.ru donne 0,20 ± 0,02 mm pour les D14A3 / D14A4 : valeurs concordantes. Manuel d’atelier p. 48."
         },
         {
           "label": "Jeu aux soupapes d’échappement (à froid)",
-          "value": "0,25 mm",
-          "confidence": "unverified",
-          "source": "ej9ru"
+          "value": "0,23 – 0,27 mm",
+          "confidence": "verified",
+          "source": "honda-sm-9600",
+          "note": "ej9.ru donne 0,25 ± 0,02 mm pour les D14A3 / D14A4 : valeurs concordantes. Manuel d’atelier p. 48."
+        },
+        {
+          "label": "Planéité du plan de joint",
+          "value": "0,05 mm maxi",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 150. À confirmer pour le D14."
+        },
+        {
+          "label": "Hauteur de culasse",
+          "value": "92,95 – 93,05 mm",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 150. À confirmer pour le D14."
         },
         {
           "label": "Épaisseur du joint de culasse",
@@ -56,9 +77,192 @@
       ]
     },
     {
+      "type": "heading",
+      "text": "Régler le jeu aux soupapes"
+    },
+    {
       "type": "callout",
       "kind": "caution",
-      "text": "Les jeux aux soupapes ci-dessus proviennent d’une source unique non constructeur. Ne réglez pas les soupapes sur cette seule base : contrôlez la valeur dans la documentation Honda."
+      "text": "Le réglage se fait **culasse froide**, à moins de 38 °C."
+    },
+    {
+      "type": "steps",
+      "source": "honda-sm-9600",
+      "items": [
+        {
+          "text": "Déposer le couvre-culasse et le carter de distribution supérieur."
+        },
+        {
+          "text": "Amener le cylindre n° 1 au PMH : repère « UP » de la poulie d’arbre à cames en haut, repères PMH alignés sur le plan de joint de la culasse. Régler les soupapes du cylindre n° 1."
+        },
+        {
+          "text": "Pour chaque soupape : desserrer le contre-écrou, glisser la cale d’épaisseur, tourner la vis de réglage jusqu’à sentir un léger frottement sur la cale, puis serrer le contre-écrou en maintenant la vis et recontrôler."
+        },
+        {
+          "text": "Tourner le vilebrequin de 180° dans le sens anti-horaire (la poulie d’arbre à cames tourne de 90°) : le repère « UP » passe côté échappement. Régler le cylindre n° 3."
+        },
+        {
+          "text": "Tourner encore de 180° : les deux rainures PMH redeviennent visibles. Régler le cylindre n° 4."
+        },
+        {
+          "text": "Tourner encore de 180° : le repère « UP » est côté admission. Régler le cylindre n° 2."
+        },
+        {
+          "text": "Reposer le couvre-culasse et le carter. Si la poulie de vilebrequin a été déposée, la resserrer au couple prescrit.",
+          "note": "Voir [Distribution](page:eng-timing)."
+        }
+      ]
+    },
+    {
+      "type": "torque",
+      "caption": "Couples de serrage",
+      "items": [
+        {
+          "fastener": "Contre-écrous de vis de réglage (culbuteurs acier)",
+          "nm": "20",
+          "kgfm": "2,0",
+          "lbfft": "14",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "D16Y5 / D16Y8. Manuel d’atelier Honda US (moteurs D16Y), p. 124. À confirmer pour le D14."
+        },
+        {
+          "fastener": "Contre-écrous de vis de réglage (culbuteurs aluminium)",
+          "nm": "18",
+          "kgfm": "1,8",
+          "lbfft": "13",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "D16Y7 ; ne pas dépasser ce couple. Manuel d’atelier Honda US (moteurs D16Y), p. 124. À confirmer pour le D14."
+        },
+        {
+          "fastener": "Vis de rampe de culbuteurs 8 mm (filets huilés)",
+          "nm": "20",
+          "kgfm": "2,0",
+          "lbfft": "14",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Serrer de deux tours à la fois, dans l’ordre prescrit. Manuel d’atelier Honda US (moteurs D16Y), p. 157. À confirmer pour le D14."
+        },
+        {
+          "fastener": "Vis de rampe de culbuteurs 6 mm (filets huilés)",
+          "nm": "12",
+          "kgfm": "1,2",
+          "lbfft": "8,7",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 157. À confirmer pour le D14."
+        },
+        {
+          "fastener": "Vis de couvre-culasse",
+          "nm": "env. 10",
+          "kgfm": "–",
+          "lbfft": "–",
+          "confidence": "unverified",
+          "source": "ej9ru-valves",
+          "note": "Valeur indicative d’une source communautaire."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Serrer les vis de culasse"
+    },
+    {
+      "type": "figure",
+      "src": "illustrations/head-bolts.svg",
+      "title": "Ordre de serrage des vis de culasse",
+      "kind": "reconstruction",
+      "basedOn": "manuel d’atelier Honda Civic 1996-2000, ordre de serrage des vis de culasse (p. 158)",
+      "caption": "Du centre vers les extrémités, en alternant les rangées. Dessin original, non à l’échelle.",
+      "legend": [
+        {
+          "n": "1-2",
+          "label": "Vis centrales, serrées en premier et resserrées en fin de procédure"
+        },
+        {
+          "n": "3-10",
+          "label": "Vis suivantes, en s’éloignant du centre"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Serrage en quatre passes",
+      "source": "honda-sm-9600",
+      "columns": [
+        "Passe",
+        "Vis",
+        "Couple"
+      ],
+      "rows": [
+        [
+          "1",
+          "1 à 10",
+          {
+            "value": "20 N·m (2,0 kgf·m, 14 lbf·ft)",
+            "confidence": "platform",
+            "source": "honda-sm-9600"
+          }
+        ],
+        [
+          "2",
+          "1 à 10",
+          {
+            "value": "49 N·m (5,0 kgf·m, 36 lbf·ft)",
+            "confidence": "platform",
+            "source": "honda-sm-9600"
+          }
+        ],
+        [
+          "3",
+          "1 à 10",
+          {
+            "value": "67 N·m (6,8 kgf·m, 49 lbf·ft)",
+            "confidence": "platform",
+            "source": "honda-sm-9600"
+          }
+        ],
+        [
+          "4",
+          "1 et 2",
+          {
+            "value": "67 N·m",
+            "confidence": "platform",
+            "source": "honda-sm-9600"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "source": "honda-sm-9600",
+      "items": [
+        {
+          "text": "Monter un joint de culasse **neuf**, sur les pions de centrage."
+        },
+        {
+          "text": "Huiler les filets et le dessous de tête des vis, puis les serrer en quatre passes, dans l’ordre de la figure."
+        },
+        {
+          "text": "Utiliser de préférence une clé dynamométrique à lame.",
+          "note": "Si une vis grince pendant le serrage, la desserrer et recommencer depuis la première passe."
+        },
+        {
+          "text": "Collecteurs : joints neufs, écrous serrés en croix depuis le centre, en deux ou trois passes."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "title": "Couvre-culasse",
+      "text": "Déposer de la pâte à joint Honda (08718-0001 ou 0003) aux quatre angles des logements du joint, poser le couvre-culasse dans les 5 minutes, puis attendre au moins 30 minutes avant de remettre de l’huile."
+    },
+    {
+      "type": "callout",
+      "kind": "caution",
+      "text": "Couples, planéité et procédure proviennent du manuel d’atelier des Civic US (moteurs D16Y, de la même famille que le D14). Seuls les jeux aux soupapes sont confirmés pour le D14 par une seconde source."
     },
     {
       "type": "figure",
@@ -69,14 +273,17 @@
   ],
   "related": [
     "eng-overview",
-    "eng-timing"
+    "eng-timing",
+    "gen-torque"
   ],
   "sources": [
-    "ej9ru"
+    "ej9ru",
+    "honda-sm-9600",
+    "ej9ru-valves"
   ],
   "todo": [
-    "Procédure de réglage du jeu aux soupapes (position PMH, ordre de réglage).",
-    "Couple et ordre de serrage des vis de culasse.",
+    "Confirmer les couples de culasse pour le D14.",
+    "Type de culbuteurs du D14 (acier ou aluminium).",
     "Vue éclatée de la culasse."
   ]
 }

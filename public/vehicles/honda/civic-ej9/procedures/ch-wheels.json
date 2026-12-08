@@ -58,6 +58,68 @@
     },
     {
       "type": "heading",
+      "text": "Jantes et pressions"
+    },
+    {
+      "type": "specs",
+      "items": [
+        {
+          "label": "Fixation",
+          "value": "4 goujons, entraxe 100 mm (4 × 100)",
+          "confidence": "unverified",
+          "source": "ej9ru-wheels"
+        },
+        {
+          "label": "Alésage central",
+          "value": "56,1 mm",
+          "confidence": "unverified",
+          "source": "ej9ru-wheels",
+          "note": "Ne pas monter de jantes 4 × 98 : le centrage ne correspond pas."
+        },
+        {
+          "label": "Déport conseillé",
+          "value": "ET38 à ET45",
+          "confidence": "unverified",
+          "source": "ej9ru-wheels"
+        },
+        {
+          "label": "Monte d’origine citée",
+          "value": "185/60 R14",
+          "confidence": "unverified",
+          "source": "ej9ru-wheels"
+        },
+        {
+          "label": "Pression, 2 personnes et bagages",
+          "value": "AV 2,3 bar ; AR 2,2 bar",
+          "confidence": "unverified",
+          "source": "ej9ru-wheels",
+          "note": "Recopiée par la source depuis l’étiquette de portière : vérifier l’étiquette du véhicule."
+        },
+        {
+          "label": "Pression, 5 personnes et bagages",
+          "value": "AV 2,4 bar ; AR 2,3 bar",
+          "confidence": "unverified",
+          "source": "ej9ru-wheels",
+          "note": "Même remarque."
+        },
+        {
+          "label": "Voile de jante alliage",
+          "value": "0 – 0,7 mm (limite 2,0 axial / 1,5 radial)",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 64. Même génération de châssis."
+        },
+        {
+          "label": "Voile de jante acier",
+          "value": "0 – 1,0 mm",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 64. Même génération de châssis."
+        }
+      ]
+    },
+    {
+      "type": "heading",
       "text": "Roue de secours temporaire"
     },
     {
@@ -68,12 +130,6 @@
           "value": "420 kPa (4,2 kgf/cm², 60 psi)",
           "confidence": "platform",
           "source": "honda-om-1999"
-        },
-        {
-          "label": "Dimensions et pressions des pneus EJ9",
-          "value": "Non trouvées",
-          "confidence": "missing",
-          "note": "Se reporter à l’étiquette apposée sur le véhicule."
         }
       ]
     },
@@ -126,10 +182,11 @@
     "gen-maintenance"
   ],
   "sources": [
-    "honda-om-1999"
+    "honda-om-1999",
+    "honda-sm-9600",
+    "ej9ru-wheels"
   ],
   "todo": [
-    "Dimensions de pneumatiques et jantes d’origine par version.",
-    "Pressions de gonflage EJ9."
+    "Dimensions de pneumatiques et jantes d’origine par version, source constructeur."
   ]
 }

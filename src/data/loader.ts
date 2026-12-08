@@ -1,4 +1,4 @@
-import type { ManualPage, Registry, VehicleManifest, VehicleSummary } from './types';
+import type { ManualPage, Registry, Tip, VehicleManifest, VehicleSummary } from './types';
 
 /** Racine des données, relative au document (fonctionne en sous-dossier). */
 export const DATA_ROOT = 'vehicles';
@@ -66,6 +66,16 @@ export async function loadPage(vehicle: VehicleSummary, pageId: string): Promise
     throw new DataError('Identifiant de page invalide.', pageId, 400);
   }
   return fetchJson<ManualPage>(`${DATA_ROOT}/${vehicle.path}/procedures/${pageId}.json`);
+}
+
+/** Conseils du véhicule. Le fichier est facultatif : absent ou illisible, la liste est vide. */
+export async function loadTips(vehicle: VehicleSummary): Promise<Tip[]> {
+  try {
+    const data = await fetchJson<{ tips?: Tip[] }>(`${DATA_ROOT}/${vehicle.path}/tips.json`);
+    return Array.isArray(data.tips) ? data.tips : [];
+  } catch {
+    return [];
+  }
 }
 
 /** URL d'une ressource (image, schéma) du véhicule. */

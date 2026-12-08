@@ -1,12 +1,11 @@
 {
-  "status": "missing",
+  "status": "partial",
   "updated": "2026-12-07",
   "id": "tr-driveshafts",
   "title": "Arbres de transmission (cardans)",
   "summary": "Dépose et repose des arbres de transmission, soufflets de joints homocinétiques.",
   "todo": [
-    "Procédure de dépose/repose.",
-    "Couple de l’écrou de moyeu.",
+    "Procédure de dépose / repose.",
     "Remplacement des soufflets."
   ],
   "keywords": [
@@ -22,9 +21,50 @@
   ],
   "blocks": [
     {
+      "type": "torque",
+      "items": [
+        {
+          "fastener": "Écrou de moyeu (M22 × 1,5)",
+          "nm": "181",
+          "kgfm": "18,5",
+          "lbfft": "134",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 1136. Même génération de châssis."
+        },
+        {
+          "fastener": "Écrous de roue",
+          "nm": "108",
+          "kgfm": "11,0",
+          "lbfft": "80",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 1136. Même génération de châssis."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "source": "honda-sm-9600",
+      "items": [
+        {
+          "text": "Remplacer l’écrou de moyeu à chaque démontage."
+        },
+        {
+          "text": "Huiler la portée de l’écrou avant serrage."
+        },
+        {
+          "text": "Serrer au couple, puis mater la collerette de l’écrou dans la rainure de la fusée."
+        }
+      ]
+    },
+    {
       "type": "callout",
       "kind": "missing",
-      "text": "Aucune source publique fiable et réutilisable n’a été trouvée pour cette rubrique. Elle reste à documenter ; rien n’a été inventé pour la remplir."
+      "text": "Procédure de dépose / repose des arbres et remplacement des soufflets non documentés."
     }
+  ],
+  "sources": [
+    "honda-sm-9600"
   ]
 }

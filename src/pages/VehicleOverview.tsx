@@ -7,6 +7,7 @@ import { assetUrl } from '../data/loader';
 import { flattenTree } from '../data/tree';
 import { Icon } from '../ui/Icon';
 import { ConfidenceBadge } from '../ui/Status';
+import { TipCard } from '../tips/TipCard';
 import { RefList } from './Library';
 
 export function VehicleOverview() {
@@ -61,6 +62,8 @@ export function VehicleOverview() {
         </div>
 
         <p className="notice" style={{ marginTop: 24 }}>{vehicle.disclaimer}</p>
+
+        <TipCard />
 
         <h2 className="section-title">
           Sommaire du manuel

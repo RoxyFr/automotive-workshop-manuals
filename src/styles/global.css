@@ -442,3 +442,19 @@ figure.fig { margin: 0; border: 1px solid var(--rule); background: var(--surface
   .manual { display: block; }
   body { background: #fff; }
 }
+
+/* Conseil d'atelier tiré au hasard */
+.tip {
+  margin: 28px 0 0;
+  padding: 14px 18px 12px;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+}
+.tip-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.tip-head h2 { margin: 0; font-size: 0.95rem; font-weight: 600; color: var(--accent); }
+.tip-next { font-size: 0.85rem; white-space: nowrap; }
+.tip-text { margin: 8px 0 6px; font-size: 1rem; line-height: 1.55; color: var(--ink); max-width: 75ch; }
+.tip-meta { margin: 0; font-size: 0.82rem; color: var(--ink-3); }
+@media print { .tip { display: none; } }

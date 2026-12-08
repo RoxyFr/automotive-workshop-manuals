@@ -129,3 +129,14 @@ export interface FlatEntry {
   /** Titres des ancêtres, de la racine vers le parent */
   trail: { id: string; title: string }[];
 }
+
+/** Conseil pratique affiché au hasard (fichier tips.json du véhicule, facultatif). */
+export interface Tip {
+  id: string;
+  /** Texte reformulé, mise en forme en ligne autorisée */
+  text: string;
+  /** Identifiant d'une source de vehicle.json */
+  source: string;
+  /** Page du manuel à consulter pour aller plus loin */
+  page?: string;
+}

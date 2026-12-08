@@ -33,6 +33,7 @@ et chargé à l'exécution. Un nouveau véhicule s'ajoute en déposant ses fichi
 - Lecteur de manuel : sommaire repliable et filtrable, fil d'Ariane, tableaux, avertissements, liens entre pages
 - Recherche plein texte instantanée (`Ctrl K` ou `/`), tolérante aux accents et aux fautes de frappe,
   qui comprend les unités (N·m, kgf·m, lbf·ft)
+- Conseils d'atelier sourcés, affichés au hasard (« Autre conseil »)
 - Favoris et historique enregistrés dans le navigateur
 - Navigation page précédente / suivante
 - Zoom sur les illustrations (molette, pincement, clavier) et déplacement
@@ -75,6 +76,7 @@ public/vehicles/
   index.json                     registre des véhicules du catalogue
   honda/civic-ej9/
     vehicle.json                 fiche, sources, sommaire
+    tips.json                    conseils d'atelier (facultatif)
     procedures/<page>.json       une page du manuel par fichier
     illustrations/*.svg          schémas originaux
 src/
@@ -82,6 +84,7 @@ src/
   search/     index et moteur de recherche (MiniSearch)
   storage/    favoris, historique, thème (localStorage)
   manual/     rendu des pages : blocs, illustrations, sommaire
+  tips/       conseils tirés au hasard
   pages/      écrans de l'application
   app/        contexte global, barre supérieure
   styles/     feuille de style unique
@@ -98,16 +101,19 @@ Voir [docs/AJOUTER-UN-VEHICULE.md](docs/AJOUTER-UN-VEHICULE.md).
 
 | Source | Éditeur | Usage |
 | --- | --- | --- |
+| [Honda Civic 1996-2000 Service Manual](https://www.manualslib.com/manual/464698/Honda-Civic.html) | American Honda Motor Co. | Manuel d'atelier US (moteurs D16Y, boîte S40) : couples, procédures, cotes (niveau « Plateforme ») |
 | [1999 Civic Sedan — Online Reference Owner's Manual](https://techinfo.honda.com/rjanisis/pubs/om/CV9999/CV9999MAINIDX.pdf) | American Honda Motor Co. | Entretien courant, capacités, couples (niveau « Plateforme ») |
 | [Technical information EJ9](https://www.ej9.ru/en/art/technical_information) | EJ9.RU (club de propriétaires) | Caractéristiques propres à l'EJ9 |
+| EJ9.RU : [soupapes](https://www.ej9.ru/art/valve_clearances), [fusibles](https://www.ej9.ru/advice/fuses), [jantes](https://www.ej9.ru/art/disk), [défauts courants](https://www.ej9.ru/art/bolezni) | EJ9.RU | Jeux aux soupapes D14, fusibles, roues, conseils |
 | [Honda D engine](https://en.wikipedia.org/wiki/Honda_D_engine) | Wikipedia | Moteurs D14 |
 | [Honda Civic (sixth generation)](https://en.wikipedia.org/wiki/Honda_Civic_(sixth_generation)) | Wikipedia | Génération, codes châssis |
 | [Honda Civic 1.4i S specs](https://www.encycarpedia.com/honda/96-civic-1-4i-s-hatch) | encyCARpedia | Dimensions, performances |
 | [Honda OBD1 code retrieval procedure](https://2carpros.com/articles/honda-car-1990-1995-obd1-code-retrieval-procedure-and-definition-table) | 2CarPros | Codes défaut |
 | [Honda OBD1 codes](https://dannysengineportal.com/honda-obd1-codes/) | Danny's Engine Portal | Codes défaut |
 
-Aucun manuel d'atelier officiel Honda de l'EJ9 n'a été utilisé. Les rubriques qui en dépendent
-(couples moteur, schémas électriques, carrosserie) restent signalées « À compléter ».
+Le manuel d'atelier Honda utilisé couvre les Civic US de même génération (moteurs D16Y) : ses valeurs
+sont marquées « Plateforme » et restent à confirmer pour les moteurs D14. Les rubriques sans source
+(schémas électriques, carrosserie, dépose moteur) restent signalées « À compléter ».
 Les contributions sourcées sont les bienvenues.
 
 ## Avertissement

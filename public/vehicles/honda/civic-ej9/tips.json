@@ -1,0 +1,160 @@
+{
+  "tips": [
+    {
+      "id": "oil-washer",
+      "text": "Remplacez la rondelle du bouchon de vidange à **chaque** vidange : une rondelle réutilisée finit par suinter.",
+      "source": "honda-om-1999",
+      "page": "eng-lubrication"
+    },
+    {
+      "id": "crank-impact",
+      "text": "N’utilisez jamais de clé à chocs sur la vis de poulie de vilebrequin : serrez à 20 N·m, puis tournez de 90°.",
+      "source": "honda-sm-9600",
+      "page": "eng-timing"
+    },
+    {
+      "id": "belt-cold",
+      "text": "Réglez la tension de la courroie de distribution moteur **froid**, en ne tournant le vilebrequin que dans le sens anti-horaire.",
+      "source": "honda-sm-9600",
+      "page": "eng-timing"
+    },
+    {
+      "id": "belt-oil",
+      "text": "Une courroie de distribution imbibée d’huile ou de liquide de refroidissement se remplace : traitez aussi la fuite.",
+      "source": "honda-sm-9600",
+      "page": "eng-timing"
+    },
+    {
+      "id": "valves-cold",
+      "text": "Le jeu aux soupapes se règle culasse froide, en dessous de 38 °C. À chaud, la mesure est faussée.",
+      "source": "honda-sm-9600",
+      "page": "eng-cylinder-head"
+    },
+    {
+      "id": "head-creak",
+      "text": "Si une vis de culasse grince pendant le serrage, desserrez-la et reprenez le serrage depuis la première passe.",
+      "source": "honda-sm-9600",
+      "page": "eng-cylinder-head"
+    },
+    {
+      "id": "cover-sealant",
+      "text": "Couvre-culasse : posez-le dans les 5 minutes après la pâte à joint et attendez 30 minutes avant de remettre de l’huile.",
+      "source": "honda-sm-9600",
+      "page": "eng-cylinder-head"
+    },
+    {
+      "id": "bushings-ground",
+      "text": "Les fixations montées sur silentblocs se serrent définitivement voiture posée sur ses roues, sinon les silentblocs travaillent en torsion.",
+      "source": "honda-sm-9600",
+      "page": "ch-front-suspension"
+    },
+    {
+      "id": "nylstop",
+      "text": "Un écrou autobloquant démonté se remplace par un neuf.",
+      "source": "honda-sm-9600",
+      "page": "ch-front-suspension"
+    },
+    {
+      "id": "castle-nut",
+      "text": "Écrou crénelé : serrez à la valeur basse, puis continuez juste assez pour aligner la goupille. Ne desserrez jamais pour l’aligner.",
+      "source": "honda-sm-9600",
+      "page": "ch-front-suspension"
+    },
+    {
+      "id": "hub-nut",
+      "text": "L’écrou de moyeu (181 N·m) est à usage unique : écrou neuf, portée huilée, collerette matée.",
+      "source": "honda-sm-9600",
+      "page": "tr-driveshafts"
+    },
+    {
+      "id": "bleed-order",
+      "text": "Purge des freins : arrière droit, avant gauche, arrière gauche, puis avant droit. Réservoir toujours au MAX.",
+      "source": "honda-sm-9600",
+      "page": "ch-brakes"
+    },
+    {
+      "id": "disc-runout",
+      "text": "Pour mesurer le voile d’un disque, maintenez-le avec les écrous de roue serrés à 108 N·m et des rondelles.",
+      "source": "honda-sm-9600",
+      "page": "ch-brakes"
+    },
+    {
+      "id": "mtf",
+      "text": "La boîte S40 prend de l’huile Honda MTF, pas de l’huile moteur.",
+      "source": "honda-sm-9600",
+      "page": "tr-manual"
+    },
+    {
+      "id": "radiator-hot",
+      "text": "N’ouvrez jamais le bouchon de radiateur moteur chaud : le liquide sous pression peut jaillir.",
+      "source": "honda-om-1999",
+      "page": "eng-cooling"
+    },
+    {
+      "id": "fuse-rating",
+      "text": "Ne remplacez jamais un fusible par un calibre supérieur : risque d’incendie du faisceau.",
+      "source": "honda-om-1999",
+      "page": "el-fuses"
+    },
+    {
+      "id": "tyre-cold",
+      "text": "Mesurez la pression des pneus à froid ; après roulage, elle est normalement plus élevée.",
+      "source": "honda-om-1999",
+      "page": "ch-wheels"
+    },
+    {
+      "id": "rust",
+      "text": "Point faible connu : la rouille des passages de roue arrière et sous la roue de secours. Dégagez les évacuations d’eau et refaites l’étanchéité des feux arrière.",
+      "source": "ej9ru-faults",
+      "page": "body-care"
+    },
+    {
+      "id": "oil-burn",
+      "text": "Consommation d’huile : sur ces moteurs, les causes fréquentes sont les segments ou les joints de queues de soupapes.",
+      "source": "ej9ru-faults",
+      "page": "eng-lubrication"
+    },
+    {
+      "id": "white-smoke",
+      "text": "Fumée blanche à odeur sucrée : du liquide de refroidissement passe dans les cylindres, par le joint d’admission ou de culasse.",
+      "source": "ej9ru-faults",
+      "page": "diag-overheating"
+    },
+    {
+      "id": "distributor-oil",
+      "text": "De l’huile sur l’allumeur ? Le coupable est souvent un joint de couvre-culasse mal posé.",
+      "source": "ej9ru-faults",
+      "page": "eng-cylinder-head"
+    },
+    {
+      "id": "h4",
+      "text": "Des ampoules H4 hors norme peuvent faire fondre les douilles de phares : restez sur la puissance d’origine.",
+      "source": "ej9ru-faults",
+      "page": "el-lighting"
+    },
+    {
+      "id": "rear-sockets",
+      "text": "Feux arrière capricieux : vérifiez la corrosion des douilles.",
+      "source": "ej9ru-faults",
+      "page": "el-lighting"
+    },
+    {
+      "id": "alarm",
+      "text": "Démarreur ou pompe à essence coupés par temps froid : une alarme mal installée en est souvent la cause.",
+      "source": "ej9ru-faults",
+      "page": "diag-no-start"
+    },
+    {
+      "id": "windows",
+      "text": "Lève-vitres lents : nettoyez et lubrifiez les glissières avant d’accuser le moteur.",
+      "source": "ej9ru-faults",
+      "page": "body-doors"
+    },
+    {
+      "id": "wheels-98",
+      "text": "Les jantes 4 × 98 ne conviennent pas : l’EJ9 est en 4 × 100, alésage 56,1 mm.",
+      "source": "ej9ru-wheels",
+      "page": "ch-wheels"
+    }
+  ]
+}

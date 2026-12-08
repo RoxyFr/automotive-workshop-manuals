@@ -3,7 +3,8 @@
  * Vérifie la cohérence des données véhicules avant build :
  *  - registre vehicles/index.json valide, identifiants uniques ;
  *  - chaque vehicle.json : sources, arborescence, pages référencées existantes ;
- *  - chaque page : blocs connus, liens internes, sources citées, illustrations présentes.
+ *  - chaque page : blocs connus, liens internes, sources citées, illustrations présentes ;
+ *  - tips.json (facultatif) : conseils sourcés, pages existantes.
  * Usage : node scripts/validate-data.mjs   (code de sortie 1 en cas d'erreur)
  */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -148,7 +149,26 @@ if (registry) {
         }
       });
     }
-    console.log(`• ${v.brand} ${v.model} ${v.chassis} : ${pageIds.length} pages, ${Object.keys(sources).length} sources`);
+    let tipCount = 0;
+    const tipsPath = join(dir, 'tips.json');
+    if (existsSync(tipsPath)) {
+      const t = readJson(tipsPath, `${v.path}/tips.json`);
+      if (t && !Array.isArray(t.tips)) err(`${v.path}/tips.json`, 'champ « tips » manquant');
+      const tipIds = new Set();
+      for (const tip of t?.tips ?? []) {
+        const tw = `${v.id} conseil ${tip.id ?? '?'}`;
+        tipCount++;
+        if (!tip.id || !ID_RE.test(tip.id)) err(tw, 'identifiant invalide (a-z, 0-9, -)');
+        if (tipIds.has(tip.id)) err(tw, 'identifiant en double');
+        tipIds.add(tip.id);
+        if (!tip.text) err(tw, 'texte manquant');
+        if (!tip.source) err(tw, 'source manquante : un conseil doit être sourcé');
+        else if (!sources[tip.source]) err(tw, `source inconnue « ${tip.source} »`);
+        if (tip.page && !pageSet.has(tip.page)) err(tw, `page inconnue « ${tip.page} »`);
+        for (const l of inlineLinks(tip.text ?? '')) if (!pageSet.has(l)) err(tw, `lien interne cassé vers « ${l} »`);
+      }
+    }
+    console.log(`• ${v.brand} ${v.model} ${v.chassis} : ${pageIds.length} pages, ${Object.keys(sources).length} sources, ${tipCount} conseils`);
   }
 }
 

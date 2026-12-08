@@ -34,9 +34,16 @@
         {
           "label": "Capacité du réservoir",
           "value": "45 L (dont 40 L utiles)",
-          "confidence": "unverified",
+          "confidence": "verified",
           "source": "ej9ru",
-          "note": "Témoin de réserve à environ 5 L selon la même source."
+          "note": "Témoin de réserve à environ 5 L selon ej9.ru. Le manuel d’atelier Honda donne aussi 45 L (p. 53)."
+        },
+        {
+          "label": "Pression de carburant",
+          "value": "260 – 310 kPa (2,7 – 3,2 kgf/cm², 38 – 46 psi)",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Mesurée flexible de dépression du régulateur débranché. D16. Manuel d’atelier Honda US (moteurs D16Y), p. 53. À confirmer pour le D14."
         }
       ]
     },
@@ -48,7 +55,7 @@
     {
       "type": "callout",
       "kind": "missing",
-      "text": "Pression d’alimentation, résistance des injecteurs et procédure de dépressurisation du circuit non documentées."
+      "text": "Résistance des injecteurs et procédure de dépressurisation du circuit non documentées."
     }
   ],
   "related": [
@@ -58,11 +65,12 @@
   ],
   "sources": [
     "wiki-d-engine",
-    "ej9ru"
+    "ej9ru",
+    "honda-sm-9600"
   ],
   "todo": [
-    "Pression de carburant.",
     "Procédure de dépressurisation avant intervention.",
-    "Résistance des injecteurs."
+    "Résistance des injecteurs.",
+    "Pression de carburant confirmée pour le D14."
   ]
 }

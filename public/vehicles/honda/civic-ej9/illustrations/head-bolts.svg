@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="t">
+  <title id="t">Ordre de serrage des dix vis de culasse, vue de dessus</title>
+  <style>
+    .head{fill:#f3f5f6;stroke:#1b2026;stroke-width:2}
+    .port{fill:none;stroke:#8a949e;stroke-width:1.2;stroke-dasharray:5 4}
+    .bolt{fill:#ffffff;stroke:#1b2026;stroke-width:1.8}
+    .bolt1{fill:#0d5c6e;stroke:#0d5c6e;stroke-width:1.8}
+    .n{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:17px;font-weight:600;fill:#1b2026;text-anchor:middle}
+    .nw{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:17px;font-weight:600;fill:#ffffff;text-anchor:middle}
+    .lbl{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:14px;fill:#1b2026}
+    .lblc{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:14px;fill:#1b2026;text-anchor:middle}
+    .sm{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:12px;fill:#5b6570}
+    .ar{fill:none;stroke:#0d5c6e;stroke-width:2}
+  </style>
+  <!-- culasse vue de dessus -->
+  <rect class="head" x="80" y="80" width="600" height="200" rx="10"/>
+  <!-- emplacements des cylindres (repères) -->
+  <circle class="port" cx="170" cy="180" r="46"/>
+  <circle class="port" cx="310" cy="180" r="46"/>
+  <circle class="port" cx="450" cy="180" r="46"/>
+  <circle class="port" cx="590" cy="180" r="46"/>
+  <text class="sm" x="170" y="184" text-anchor="middle">cyl. 4</text>
+  <text class="sm" x="310" y="184" text-anchor="middle">cyl. 3</text>
+  <text class="sm" x="450" y="184" text-anchor="middle">cyl. 2</text>
+  <text class="sm" x="590" y="184" text-anchor="middle">cyl. 1</text>
+  <!-- rangée haute : 9 3 1 5 7 -->
+  <g>
+    <circle class="bolt" cx="100" cy="110" r="16"/><text class="n" x="100" y="116">9</text>
+    <circle class="bolt" cx="240" cy="110" r="16"/><text class="n" x="240" y="116">3</text>
+    <circle class="bolt1" cx="380" cy="110" r="16"/><text class="nw" x="380" y="116">1</text>
+    <circle class="bolt" cx="520" cy="110" r="16"/><text class="n" x="520" y="116">5</text>
+    <circle class="bolt" cx="660" cy="110" r="16"/><text class="n" x="660" y="116">7</text>
+  </g>
+  <!-- rangée basse : 8 6 2 4 10 -->
+  <g>
+    <circle class="bolt" cx="100" cy="250" r="16"/><text class="n" x="100" y="256">8</text>
+    <circle class="bolt" cx="240" cy="250" r="16"/><text class="n" x="240" y="256">6</text>
+    <circle class="bolt1" cx="380" cy="250" r="16"/><text class="nw" x="380" y="256">2</text>
+    <circle class="bolt" cx="520" cy="250" r="16"/><text class="n" x="520" y="256">4</text>
+    <circle class="bolt" cx="660" cy="250" r="16"/><text class="n" x="660" y="256">10</text>
+  </g>
+  <!-- côté distribution -->
+  <path class="ar" d="M700 180 H760"/>
+  <path d="M760 172 L774 180 L760 188 Z" fill="#0d5c6e"/>
+  <text class="lbl" x="786" y="176">Côté</text>
+  <text class="lbl" x="786" y="194">distribution</text>
+  <text class="lblc" x="380" y="54">Ordre : du centre vers les extrémités, en alternant</text>
+  <text class="lbl" x="80" y="330">Serrer en 4 passes, dans l’ordre 1 → 10 :</text>
+  <text class="lbl" x="80" y="354">20 N·m, puis 49 N·m, puis 67 N·m ; enfin, vis 1 et 2 de nouveau à 67 N·m.</text>
+  <text class="sm" x="80" y="380">Valeurs plateforme (manuel d’atelier Civic 1996-2000 US, moteurs D16Y), à confirmer sur D14.</text>
+  <text class="sm" x="80" y="404">Schéma de principe, non à l’échelle. Dessin original.</text>
+</svg>

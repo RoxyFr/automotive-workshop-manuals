@@ -5,6 +5,7 @@ import { useVehicle } from '../app/VehicleContext';
 import { loadPage } from '../data/loader';
 import { neighbours } from '../data/tree';
 import { BlockView, collectCites } from '../manual/Blocks';
+import { TipCard } from '../tips/TipCard';
 import { Icon } from '../ui/Icon';
 import { PageStatusBadge } from '../ui/Status';
 import { ErrorView, Loading } from '../ui/States';
@@ -94,6 +95,8 @@ export function ManualPageView() {
         {p.blocks.map((b, i) => (
           <BlockView key={i} b={b} cites={cites} />
         ))}
+
+        <TipCard exclude={pageId} />
 
         {p.todo && p.todo.length > 0 && (
           <>

@@ -30,7 +30,7 @@
           "value": "3,6 L",
           "confidence": "unverified",
           "source": "ej9ru",
-          "note": "auto-abc.eu : 3,3 L."
+          "note": "auto-abc.eu : 3,3 L. Manuel d’atelier Honda (D16Y5 / D16Y8) : 3,3 L avec filtre, 3,0 L sans filtre, 3,7 L après révision (p. 52)."
         },
         {
           "label": "Couple du bouchon de vidange",
@@ -38,6 +38,41 @@
           "confidence": "platform",
           "source": "honda-om-1999",
           "note": "Rondelle neuve à chaque vidange."
+        },
+        {
+          "label": "Couple du filtre à huile",
+          "value": "22 N·m",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "À la main jusqu’au contact, puis 7/8 de tour. Manuel d’atelier Honda US (moteurs D16Y), p. 235. À confirmer pour le D14."
+        },
+        {
+          "label": "Pression d’huile mini à 80 °C, au ralenti",
+          "value": "70 kPa (0,7 kgf/cm², 10 psi)",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 48. À confirmer pour le D14."
+        },
+        {
+          "label": "Pression d’huile mini à 80 °C, à 3 000 tr/min",
+          "value": "340 kPa (3,5 kgf/cm², 50 psi)",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 48. À confirmer pour le D14."
+        },
+        {
+          "label": "Vidange, utilisation normale",
+          "value": "12 000 km ou 12 mois",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Filtre une vidange sur deux. Programme US, p. 46. Programme européen non trouvé."
+        },
+        {
+          "label": "Vidange, utilisation sévère",
+          "value": "6 000 km ou 6 mois",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Filtre à chaque vidange. Programme US, p. 47."
         }
       ]
     },
@@ -107,7 +142,7 @@
           "text": "Déposer le filtre à huile (clé spécifique) et laisser s’écouler l’huile restante."
         },
         {
-          "text": "Monter un filtre neuf selon les instructions de son fabricant."
+          "text": "Monter un filtre neuf : le visser à la main jusqu’au contact du joint, puis serrer de 7/8 de tour (**22 N·m**)."
         },
         {
           "text": "Reposer le bouchon de vidange avec une rondelle neuve. Serrer à **44 N·m** (valeur plateforme, voir [Couples de serrage](page:gen-torque))."
@@ -139,10 +174,11 @@
   ],
   "sources": [
     "honda-om-1999",
-    "ej9ru"
+    "ej9ru",
+    "honda-sm-9600"
   ],
   "todo": [
-    "Référence du filtre à huile et couple de serrage du filtre.",
-    "Pression d’huile au ralenti et à 3 000 tr/min."
+    "Référence du filtre à huile EJ9.",
+    "Programme de vidange européen."
   ]
 }

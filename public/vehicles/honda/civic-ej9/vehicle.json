@@ -85,6 +85,41 @@
       "publisher": "Danny’s Engine Portal",
       "url": "https://dannysengineportal.com/honda-obd1-codes/",
       "kind": "community"
+    },
+    "honda-sm-9600": {
+      "title": "Honda Civic 1996-2000 Service Manual",
+      "publisher": "American Honda Motor Co. (consulté sur ManualsLib)",
+      "url": "https://www.manualslib.com/manual/464698/Honda-Civic.html",
+      "kind": "manufacturer",
+      "note": "Manuel d’atelier officiel, marché US, même génération que l’EJ9 (moteurs D16Y, boîte S40). Les numéros de page sont indiqués dans les notes. Valeurs moteur données au niveau « Plateforme » : à confirmer pour les moteurs D14. Texte reformulé, aucune planche reproduite."
+    },
+    "ej9ru-valves": {
+      "title": "Регулировка клапанов (réglage des soupapes) D14",
+      "publisher": "EJ9.RU (club de propriétaires)",
+      "url": "https://www.ej9.ru/art/valve_clearances",
+      "kind": "community",
+      "note": "Jeux aux soupapes des D14A3 / D14A4. Consultée le 7 décembre 2026."
+    },
+    "ej9ru-fuses": {
+      "title": "Схемы предохранителей (schémas des fusibles)",
+      "publisher": "EJ9.RU (club de propriétaires)",
+      "url": "https://www.ej9.ru/advice/fuses",
+      "kind": "community",
+      "note": "Liste commune aux Civic européennes de 6e génération, toutes carrosseries. Consultée le 7 décembre 2026."
+    },
+    "ej9ru-faults": {
+      "title": "Болезни Honda Civic (défauts courants)",
+      "publisher": "EJ9.RU (club de propriétaires)",
+      "url": "https://www.ej9.ru/art/bolezni",
+      "kind": "community",
+      "note": "Retours d’expérience de propriétaires. Consultée le 7 décembre 2026."
+    },
+    "ej9ru-wheels": {
+      "title": "Размеры дисков (колес) Civic (dimensions des jantes)",
+      "publisher": "EJ9.RU (club de propriétaires)",
+      "url": "https://www.ej9.ru/art/disk",
+      "kind": "community",
+      "note": "Fixation des roues et pressions recopiées par la source depuis l’étiquette de portière. Consultée le 7 décembre 2026."
     }
   },
   "categories": [

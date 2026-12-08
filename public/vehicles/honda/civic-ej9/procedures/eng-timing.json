@@ -1,18 +1,22 @@
 {
-  "status": "missing",
+  "status": "partial",
   "updated": "2026-12-07",
   "id": "eng-timing",
   "title": "Distribution",
-  "summary": "Distribution par courroie et arbre à cames unique.",
+  "summary": "Remplacement et tension de la courroie de distribution, repères de calage et intervalle.",
   "applies": "Moteurs D14",
   "keywords": [
+    "PMH",
+    "UP",
+    "arbre à cames",
+    "calage",
     "courroie de distribution",
     "distribution",
-    "calage",
-    "arbre à cames",
-    "tendeur",
+    "kit distribution",
     "pompe à eau",
-    "PMH"
+    "poulie de vilebrequin",
+    "tendeur",
+    "tension"
   ],
   "blocks": [
     {
@@ -27,21 +31,191 @@
         {
           "label": "Ordre d’allumage",
           "value": "1-3-4-2",
-          "confidence": "unverified",
-          "source": "ej9ru"
+          "confidence": "verified",
+          "source": "ej9ru",
+          "note": "Concordance ej9.ru (D14, cylindre 1 côté distribution) et manuel d’atelier Honda (D16Y, p. 65)."
         }
       ]
     },
     {
       "type": "callout",
-      "kind": "missing",
-      "text": "La procédure de remplacement de la courroie, les repères de calage, la tension et l’intervalle de remplacement n’ont pas été trouvés dans une source fiable. Une erreur de calage peut détruire le moteur : aucune valeur approximative n’est donnée."
+      "kind": "warning",
+      "title": "Avant de commencer",
+      "text": "Une erreur de calage peut endommager gravement le moteur. Travailler **moteur froid**, ne tourner le vilebrequin que **dans le sens anti-horaire** (vu côté poulie) et ne jamais utiliser de clé à chocs sur la vis de poulie de vilebrequin."
+    },
+    {
+      "type": "table",
+      "caption": "Intervalle de remplacement",
+      "source": "honda-sm-9600",
+      "columns": [
+        "Utilisation",
+        "Intervalle",
+        "Remarque"
+      ],
+      "rows": [
+        [
+          "Normale",
+          {
+            "value": "168 000 km (105 000 miles)",
+            "confidence": "platform",
+            "source": "honda-sm-9600"
+          },
+          "Programme US, manuel d’atelier p. 46-47."
+        ],
+        [
+          "Sévère : températures supérieures à 43 °C ou inférieures à −29 °C",
+          {
+            "value": "100 000 km (Canada) / 60 000 miles (US)",
+            "confidence": "platform",
+            "source": "honda-sm-9600"
+          },
+          "Même source."
+        ],
+        [
+          "Programme européen EJ9",
+          {
+            "value": "Non trouvé",
+            "confidence": "missing"
+          },
+          "Se reporter au carnet d’entretien du véhicule."
+        ]
+      ]
+    },
+    {
+      "type": "torque",
+      "caption": "Couples de serrage",
+      "items": [
+        {
+          "fastener": "Vis de poulie d’arbre à cames (M8 × 1,25, filets huilés)",
+          "nm": "37",
+          "kgfm": "3,8",
+          "lbfft": "27",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 131. À confirmer pour le D14."
+        },
+        {
+          "fastener": "Vis de réglage du tendeur (M10 × 1,25)",
+          "nm": "44",
+          "kgfm": "4,5",
+          "lbfft": "33",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 130. À confirmer pour le D14."
+        },
+        {
+          "fastener": "Vis de poulie de vilebrequin (M14 × 1,25)",
+          "nm": "20 + 90°",
+          "kgfm": "2,0 + 90°",
+          "lbfft": "14 + 90°",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Serrer à 20 N·m, marquer la tête au feutre, puis tourner de 90°. Pas de clé à chocs. Manuel d’atelier Honda US (moteurs D16Y), p. 128. À confirmer pour le D14."
+        },
+        {
+          "fastener": "Vis des carters de distribution (M6)",
+          "nm": "9,8",
+          "kgfm": "1,0",
+          "lbfft": "7,2",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 129. À confirmer pour le D14."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Dépose de la courroie"
+    },
+    {
+      "type": "steps",
+      "source": "honda-sm-9600",
+      "items": [
+        {
+          "text": "Amener le cylindre n° 1 au PMH : repère « UP » de la poulie d’arbre à cames en haut, repères PMH de la poulie alignés sur le plan de joint de la culasse."
+        },
+        {
+          "text": "Déposer le carénage inférieur puis les courroies d’accessoires."
+        },
+        {
+          "text": "Soutenir le moteur par un cric sous le carter d’huile, avec une cale en bois, puis déposer le carter de distribution supérieur et le support moteur supérieur.",
+          "note": "La cale évite de déformer le carter d’huile."
+        },
+        {
+          "text": "Déposer la poulie de vilebrequin, le carter de distribution inférieur et le capteur de position de vilebrequin (CKF)."
+        },
+        {
+          "text": "Desserrer la vis de réglage du tendeur d’un demi-tour (180°), repousser le tendeur pour détendre la courroie, resserrer la vis puis déposer la courroie."
+        },
+        {
+          "text": "Contrôler la pompe à eau et la courroie.",
+          "note": "Une courroie imbibée d’huile ou de liquide de refroidissement doit être remplacée, et la fuite traitée."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Repose"
+    },
+    {
+      "type": "steps",
+      "source": "honda-sm-9600",
+      "items": [
+        {
+          "text": "Aligner la rainure du pignon de vilebrequin avec l’index de la pompe à huile (cylindre n° 1 au PMH)."
+        },
+        {
+          "text": "Aligner les repères PMH de la poulie d’arbre à cames sur le plan de joint de la culasse, repère « UP » en haut."
+        },
+        {
+          "text": "Poser la courroie dans cet ordre : pignon de vilebrequin, galet tendeur, poulie de pompe à eau, poulie d’arbre à cames."
+        },
+        {
+          "text": "Desserrer puis resserrer la vis de réglage du tendeur pour laisser le ressort tendre la courroie."
+        },
+        {
+          "text": "Reposer les carters, la poulie de vilebrequin et le support moteur."
+        },
+        {
+          "text": "Faire 5 à 6 tours de vilebrequin, régler la tension (ci-dessous), puis vérifier que les repères PMH du vilebrequin et de l’arbre à cames sont de nouveau alignés."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Régler la tension"
+    },
+    {
+      "type": "steps",
+      "source": "honda-sm-9600",
+      "items": [
+        {
+          "text": "Moteur froid, faire tourner le vilebrequin de 5 à 6 tours dans le sens anti-horaire pour mettre la courroie en place, puis amener le cylindre n° 1 au PMH."
+        },
+        {
+          "text": "Desserrer la vis de réglage du tendeur de 180°."
+        },
+        {
+          "text": "Tourner le vilebrequin dans le sens anti-horaire jusqu’à faire avancer la poulie d’arbre à cames de trois dents."
+        },
+        {
+          "text": "Serrer la vis de réglage à **44 N·m**."
+        },
+        {
+          "text": "Resserrer la vis de poulie de vilebrequin au couple prescrit (20 N·m + 90°)."
+        }
+      ]
     },
     {
       "type": "figure",
       "src": "",
       "title": "Implantation de la courroie de distribution et repères de calage",
       "kind": "pending"
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "text": "Procédure reformulée d’après le manuel d’atelier Honda des Civic US 1996-2000 (moteurs D16Y, p. 128-133), dont la distribution est de même conception que celle du D14. Vérifier les repères sur le moteur avant toute intervention."
     }
   ],
   "related": [
@@ -52,11 +226,12 @@
   ],
   "sources": [
     "wiki-d-engine",
-    "ej9ru"
+    "ej9ru",
+    "honda-sm-9600"
   ],
   "todo": [
-    "Intervalle de remplacement de la courroie.",
-    "Repères de calage vilebrequin / arbre à cames.",
-    "Procédure de pose et de tension."
+    "Intervalle de remplacement du programme européen.",
+    "Confirmation des valeurs sur un moteur D14.",
+    "Illustration des repères de calage."
   ]
 }

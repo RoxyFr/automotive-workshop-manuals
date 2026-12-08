@@ -3,7 +3,7 @@
   "updated": "2026-12-07",
   "id": "tr-clutch",
   "title": "Embrayage",
-  "summary": "Commande hydraulique et contrôle du niveau de liquide d’embrayage.",
+  "summary": "Commande hydraulique, réglage de la pédale, cotes d’usure et serrage du mécanisme.",
   "applies": "Boîte manuelle",
   "keywords": [
     "embrayage",
@@ -34,9 +34,155 @@
       ]
     },
     {
+      "type": "text",
+      "text": "L’embrayage est à rattrapage automatique : l’usure du disque ne demande aucun réglage de garde au cylindre récepteur."
+    },
+    {
+      "type": "specs",
+      "caption": "Pédale d’embrayage",
+      "items": [
+        {
+          "label": "Hauteur de pédale (au plancher)",
+          "value": "165 mm",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 572. Même génération de châssis."
+        },
+        {
+          "label": "Course de pédale",
+          "value": "130 – 140 mm",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 572. Même génération de châssis."
+        },
+        {
+          "label": "Garde totale",
+          "value": "12 – 21 mm",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Dont jeu de pédale 1 – 10 mm. Manuel d’atelier Honda US, p. 572. Même génération de châssis."
+        },
+        {
+          "label": "Hauteur de débrayage",
+          "value": "83 mm mini",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 572. Même génération de châssis."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Régler la pédale"
+    },
+    {
+      "type": "steps",
+      "source": "honda-sm-9600",
+      "items": [
+        {
+          "text": "Desserrer le contre-écrou du contacteur d’embrayage, dévisser le contacteur pour libérer la pédale."
+        },
+        {
+          "text": "Régler la hauteur de pédale par la tige de commande du maître-cylindre, puis serrer son contre-écrou."
+        },
+        {
+          "text": "Visser le contacteur jusqu’au contact de la pédale, puis de 3/4 à 1 tour supplémentaire ; serrer son contre-écrou."
+        },
+        {
+          "text": "Régler le contacteur de sécurité de démarrage pour que le moteur démarre pédale enfoncée à 15 – 20 mm du plancher."
+        },
+        {
+          "text": "Contrôler la garde et la hauteur de débrayage."
+        }
+      ]
+    },
+    {
+      "type": "specs",
+      "caption": "Cotes d’usure",
+      "items": [
+        {
+          "label": "Épaisseur du disque",
+          "value": "8,5 – 9,1 mm (limite 5,5 mm)",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 577. Même génération de châssis."
+        },
+        {
+          "label": "Profondeur des rivets du disque",
+          "value": "1,3 – 1,9 mm (limite 0,2 mm)",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 577. Même génération de châssis."
+        },
+        {
+          "label": "Voile du volant moteur",
+          "value": "0,05 mm maxi (limite 0,15 mm)",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 577. Même génération de châssis."
+        },
+        {
+          "label": "Planéité du plateau de pression",
+          "value": "0,03 mm maxi (limite 0,15 mm)",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 578. Même génération de châssis."
+        },
+        {
+          "label": "Alignement des doigts du diaphragme",
+          "value": "0,6 mm maxi (limite 1,0 mm)",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 578. Même génération de châssis."
+        }
+      ]
+    },
+    {
+      "type": "torque",
+      "caption": "Couples de serrage",
+      "items": [
+        {
+          "fastener": "Contre-écrous A et B (pédale)",
+          "nm": "9,8",
+          "kgfm": "1,0",
+          "lbfft": "7,2",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 572. Même génération de châssis."
+        },
+        {
+          "fastener": "Contre-écrou C (tige de maître-cylindre)",
+          "nm": "18",
+          "kgfm": "1,8",
+          "lbfft": "13",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 572. Même génération de châssis."
+        },
+        {
+          "fastener": "Mécanisme d’embrayage (M8)",
+          "nm": "25",
+          "kgfm": "2,6",
+          "lbfft": "19",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "En croix, en plusieurs passes. Manuel d’atelier Honda US, p. 579. Même génération de châssis."
+        },
+        {
+          "fastener": "Volant moteur",
+          "nm": "118",
+          "kgfm": "12,0",
+          "lbfft": "87",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "En croix, en plusieurs passes. Manuel d’atelier Honda US, p. 579. Même génération de châssis."
+        }
+      ]
+    },
+    {
       "type": "callout",
       "kind": "missing",
-      "text": "Garde et hauteur de pédale, purge du circuit et remplacement du mécanisme non documentés."
+      "text": "Procédure de purge et dépose de la boîte pour l’accès au mécanisme non documentées."
     }
   ],
   "related": [
@@ -45,11 +191,12 @@
     "tr-manual"
   ],
   "sources": [
-    "honda-om-1999"
+    "honda-om-1999",
+    "honda-sm-9600"
   ],
   "todo": [
-    "Réglage de la pédale.",
     "Procédure de purge.",
-    "Dépose du mécanisme et du disque."
+    "Dépose de la boîte et du mécanisme.",
+    "Repérage des contre-écrous sur une illustration."
   ]
 }

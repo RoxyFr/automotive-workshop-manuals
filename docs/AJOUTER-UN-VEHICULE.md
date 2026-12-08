@@ -9,6 +9,7 @@ les mêmes fichiers dans `vehicles/` à côté de `index.html`.
 ```
 public/vehicles/<marque>/<modele>/
   vehicle.json
+  tips.json        (facultatif)
   procedures/
   illustrations/
 ```
@@ -135,12 +136,36 @@ Une valeur absente se signale par un bloc `callout` de type `missing`.
   ou `pending` (illustration à réaliser : aucun fichier requis, un cadre « à réaliser » s'affiche).
 - Utilisez des couleurs fixes et un fond blanc : l'illustration s'affiche sur fond clair dans les deux thèmes.
 
-## 6. Vérifier
+## 6. Conseils d'atelier (facultatif)
+
+`tips.json` contient des conseils courts, affichés au hasard sur la fiche du véhicule et en bas
+de chaque page du manuel, avec un bouton « Autre conseil ».
+
+```json
+{
+  "tips": [
+    {
+      "id": "oil-washer",
+      "text": "Remplacez la rondelle du bouchon de vidange à **chaque** vidange.",
+      "source": "honda-om-1999",
+      "page": "eng-lubrication"
+    }
+  ]
+}
+```
+
+- `source` est obligatoire et doit exister dans `vehicle.json` : un conseil sans source n'est pas publié.
+- `page` (facultatif) ajoute un lien « Voir … » vers la page du manuel.
+- Même règle que pour les pages : texte reformulé, aucune valeur inventée.
+
+Sans fichier `tips.json`, l'encart ne s'affiche pas.
+
+## 7. Vérifier
 
 ```bash
 npm run validate
 ```
 
 Le script contrôle le registre, les sources citées, le sommaire, les liens entre pages,
-le nombre de cellules des tableaux et la présence des illustrations. Corrigez chaque erreur signalée,
+le nombre de cellules des tableaux, la présence des illustrations et les conseils. Corrigez chaque erreur signalée,
 puis lancez `npm run dev` pour relire les pages.

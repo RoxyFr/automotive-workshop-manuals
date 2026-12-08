@@ -108,10 +108,61 @@
       ]
     },
     {
+      "type": "table",
+      "caption": "Intervalles du programme US (Civic 1996-2000)",
+      "source": "honda-sm-9600",
+      "columns": [
+        "Opération",
+        "Utilisation normale",
+        "Utilisation sévère"
+      ],
+      "rows": [
+        [
+          "Vidange d’huile moteur",
+          {
+            "value": "12 000 km / 12 mois",
+            "confidence": "platform",
+            "source": "honda-sm-9600"
+          },
+          {
+            "value": "6 000 km / 6 mois",
+            "confidence": "platform",
+            "source": "honda-sm-9600"
+          }
+        ],
+        [
+          "Filtre à huile",
+          {
+            "value": "Une vidange sur deux",
+            "confidence": "platform",
+            "source": "honda-sm-9600"
+          },
+          {
+            "value": "À chaque vidange",
+            "confidence": "platform",
+            "source": "honda-sm-9600"
+          }
+        ],
+        [
+          "Courroie de distribution",
+          {
+            "value": "168 000 km",
+            "confidence": "platform",
+            "source": "honda-sm-9600"
+          },
+          {
+            "value": "100 000 km (Canada), au-delà de 43 °C ou en dessous de −29 °C",
+            "confidence": "platform",
+            "source": "honda-sm-9600"
+          }
+        ]
+      ]
+    },
+    {
       "type": "callout",
       "kind": "missing",
-      "title": "Intervalles d’entretien",
-      "text": "Le plan d’entretien kilométrique européen de l’EJ9 (vidange, filtres, bougies, courroie de distribution, liquides) n’a pas été trouvé dans une source fiable. Les intervalles ne sont pas indiqués."
+      "title": "Programme européen",
+      "text": "Le plan d’entretien du carnet européen de l’EJ9 n’a pas été trouvé. Les intervalles ci-dessus sont ceux du marché US : en cas de doute, retenir le plus court."
     }
   ],
   "related": [
@@ -121,10 +172,10 @@
     "el-battery"
   ],
   "sources": [
-    "honda-om-1999"
+    "honda-om-1999",
+    "honda-sm-9600"
   ],
   "todo": [
-    "Plan d’entretien européen (carnet d’entretien Honda EJ9).",
-    "Intervalle de remplacement de la courroie de distribution."
+    "Plan d’entretien européen (carnet d’entretien Honda EJ9)."
   ]
 }

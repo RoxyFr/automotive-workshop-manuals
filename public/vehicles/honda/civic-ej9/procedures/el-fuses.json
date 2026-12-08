@@ -69,10 +69,296 @@
       "text": "Ne jamais monter un fusible de calibre supérieur : risque de dommages au faisceau et d’incendie."
     },
     {
+      "type": "heading",
+      "text": "Affectation des fusibles"
+    },
+    {
       "type": "callout",
-      "kind": "missing",
-      "title": "Affectation des fusibles",
-      "text": "Le tableau d’affectation et de calibre des fusibles de l’EJ9 n’a pas été trouvé dans une source fiable."
+      "kind": "caution",
+      "text": "Liste issue d’une source communautaire couvrant toutes les Civic européennes de 6e génération : certains circuits n’existent pas sur l’EJ9. « — » signifie calibre non indiqué. **Le schéma imprimé au dos du couvercle fait foi.**"
+    },
+    {
+      "type": "text",
+      "text": "La boîte intérieure, sous la colonne de direction, compte 33 mini-fusibles ; les emplacements 34 à 38 logent des fusibles de rechange."
+    },
+    {
+      "type": "table",
+      "caption": "Boîte intérieure (sous la colonne de direction)",
+      "source": "ej9ru-fuses",
+      "columns": [
+        "N°",
+        "Circuit",
+        "Calibre (A)"
+      ],
+      "rows": [
+        [
+          "1",
+          "Moteurs de réglage de siège",
+          "—"
+        ],
+        [
+          "2",
+          "Moteurs de réglage et chauffage de siège",
+          "—"
+        ],
+        [
+          "3",
+          "Non utilisé",
+          "10"
+        ],
+        [
+          "4",
+          "Feu de route droit",
+          "10"
+        ],
+        [
+          "5",
+          "Feu de route gauche",
+          "10"
+        ],
+        [
+          "6",
+          "Lave-projecteurs",
+          "—"
+        ],
+        [
+          "7",
+          "Lève-vitre arrière gauche",
+          "20"
+        ],
+        [
+          "8",
+          "Lève-vitre arrière droit",
+          "20"
+        ],
+        [
+          "9",
+          "Bobine d’allumage",
+          "15"
+        ],
+        [
+          "10",
+          "Lève-vitre avant gauche",
+          "20"
+        ],
+        [
+          "11",
+          "Lève-vitre avant droit",
+          "20"
+        ],
+        [
+          "12",
+          "Clignotants, répétiteurs",
+          "7,5"
+        ],
+        [
+          "13",
+          "Pompe à carburant ou unité SRS auxiliaire",
+          "15"
+        ],
+        [
+          "14",
+          "Non utilisé",
+          "7,5"
+        ],
+        [
+          "15",
+          "Capteur de vitesse, alternateur (IG)",
+          "7,5"
+        ],
+        [
+          "16",
+          "Relais de lunette arrière dégivrante",
+          "7,5"
+        ],
+        [
+          "17",
+          "Relais de chauffage / climatisation, rétroviseurs électriques",
+          "7,5"
+        ],
+        [
+          "18",
+          "Relais d’éclairage de jour",
+          "—"
+        ],
+        [
+          "19",
+          "Feux de recul",
+          "7,5"
+        ],
+        [
+          "20",
+          "Éclairage de jour, antibrouillards arrière",
+          "7,5"
+        ],
+        [
+          "21",
+          "Feu de croisement droit",
+          "10"
+        ],
+        [
+          "22",
+          "Feu de croisement gauche",
+          "10"
+        ],
+        [
+          "23",
+          "Unité SRS (airbags)",
+          "10"
+        ],
+        [
+          "24",
+          "Relais de lève-vitres, relais de toit ouvrant",
+          "7,5"
+        ],
+        [
+          "25",
+          "Compteur de vitesse, compte-tours",
+          "—"
+        ],
+        [
+          "26",
+          "Essuie-glace et lave-glace",
+          "20"
+        ],
+        [
+          "27",
+          "Allume-cigare",
+          "10"
+        ],
+        [
+          "28",
+          "Horloge, autoradio",
+          "—"
+        ],
+        [
+          "29",
+          "Antibrouillards arrière",
+          "7,5"
+        ],
+        [
+          "30",
+          "Éclairage du tableau de bord",
+          "7,5"
+        ],
+        [
+          "31",
+          "Circuit de démarreur",
+          "7,5"
+        ],
+        [
+          "32",
+          "Éclairage de plaque, feux de position arrière",
+          "7,5"
+        ],
+        [
+          "33",
+          "Dispositif de verrouillage",
+          "7,5"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Compartiment moteur et boîte ABS",
+      "source": "ej9ru-fuses",
+      "columns": [
+        "N°",
+        "Circuit",
+        "Calibre (A)"
+      ],
+      "rows": [
+        [
+          "41",
+          "Alimentation principale",
+          "80"
+        ],
+        [
+          "42",
+          "Contacteur d’allumage",
+          "40"
+        ],
+        [
+          "43",
+          "Éclairage intérieur, prise de diagnostic (incertain)",
+          "7,5"
+        ],
+        [
+          "44",
+          "Relais principal d’injection",
+          "15"
+        ],
+        [
+          "46",
+          "Lève-vitres",
+          "40"
+        ],
+        [
+          "47",
+          "Autoradio, boîte automatique, horloge, calculateur",
+          "7,5"
+        ],
+        [
+          "48",
+          "Boîte à fusibles intérieure",
+          "30"
+        ],
+        [
+          "50",
+          "Lunette arrière dégivrante",
+          "30"
+        ],
+        [
+          "51",
+          "Verrouillage centralisé, toit ouvrant",
+          "20"
+        ],
+        [
+          "52",
+          "Avertisseur sonore, ABS",
+          "15"
+        ],
+        [
+          "53",
+          "Clignotants",
+          "—"
+        ],
+        [
+          "54",
+          "Boîte à fusibles intérieure",
+          "40"
+        ],
+        [
+          "55",
+          "Motoventilateur",
+          "40"
+        ],
+        [
+          "56",
+          "Climatisation",
+          "20"
+        ],
+        [
+          "57",
+          "Motoventilateur de radiateur",
+          "20"
+        ],
+        [
+          "61",
+          "Pompe ABS (boîte ABS)",
+          "40"
+        ],
+        [
+          "62",
+          "Module ABS (boîte ABS)",
+          "7,5"
+        ],
+        [
+          "63",
+          "Module ABS (boîte ABS)",
+          "20"
+        ]
+      ]
     }
   ],
   "related": [
@@ -81,9 +367,10 @@
     "diag-no-start"
   ],
   "sources": [
-    "honda-om-1999"
+    "honda-om-1999",
+    "ej9ru-fuses"
   ],
   "todo": [
-    "Affectation et calibre de chaque fusible et relais EJ9."
+    "Confirmer l’affectation sur le couvercle d’une EJ9."
   ]
 }
