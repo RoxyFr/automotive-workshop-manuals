@@ -1,0 +1,157 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "eng-overview",
+  "title": "Bloc moteur D14",
+  "summary": "Architecture et cotes internes du moteur 1,4 litre D14 : bloc, embiellage, pistons.",
+  "applies": "D14A3, D14A4, D14Z1, D14Z2",
+  "keywords": [
+    "bloc moteur",
+    "bloc-cylindres",
+    "bielle",
+    "piston",
+    "hauteur de compression",
+    "vilebrequin",
+    "embiellage",
+    "cotes"
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Le D14 est un quatre cylindres en ligne monté transversalement, à un arbre à cames en tête entraîné par courroie et quatre soupapes par cylindre, sans VTEC."
+    },
+    {
+      "type": "figure",
+      "src": "illustrations/cylinder-numbering.svg",
+      "title": "Numérotation des cylindres et ordre d’allumage",
+      "kind": "schematic",
+      "caption": "Vue de dessus de principe. Ordre d’allumage 1-3-4-2 (source unique). Cylindre n° 1 côté distribution : convention de numérotation Honda, non confirmée par une source citée.",
+      "basedOn": "ej9.ru (ordre d’allumage)",
+      "legend": [
+        {
+          "n": "1",
+          "label": "Cylindre n° 1, côté courroie de distribution"
+        },
+        {
+          "n": "2",
+          "label": "Cylindre n° 2"
+        },
+        {
+          "n": "3",
+          "label": "Cylindre n° 3"
+        },
+        {
+          "n": "4",
+          "label": "Cylindre n° 4, côté boîte de vitesses"
+        }
+      ]
+    },
+    {
+      "type": "specs",
+      "caption": "Cotes internes",
+      "items": [
+        {
+          "label": "Alésage × course",
+          "value": "75,0 × 79,0 mm",
+          "confidence": "verified",
+          "source": "wiki-d-engine"
+        },
+        {
+          "label": "Cylindrée unitaire",
+          "value": "349 cm³",
+          "confidence": "verified",
+          "source": "ej9ru"
+        },
+        {
+          "label": "Longueur de bielle (entraxe)",
+          "value": "138 mm",
+          "confidence": "verified",
+          "source": "wiki-d-engine",
+          "note": "ej9.ru : 138 mm (aussi 137,7 mm)."
+        },
+        {
+          "label": "Diamètre de tête de bielle",
+          "value": "43 mm",
+          "confidence": "verified",
+          "source": "wiki-d-engine"
+        },
+        {
+          "label": "Diamètre d’axe de piston",
+          "value": "19 mm",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        },
+        {
+          "label": "Hauteur de bloc (deck)",
+          "value": "207 mm",
+          "confidence": "verified",
+          "source": "wiki-d-engine"
+        },
+        {
+          "label": "Hauteur de compression du piston",
+          "value": "29,5 mm",
+          "confidence": "verified",
+          "source": "wiki-d-engine"
+        },
+        {
+          "label": "Volume de cuvette du piston",
+          "value": "−5,4 cm³",
+          "confidence": "verified",
+          "source": "wiki-d-engine"
+        },
+        {
+          "label": "Rapport bielle / course",
+          "value": "1,75",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Repères de pistons",
+      "columns": [
+        "Moteurs",
+        "Repère"
+      ],
+      "rows": [
+        [
+          "D14A3 / D14A4",
+          {
+            "value": "P3Y",
+            "confidence": "unverified",
+            "source": "ej9ru",
+            "note": "Wikipedia donne P3Y pour le D14A4."
+          }
+        ],
+        [
+          "D14Z1 / D14Z2",
+          {
+            "value": "P3HG (ej9.ru) / « phxg » (Wikipedia)",
+            "confidence": "unverified",
+            "source": "ej9ru"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Les jeux de fonctionnement (pistons, segments, paliers, jeu axial du vilebrequin) et les limites d’usure n’ont pas été trouvés dans une source fiable."
+    }
+  ],
+  "related": [
+    "gen-specifications",
+    "eng-cylinder-head",
+    "eng-timing",
+    "eng-removal"
+  ],
+  "sources": [
+    "wiki-d-engine",
+    "ej9ru"
+  ],
+  "todo": [
+    "Jeux et limites de service du bloc et de l’embiellage.",
+    "Vue éclatée du bloc-cylindres."
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "el-charging",
+  "title": "Alternateur et charge",
+  "summary": "Comportement à adopter quand le témoin de charge s’allume.",
+  "keywords": [
+    "alternateur",
+    "charge",
+    "témoin de charge",
+    "courroie d’accessoires",
+    "régulateur",
+    "tension"
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Le témoin de charge s’allume contact mis et doit s’éteindre après le démarrage. S’il s’allume franchement moteur tournant, le système de charge ne recharge plus la batterie."
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Couper immédiatement les consommateurs : autoradio, chauffage, climatisation, dégivrage arrière."
+        },
+        {
+          "text": "Éviter d’utiliser les commandes électriques (lève-vitres)."
+        },
+        {
+          "text": "Laisser le moteur tourner sans le caler : un redémarrage déchargerait rapidement la batterie."
+        },
+        {
+          "text": "Rejoindre un garage : en limitant la consommation, quelques kilomètres restent possibles."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Courroie d’alternateur"
+    },
+    {
+      "type": "specs",
+      "items": [
+        {
+          "label": "Flèche sous 98 N, courroie usagée",
+          "value": "8,0 – 10,5 mm",
+          "confidence": "unverified",
+          "source": "honda-sm-9600",
+          "note": "Lecture de la copie numérisée à confirmer. Manuel d’atelier Honda US (moteurs D16Y), p. 65. À confirmer pour le D14."
+        },
+        {
+          "label": "Flèche sous 98 N, courroie neuve",
+          "value": "6,0 – 8,5 mm",
+          "confidence": "unverified",
+          "source": "honda-sm-9600",
+          "note": "Même remarque."
+        },
+        {
+          "label": "Tension au tensiomètre, usagée / neuve",
+          "value": "340 – 490 N / 540 – 740 N",
+          "confidence": "unverified",
+          "source": "honda-sm-9600",
+          "note": "Même remarque."
+        }
+      ]
+    },
+    {
+      "type": "torque",
+      "items": [
+        {
+          "fastener": "Vis de blocage de l’alternateur",
+          "nm": "24",
+          "kgfm": "2,4",
+          "lbfft": "17",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 129. À confirmer pour le D14."
+        },
+        {
+          "fastener": "Écrou de fixation de l’alternateur (M10)",
+          "nm": "44",
+          "kgfm": "4,5",
+          "lbfft": "33",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 129. À confirmer pour le D14."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Débit de l’alternateur, tension de régulation et procédure de dépose non documentés."
+    }
+  ],
+  "related": [
+    "el-battery",
+    "diag-warning-lamps"
+  ],
+  "sources": [
+    "honda-om-1999",
+    "honda-sm-9600"
+  ],
+  "todo": [
+    "Débit et tension de régulation.",
+    "Dépose / repose de l’alternateur.",
+    "Confirmer les valeurs de tension de courroie."
+  ]
+}

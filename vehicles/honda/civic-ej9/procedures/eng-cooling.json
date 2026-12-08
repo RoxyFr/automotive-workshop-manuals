@@ -1,0 +1,176 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "eng-cooling",
+  "title": "Refroidissement",
+  "summary": "Contrôle, appoint et remplacement du liquide de refroidissement.",
+  "keywords": [
+    "refroidissement",
+    "liquide de refroidissement",
+    "antigel",
+    "radiateur",
+    "bouchon de radiateur",
+    "vase d’expansion",
+    "purge",
+    "ventilateur",
+    "vidange circuit"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "kind": "warning",
+      "text": "Ne jamais retirer le bouchon de radiateur moteur chaud : le liquide sous pression peut jaillir et provoquer de graves brûlures."
+    },
+    {
+      "type": "specs",
+      "items": [
+        {
+          "label": "Liquide",
+          "value": "Antigel Honda, 50 % antigel / 50 % eau",
+          "confidence": "platform",
+          "source": "honda-om-1999",
+          "note": "À défaut, antigel sans silicate de grande marque pour moteurs aluminium, en dépannage seulement. Aucun additif anticorrosion."
+        },
+        {
+          "label": "Capacité du vase d’expansion",
+          "value": "0,4 L",
+          "confidence": "platform",
+          "source": "honda-om-1999"
+        },
+        {
+          "label": "Capacité, vidange",
+          "value": "3,1 L (dont 0,4 L de vase)",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "D16, boîte manuelle. Manuel d’atelier Honda US (moteurs D16Y), p. 52. À confirmer pour le D14."
+        },
+        {
+          "label": "Capacité, après révision",
+          "value": "4,2 L",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "D16, boîte manuelle. Manuel d’atelier Honda US (moteurs D16Y), p. 52. À confirmer pour le D14."
+        },
+        {
+          "label": "Tarage du bouchon de radiateur",
+          "value": "93 – 123 kPa (0,95 – 1,25 kgf/cm², 14 – 18 psi)",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 52. Même génération de châssis."
+        },
+        {
+          "label": "Thermostat : début d’ouverture",
+          "value": "76 – 80 °C",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 52. À confirmer pour le D14."
+        },
+        {
+          "label": "Thermostat : ouverture complète",
+          "value": "90 °C, levée 8,0 mm mini",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US (moteurs D16Y), p. 52. À confirmer pour le D14."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Appoint"
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Si le niveau du vase d’expansion est au repère MIN ou en dessous, compléter jusqu’au repère MAX avec le mélange préconisé."
+        },
+        {
+          "text": "Rechercher une fuite sur le circuit."
+        },
+        {
+          "text": "Si le vase est vide, contrôler aussi le niveau dans le radiateur, moteur froid."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Remplacer le liquide"
+    },
+    {
+      "type": "figure",
+      "src": "illustrations/radiator-cap.svg",
+      "title": "Ouverture du bouchon de radiateur en deux temps",
+      "kind": "schematic",
+      "basedOn": "manuel du propriétaire Honda Civic 1999 (principe)",
+      "legend": [
+        {
+          "n": "1",
+          "label": "Tourner sans appuyer jusqu’à la butée : la pression s’échappe"
+        },
+        {
+          "n": "2",
+          "label": "Appuyer et tourner pour retirer le bouchon"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Contact mis, régler la commande de température du chauffage au maximum. Couper le contact. Moteur et radiateur doivent être froids."
+        },
+        {
+          "text": "Retirer le bouchon de radiateur : le tourner sans appuyer jusqu’à la butée pour libérer la pression, puis appuyer et tourner pour le retirer."
+        },
+        {
+          "text": "Desserrer le bouchon de vidange au bas du radiateur ; le liquide s’écoule par l’ouverture du carénage inférieur."
+        },
+        {
+          "text": "Retirer le vase d’expansion de son support, le vider et le remettre en place."
+        },
+        {
+          "text": "Quand l’écoulement cesse, resserrer le bouchon de vidange."
+        },
+        {
+          "text": "Préparer le mélange : antigel et eau purifiée ou distillée à parts égales."
+        },
+        {
+          "text": "Remplir le radiateur jusqu’à la base du goulot. Faire tourner le moteur environ 30 secondes puis l’arrêter."
+        },
+        {
+          "text": "Remplir le vase d’expansion jusqu’au repère MAX ; reposer son bouchon."
+        },
+        {
+          "text": "Compléter le radiateur si nécessaire. Reposer le bouchon jusqu’à la première butée."
+        },
+        {
+          "text": "Démarrer et laisser tourner jusqu’à ce que le motoventilateur se mette en marche deux fois. Arrêter le moteur."
+        },
+        {
+          "text": "Retirer le bouchon et compléter jusqu’à la base du goulot."
+        },
+        {
+          "text": "Démarrer et maintenir 1 500 tr/min jusqu’à la mise en marche du ventilateur. Arrêter, contrôler et compléter le niveau."
+        },
+        {
+          "text": "Serrer complètement le bouchon de radiateur. Ajuster le vase d’expansion au repère MAX."
+        }
+      ]
+    }
+  ],
+  "related": [
+    "diag-overheating",
+    "gen-fluids",
+    "gen-safety"
+  ],
+  "sources": [
+    "honda-om-1999",
+    "honda-sm-9600"
+  ],
+  "todo": [
+    "Capacité du circuit pour le D14.",
+    "Température d’enclenchement du motoventilateur (lecture de la source incertaine)."
+  ]
+}

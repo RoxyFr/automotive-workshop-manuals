@@ -1,0 +1,58 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "body-care",
+  "title": "Entretien de la carrosserie et anticorrosion",
+  "summary": "Lavage, protection de la peinture et prévention de la corrosion.",
+  "keywords": [
+    "carrosserie",
+    "corrosion",
+    "rouille",
+    "lavage",
+    "cire",
+    "retouche peinture",
+    "orifices d’écoulement",
+    "dessous de caisse"
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Prévenir la corrosion"
+    },
+    {
+      "type": "text",
+      "text": "Deux facteurs favorisent la corrosion : l’humidité retenue dans les corps creux (boue, sel) et la disparition de la peinture ou des protections, à l’extérieur comme sous la caisse."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Retoucher les éclats et rayures de peinture dès leur apparition (code peinture sur le montant de porte conducteur).",
+        "Inspecter et déboucher les orifices d’écoulement au bas des portes et de la caisse.",
+        "Vérifier que les tapis et moquettes ne restent pas humides : l’humidité attaque le plancher.",
+        "Nettoyer le dessous de caisse au jet haute pression, surtout après l’hiver sur routes salées, sans endommager les capteurs et faisceaux ABS.",
+        "Faire contrôler et refaire périodiquement les protections anticorrosion du soubassement."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Lavage et protection"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Laver à l’ombre, carrosserie froide, à l’eau froide additionnée d’un détergent doux ; commencer par le haut et rincer souvent.",
+        "Retirer goudron et sève avec un produit adapté puis rincer aussitôt ; recirer ces zones.",
+        "Sécher à la peau de chamois pour éviter les traces.",
+        "Cirer dès que l’eau ne perle plus en gouttelettes.",
+        "Nettoyer la lunette arrière par mouvements horizontaux : les filaments de dégivrage et d’antenne sont collés sur le verre."
+      ]
+    }
+  ],
+  "related": [
+    "gen-identification",
+    "gen-safety"
+  ],
+  "sources": [
+    "honda-om-1999"
+  ]
+}

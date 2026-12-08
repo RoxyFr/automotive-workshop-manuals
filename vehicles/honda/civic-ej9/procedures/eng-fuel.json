@@ -1,0 +1,76 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "eng-fuel",
+  "title": "Alimentation en carburant",
+  "summary": "Injection multipoint PGM-FI, réservoir et carburant.",
+  "keywords": [
+    "injection",
+    "injecteur",
+    "PGM-FI",
+    "pompe à essence",
+    "réservoir",
+    "carburant",
+    "essence",
+    "bouchon de réservoir"
+  ],
+  "blocks": [
+    {
+      "type": "specs",
+      "items": [
+        {
+          "label": "Système",
+          "value": "Injection multipoint PGM-FI",
+          "confidence": "verified",
+          "source": "wiki-d-engine"
+        },
+        {
+          "label": "Pilotage des injecteurs",
+          "value": "Par paires (deux voies de commande)",
+          "confidence": "unverified",
+          "source": "ej9ru",
+          "note": "Appariement selon ej9.ru : 1-4 / 2-3. Wikipedia indique 1+3 / 2+4 pour le D14A3 et 1+4 / 2+3 pour le D14A4."
+        },
+        {
+          "label": "Capacité du réservoir",
+          "value": "45 L (dont 40 L utiles)",
+          "confidence": "verified",
+          "source": "ej9ru",
+          "note": "Témoin de réserve à environ 5 L selon ej9.ru. Le manuel d’atelier Honda donne aussi 45 L (p. 53)."
+        },
+        {
+          "label": "Pression de carburant",
+          "value": "260 – 310 kPa (2,7 – 3,2 kgf/cm², 38 – 46 psi)",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Mesurée flexible de dépression du régulateur débranché. D16. Manuel d’atelier Honda US (moteurs D16Y), p. 53. À confirmer pour le D14."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "text": "Après un plein, un bouchon de réservoir mal serré peut allumer le témoin de dysfonctionnement moteur. Voir [Témoins d’alerte](page:diag-warning-lamps)."
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Résistance des injecteurs et procédure de dépressurisation du circuit non documentées."
+    }
+  ],
+  "related": [
+    "eng-intake",
+    "el-sensors",
+    "diag-no-start"
+  ],
+  "sources": [
+    "wiki-d-engine",
+    "ej9ru",
+    "honda-sm-9600"
+  ],
+  "todo": [
+    "Procédure de dépressurisation avant intervention.",
+    "Résistance des injecteurs.",
+    "Pression de carburant confirmée pour le D14."
+  ]
+}

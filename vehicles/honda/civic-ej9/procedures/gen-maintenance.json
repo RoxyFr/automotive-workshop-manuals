@@ -1,0 +1,181 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "gen-maintenance",
+  "title": "Entretien périodique",
+  "summary": "Contrôles à effectuer par l’utilisateur et définition des conditions d’utilisation sévères.",
+  "keywords": [
+    "entretien",
+    "révision",
+    "contrôle",
+    "niveau",
+    "pression des pneus",
+    "conditions sévères",
+    "plan d’entretien",
+    "intervalle"
+  ],
+  "blocks": [
+    {
+      "type": "table",
+      "caption": "Contrôles courants",
+      "columns": [
+        "Contrôle",
+        "Fréquence"
+      ],
+      "rows": [
+        [
+          "Niveau d’huile moteur",
+          {
+            "value": "À chaque plein de carburant",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Niveau de liquide de refroidissement (vase d’expansion)",
+          {
+            "value": "À chaque plein de carburant",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Liquide de lave-glace",
+          {
+            "value": "Mensuel ; à chaque plein par mauvais temps",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Niveau d’ATF (boîte automatique)",
+          {
+            "value": "Mensuel",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Niveau de liquide de frein et d’embrayage",
+          {
+            "value": "Mensuel",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Pression et état des pneumatiques",
+          {
+            "value": "Mensuel",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Fonctionnement de l’éclairage",
+          {
+            "value": "Mensuel",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "État de la batterie et des cosses",
+          {
+            "value": "Mensuel",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Conditions d’utilisation sévères"
+    },
+    {
+      "type": "text",
+      "text": "Le manuel Honda prévoit un programme d’entretien renforcé si le véhicule est utilisé principalement dans l’une des conditions suivantes :"
+    },
+    {
+      "type": "list",
+      "items": [
+        "trajets de moins de 8 km, ou de moins de 16 km par temps de gel ;",
+        "températures supérieures à 32 °C ;",
+        "ralenti prolongé ou circulation en accordéon ;",
+        "galerie de toit chargée ou conduite en montagne ;",
+        "routes boueuses, poussiéreuses ou salées."
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Intervalles du programme US (Civic 1996-2000)",
+      "source": "honda-sm-9600",
+      "columns": [
+        "Opération",
+        "Utilisation normale",
+        "Utilisation sévère"
+      ],
+      "rows": [
+        [
+          "Vidange d’huile moteur",
+          {
+            "value": "12 000 km / 12 mois",
+            "confidence": "platform",
+            "source": "honda-sm-9600"
+          },
+          {
+            "value": "6 000 km / 6 mois",
+            "confidence": "platform",
+            "source": "honda-sm-9600"
+          }
+        ],
+        [
+          "Filtre à huile",
+          {
+            "value": "Une vidange sur deux",
+            "confidence": "platform",
+            "source": "honda-sm-9600"
+          },
+          {
+            "value": "À chaque vidange",
+            "confidence": "platform",
+            "source": "honda-sm-9600"
+          }
+        ],
+        [
+          "Courroie de distribution",
+          {
+            "value": "168 000 km",
+            "confidence": "platform",
+            "source": "honda-sm-9600"
+          },
+          {
+            "value": "100 000 km (Canada), au-delà de 43 °C ou en dessous de −29 °C",
+            "confidence": "platform",
+            "source": "honda-sm-9600"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "title": "Programme européen",
+      "text": "Le plan d’entretien du carnet européen de l’EJ9 n’a pas été trouvé. Les intervalles ci-dessus sont ceux du marché US : en cas de doute, retenir le plus court."
+    }
+  ],
+  "related": [
+    "gen-fluids",
+    "eng-lubrication",
+    "eng-timing",
+    "el-battery"
+  ],
+  "sources": [
+    "honda-om-1999",
+    "honda-sm-9600"
+  ],
+  "todo": [
+    "Plan d’entretien européen (carnet d’entretien Honda EJ9)."
+  ]
+}

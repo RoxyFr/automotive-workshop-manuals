@@ -1,0 +1,69 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "ch-rear-suspension",
+  "title": "Suspension arrière",
+  "summary": "Architecture et entretien de la suspension arrière.",
+  "todo": [
+    "Couples de serrage.",
+    "Parallélisme arrière.",
+    "Vue éclatée."
+  ],
+  "keywords": [
+    "suspension arrière",
+    "amortisseur arrière",
+    "bras",
+    "ressort"
+  ],
+  "related": [
+    "ch-front-suspension"
+  ],
+  "blocks": [
+    {
+      "type": "specs",
+      "items": [
+        {
+          "label": "Type",
+          "value": "Double triangulation",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Bras supérieur, bras inférieur, bras tiré et bras de compensation. Manuel d’atelier Honda US, p. 1147. Même génération de châssis."
+        },
+        {
+          "label": "Carrossage arrière",
+          "value": "−1° ± 1°",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 64. Même génération de châssis."
+        },
+        {
+          "label": "Parallélisme arrière",
+          "value": "Non retenu",
+          "confidence": "missing",
+          "note": "Valeur illisible dans la copie consultée."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        "Fixations montées sur silentblocs : serrage définitif véhicule reposant sur ses roues.",
+        "Écrous autobloquants : à remplacer à chaque démontage."
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Couples de serrage des bras et de l’amortisseur arrière non retenus : lecture de la source à confirmer."
+    },
+    {
+      "type": "figure",
+      "src": "",
+      "title": "Vue éclatée de la suspension arrière",
+      "kind": "pending"
+    }
+  ],
+  "sources": [
+    "honda-sm-9600"
+  ]
+}

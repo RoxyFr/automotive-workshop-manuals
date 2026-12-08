@@ -1,0 +1,151 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "ch-front-suspension",
+  "title": "Suspension avant",
+  "summary": "Double triangulation avant : géométrie, couples et règles de serrage.",
+  "keywords": [
+    "suspension",
+    "double triangulation",
+    "triangle",
+    "amortisseur",
+    "ressort",
+    "rotule",
+    "géométrie",
+    "parallélisme"
+  ],
+  "blocks": [
+    {
+      "type": "specs",
+      "items": [
+        {
+          "label": "Type",
+          "value": "Double triangulation",
+          "confidence": "verified",
+          "source": "wiki-civic6",
+          "note": "Wikipedia et le manuel d’atelier Honda (p. 1127) concordent."
+        },
+        {
+          "label": "Carrossage avant",
+          "value": "0°00′ ± 1°",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 64. Même génération de châssis."
+        },
+        {
+          "label": "Chasse",
+          "value": "1°40′ ± 1°",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 64. Même génération de châssis."
+        },
+        {
+          "label": "Parallélisme avant",
+          "value": "Non retenu",
+          "confidence": "missing",
+          "note": "Valeur illisible dans la copie consultée."
+        },
+        {
+          "label": "Jeu axial du roulement de roue",
+          "value": "0 – 0,05 mm",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 1136. Même génération de châssis."
+        }
+      ]
+    },
+    {
+      "type": "torque",
+      "caption": "Pivot et moyeu",
+      "items": [
+        {
+          "fastener": "Écrou de moyeu (M22 × 1,5)",
+          "nm": "181",
+          "kgfm": "18,5",
+          "lbfft": "134",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Écrou neuf, portée huilée, à mater après serrage. Manuel d’atelier Honda US, p. 1136. Même génération de châssis."
+        },
+        {
+          "fastener": "Vis de support d’étrier (M12)",
+          "nm": "108",
+          "kgfm": "11,0",
+          "lbfft": "80",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 1136. Même génération de châssis."
+        },
+        {
+          "fastener": "Écrou crénelé de rotule inférieure (M12)",
+          "nm": "49 – 59",
+          "kgfm": "5,0 – 6,0",
+          "lbfft": "36 – 43",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 1136. Même génération de châssis."
+        },
+        {
+          "fastener": "Écrou crénelé en haut du pivot (M10)",
+          "nm": "39 – 47",
+          "kgfm": "4,0 – 4,8",
+          "lbfft": "29 – 35",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Fonction (rotule supérieure) à confirmer. Manuel d’atelier Honda US, p. 1136. Même génération de châssis."
+        },
+        {
+          "fastener": "Écrous de roue",
+          "nm": "108",
+          "kgfm": "11,0",
+          "lbfft": "80",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 1136. Même génération de châssis."
+        },
+        {
+          "fastener": "Vis du déflecteur de disque",
+          "nm": "5",
+          "kgfm": "0,5",
+          "lbfft": "3,6",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 1136. Même génération de châssis."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Règles de serrage"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Écrous crénelés : serrer à la valeur basse, puis seulement jusqu’à aligner le trou de goupille. Ne jamais desserrer pour l’aligner. Goupille neuve.",
+        "Fixations montées sur silentblocs : serrage définitif véhicule reposant sur ses roues.",
+        "Écrous autobloquants : à remplacer à chaque démontage."
+      ]
+    },
+    {
+      "type": "figure",
+      "src": "",
+      "title": "Vue éclatée de la suspension avant",
+      "kind": "pending"
+    }
+  ],
+  "related": [
+    "ch-rear-suspension",
+    "ch-steering",
+    "gen-torque",
+    "tr-driveshafts"
+  ],
+  "sources": [
+    "wiki-civic6",
+    "honda-sm-9600"
+  ],
+  "todo": [
+    "Parallélisme avant.",
+    "Couples des bras et de l’amortisseur.",
+    "Vue éclatée."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "tr-differential",
+  "title": "Différentiel",
+  "summary": "Rapports de pont.",
+  "keywords": [
+    "différentiel",
+    "couple final",
+    "rapport de pont",
+    "pont"
+  ],
+  "blocks": [
+    {
+      "type": "specs",
+      "items": [
+        {
+          "label": "Couple final, boîte manuelle S40",
+          "value": "4,058",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        },
+        {
+          "label": "Couple final, boîte automatique S4PA",
+          "value": "3,937",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Jeux, précharge des roulements et procédures de remise en état non documentés."
+    }
+  ],
+  "related": [
+    "tr-manual",
+    "tr-automatic",
+    "tr-driveshafts"
+  ],
+  "sources": [
+    "ej9ru"
+  ]
+}

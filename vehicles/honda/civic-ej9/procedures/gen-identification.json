@@ -1,0 +1,200 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "gen-identification",
+  "title": "Identification du véhicule",
+  "summary": "Code châssis, codes moteur et emplacement des numéros d’identification.",
+  "applies": "Toutes versions EJ9",
+  "keywords": [
+    "VIN",
+    "numéro de série",
+    "code châssis",
+    "plaque constructeur",
+    "numéro moteur",
+    "code peinture",
+    "EJ9",
+    "D14A3",
+    "D14A4",
+    "D14Z1",
+    "D14Z2"
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "text": "**EJ9** est le code châssis attribué par Honda à la Civic de sixième génération à hayon, en version européenne équipée du moteur 1,4 litre (finitions 1.4i et 1.4iS). Le code apparaît en tête du numéro de modèle sur la plaque constructeur."
+    },
+    {
+      "type": "specs",
+      "caption": "Identification",
+      "items": [
+        {
+          "label": "Code châssis",
+          "value": "EJ9",
+          "confidence": "verified",
+          "source": "wiki-civic6",
+          "note": "Cité parmi les codes de la Civic 3 portes à hayon ; confirmé par ej9.ru."
+        },
+        {
+          "label": "Carrosserie",
+          "value": "Hayon 3 portes, 5 places",
+          "confidence": "verified",
+          "source": "ej9ru"
+        },
+        {
+          "label": "Génération",
+          "value": "Civic 6e génération (production sept. 1995 – août 2000)",
+          "confidence": "verified",
+          "source": "wiki-civic6"
+        },
+        {
+          "label": "Années de commercialisation EJ9",
+          "value": "1996 – 2000",
+          "confidence": "unverified",
+          "source": "ej9ru",
+          "note": "ej9.ru indique une production 1996–1998 puis une phase restylée jusqu’en 2001 ; Wikipedia indique 1996–2000 selon les moteurs."
+        },
+        {
+          "label": "Direction",
+          "value": "Conduite à gauche, direction assistée",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Codes moteur rencontrés sur l’EJ9",
+      "columns": [
+        "Code moteur",
+        "Finition",
+        "Période",
+        "Puissance"
+      ],
+      "rows": [
+        [
+          "D14A3",
+          "1.4i",
+          {
+            "value": "1996 – 1998",
+            "confidence": "unverified",
+            "source": "wiki-d-engine",
+            "note": "Wikipedia : 1996–2000 ; ej9.ru : phase 1 (1996–1998)."
+          },
+          {
+            "value": "75 PS",
+            "source": "wiki-d-engine"
+          }
+        ],
+        [
+          "D14A4",
+          "1.4iS",
+          {
+            "value": "1996 – 1998",
+            "source": "wiki-d-engine"
+          },
+          {
+            "value": "90 PS",
+            "source": "wiki-d-engine"
+          }
+        ],
+        [
+          "D14Z1",
+          "1.4i (restylée)",
+          {
+            "value": "1999 – 2000",
+            "source": "wiki-d-engine"
+          },
+          {
+            "value": "75 PS",
+            "source": "wiki-d-engine"
+          }
+        ],
+        [
+          "D14Z2",
+          "1.4iS (restylée)",
+          {
+            "value": "1999 – 2000",
+            "source": "wiki-d-engine"
+          },
+          {
+            "value": "90 PS",
+            "source": "wiki-d-engine"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "text": "D’après Wikipedia, les D14A3 et D14A4 (comme les D14Z1 et D14Z2) sont identiques à l’exception d’un joint de boîtier papillon qui limite l’admission sur la version 75 PS. Ce point n’a pas été recoupé par une seconde source."
+    },
+    {
+      "type": "heading",
+      "text": "Emplacement des numéros"
+    },
+    {
+      "type": "table",
+      "caption": "Numéros d’identification",
+      "columns": [
+        "Numéro",
+        "Emplacement"
+      ],
+      "rows": [
+        [
+          "Numéro d’identification (VIN, 17 caractères)",
+          {
+            "value": "Frappé sur la cloison du compartiment moteur ; reporté sur l’étiquette de certification",
+            "confidence": "platform",
+            "source": "honda-om-1999",
+            "note": "Sur les modèles US, une plaque est aussi visible à travers le pare-brise ; emplacement non confirmé sur EJ9."
+          }
+        ],
+        [
+          "Numéro moteur",
+          {
+            "value": "Frappé sur le bloc-cylindres",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Numéro de boîte de vitesses",
+          {
+            "value": "Étiquette sur le dessus de la boîte",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Code peinture",
+          {
+            "value": "Autocollant sur le montant de porte côté conducteur",
+            "confidence": "platform",
+            "source": "honda-om-1999"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "figure",
+      "src": "",
+      "title": "Emplacements des plaques et numéros sur l’EJ9",
+      "kind": "pending"
+    }
+  ],
+  "related": [
+    "gen-specifications",
+    "gen-dimensions",
+    "eng-overview"
+  ],
+  "sources": [
+    "wiki-civic6",
+    "wiki-d-engine",
+    "ej9ru",
+    "honda-om-1999"
+  ],
+  "todo": [
+    "Confirmer l’emplacement de la plaque constructeur et du VIN sur un véhicule européen.",
+    "Décoder la structure du numéro de modèle européen."
+  ]
+}

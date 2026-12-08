@@ -1,0 +1,121 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "el-battery",
+  "title": "Batterie et démarrage de secours",
+  "summary": "Entretien de la batterie et démarrage avec une batterie d’appoint.",
+  "keywords": [
+    "batterie",
+    "cosse",
+    "borne",
+    "démarrage de secours",
+    "câbles",
+    "booster",
+    "recharge",
+    "sulfatation",
+    "code autoradio"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "kind": "warning",
+      "text": "La batterie dégage de l’hydrogène explosif. Aucune flamme, étincelle ni cigarette à proximité. Porter des vêtements de protection et une protection du visage."
+    },
+    {
+      "type": "heading",
+      "text": "Entretien"
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Contrôler chaque mois l’état de la batterie (indicateur de charge s’il existe, voir l’étiquette de la batterie) et l’absence de corrosion sur les cosses."
+        },
+        {
+          "text": "En cas de dépôt blanc ou jaunâtre : couvrir les bornes d’une solution d’eau et de bicarbonate de soude, attendre la fin de l’effervescence, rincer à l’eau claire et sécher."
+        },
+        {
+          "text": "Si la corrosion est importante : débrancher les câbles, **borne négative en premier**, nettoyer les bornes à la brosse métallique, rebrancher (négative en dernier), serrer et graisser les bornes."
+        },
+        {
+          "text": "Pour recharger la batterie avec un chargeur, débrancher les deux câbles du véhicule.",
+          "note": "Une recharge câbles branchés peut endommager les calculateurs."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Démarrage avec une batterie d’appoint"
+    },
+    {
+      "type": "figure",
+      "src": "illustrations/jump-start.svg",
+      "title": "Ordre de branchement des câbles de démarrage",
+      "kind": "schematic",
+      "basedOn": "manuel du propriétaire Honda Civic 1999 (ordre de branchement)",
+      "legend": [
+        {
+          "n": "1",
+          "label": "Câble rouge sur la borne + de la batterie d’appoint"
+        },
+        {
+          "n": "2",
+          "label": "Autre extrémité sur la borne + de la batterie déchargée"
+        },
+        {
+          "n": "3",
+          "label": "Câble noir sur la borne − de la batterie d’appoint"
+        },
+        {
+          "n": "4",
+          "label": "Autre extrémité sur la tresse de masse du moteur, loin de la batterie"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Vérifier l’état de la batterie. Par grand froid, ne pas tenter de démarrage si l’électrolyte semble gelé : la batterie pourrait éclater."
+        },
+        {
+          "text": "Couper tous les consommateurs (chauffage, climatisation, autoradio, éclairage). Point mort ou position P, frein de stationnement serré."
+        },
+        {
+          "text": "Brancher le premier câble sur la borne + de la batterie d’appoint, puis sur la borne + de la batterie du véhicule."
+        },
+        {
+          "text": "Brancher le second câble sur la borne − de la batterie d’appoint, puis sur la tresse de masse du moteur. Ne le brancher sur aucune autre pièce du moteur."
+        },
+        {
+          "text": "Si la batterie d’appoint est sur un autre véhicule, faire tourner son moteur à régime de ralenti accéléré."
+        },
+        {
+          "text": "Démarrer. Si le démarreur tourne lentement, vérifier le contact métal sur métal des pinces."
+        },
+        {
+          "text": "Une fois le moteur lancé, débrancher le câble négatif du véhicule puis de la batterie d’appoint, puis le câble positif du véhicule et enfin de la batterie d’appoint."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "text": "Un véhicule à boîte automatique ne peut pas être démarré en le poussant ou en le tractant."
+    }
+  ],
+  "related": [
+    "el-starting",
+    "el-charging",
+    "gen-safety",
+    "diag-no-start"
+  ],
+  "sources": [
+    "honda-om-1999"
+  ],
+  "todo": [
+    "Capacité et type de la batterie d’origine EJ9."
+  ]
+}

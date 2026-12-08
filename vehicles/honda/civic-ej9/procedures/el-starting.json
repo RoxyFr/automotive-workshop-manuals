@@ -1,0 +1,48 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "el-starting",
+  "title": "Démarreur",
+  "summary": "Vérifications quand le démarreur ne tourne pas ou tourne lentement.",
+  "keywords": [
+    "démarreur",
+    "solénoïde",
+    "contacteur d’embrayage",
+    "interrupteur",
+    "clic",
+    "démarrage"
+  ],
+  "blocks": [
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Boîte manuelle : la pédale d’embrayage doit être enfoncée à fond, sinon le démarreur ne fonctionne pas. Boîte automatique : levier sur P ou N."
+        },
+        {
+          "text": "Contact mis, allumer les projecteurs. S’ils sont très faibles ou éteints, la batterie est déchargée : voir [démarrage de secours](page:el-battery)."
+        },
+        {
+          "text": "Actionner le démarreur. Si les projecteurs ne faiblissent pas, contrôler les fusibles. Fusibles bons : défaut probable du circuit du contacteur ou du démarreur."
+        },
+        {
+          "text": "Si les projecteurs faiblissent nettement ou s’éteignent : batterie déchargée ou cosses oxydées."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Contrôle électrique du démarreur, dépose et couples de fixation non documentés."
+    }
+  ],
+  "related": [
+    "diag-no-start",
+    "el-battery",
+    "el-fuses"
+  ],
+  "sources": [
+    "honda-om-1999"
+  ]
+}

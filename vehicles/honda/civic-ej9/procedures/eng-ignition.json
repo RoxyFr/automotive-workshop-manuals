@@ -1,0 +1,99 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "eng-ignition",
+  "title": "Allumage et bougies",
+  "summary": "Remplacement des bougies d’allumage.",
+  "keywords": [
+    "bougie",
+    "bougies",
+    "allumage",
+    "écartement",
+    "NGK",
+    "Denso",
+    "antiparasite",
+    "capuchon de bougie"
+  ],
+  "blocks": [
+    {
+      "type": "specs",
+      "items": [
+        {
+          "label": "Couple de serrage",
+          "value": "18 N·m",
+          "confidence": "platform",
+          "source": "honda-om-1999"
+        },
+        {
+          "label": "Douille",
+          "value": "16 mm (5/8 in)",
+          "confidence": "platform",
+          "source": "honda-om-1999"
+        },
+        {
+          "label": "Référence et écartement pour D14",
+          "value": "Non trouvés",
+          "confidence": "missing",
+          "note": "Le manuel US 1999 donne NGK ZFR5F-11 / Denso KJ16CR-L11 et 1,1 mm pour les moteurs D16 : ne pas transposer au D14 sans vérification."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "src": "illustrations/spark-plug.svg",
+      "title": "Écartement des électrodes",
+      "kind": "schematic",
+      "legend": [
+        {
+          "n": "1",
+          "label": "Électrode centrale"
+        },
+        {
+          "n": "2",
+          "label": "Électrode de masse"
+        },
+        {
+          "n": "3",
+          "label": "Écartement, mesuré au jeu de cales"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Nettoyer les saletés et l’huile autour des capuchons de bougies."
+        },
+        {
+          "text": "Retirer le capuchon en le tirant bien droit."
+        },
+        {
+          "text": "Déposer la bougie avec une douille à bougie de 16 mm."
+        },
+        {
+          "text": "Engager la bougie neuve à la main pour ne pas fausser le filetage."
+        },
+        {
+          "text": "Serrer à **18 N·m**. Sans clé dynamométrique : 2/3 de tour après contact avec la culasse.",
+          "note": "Trop peu serrée, la bougie surchauffe ; trop serrée, elle abîme le filetage de la culasse."
+        },
+        {
+          "text": "Remettre le capuchon. Recommencer pour les trois autres bougies."
+        }
+      ]
+    }
+  ],
+  "related": [
+    "gen-torque",
+    "el-sensors",
+    "diag-codes"
+  ],
+  "sources": [
+    "honda-om-1999"
+  ],
+  "todo": [
+    "Référence de bougie et écartement pour le D14.",
+    "Calage de l’allumage au ralenti."
+  ]
+}

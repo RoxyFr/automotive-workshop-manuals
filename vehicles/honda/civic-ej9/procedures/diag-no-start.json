@@ -1,0 +1,84 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "diag-no-start",
+  "title": "Le moteur ne démarre pas",
+  "summary": "Recherche de panne selon le comportement du démarreur.",
+  "keywords": [
+    "ne démarre pas",
+    "panne de démarrage",
+    "démarreur",
+    "batterie",
+    "carburant",
+    "pompe à essence",
+    "symptôme",
+    "diagnostic"
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Le diagnostic se divise en deux cas selon ce que l’on entend en tournant la clé en position de démarrage."
+    },
+    {
+      "type": "table",
+      "caption": "Recherche de panne",
+      "source": "honda-om-1999",
+      "columns": [
+        "Symptôme",
+        "Cause possible",
+        "Vérification"
+      ],
+      "rows": [
+        [
+          "Rien ne se passe, clic ou démarreur très lent",
+          "Sécurité de démarrage",
+          "Boîte manuelle : pédale d’embrayage enfoncée à fond. Boîte automatique : levier sur P ou N."
+        ],
+        [
+          "",
+          "Batterie déchargée",
+          "Contact mis, projecteurs allumés : s’ils sont faibles ou éteints, voir [démarrage de secours](page:el-battery)."
+        ],
+        [
+          "",
+          "Fusible, circuit du contacteur ou démarreur",
+          "Si les projecteurs ne faiblissent pas au démarrage : contrôler les [fusibles](page:el-fuses), puis faire contrôler le circuit."
+        ],
+        [
+          "",
+          "Cosses oxydées ou batterie faible",
+          "Si les projecteurs faiblissent nettement ou s’éteignent au démarrage : contrôler batterie et cosses."
+        ],
+        [
+          "Le démarreur tourne normalement mais le moteur ne part pas",
+          "Mauvaise procédure de démarrage",
+          "Reprendre la procédure de démarrage du manuel du propriétaire."
+        ],
+        [
+          "",
+          "Panne de carburant",
+          "Contact mis une minute, lire la jauge : le témoin de réserve peut être défaillant."
+        ],
+        [
+          "",
+          "Défaut électrique (pompe à carburant non alimentée)",
+          "Contrôler tous les fusibles."
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "text": "Si aucune de ces vérifications n’aboutit, lire les [codes défaut](page:diag-self-test) avant de remplacer une pièce."
+    }
+  ],
+  "related": [
+    "el-starting",
+    "el-battery",
+    "el-fuses",
+    "diag-self-test"
+  ],
+  "sources": [
+    "honda-om-1999"
+  ]
+}

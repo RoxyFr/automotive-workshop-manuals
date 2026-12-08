@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-labelledby="t">
+  <title id="t">Lecture d’un code défaut clignotant : exemple du code 14</title>
+  <style>
+    .axis{stroke:#1b2026;stroke-width:1.2;fill:none}
+    .sig{stroke:#0d5c6e;stroke-width:2.4;fill:none;stroke-linejoin:miter}
+    .lon{fill:#0d5c6e;opacity:.12}
+    .grid{stroke:#c7ced4;stroke-width:1;stroke-dasharray:3 4}
+    .lbl{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:14px;fill:#1b2026}
+    .b{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:15px;font-weight:600;fill:#0d5c6e;text-anchor:middle}
+    .sm{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:12px;fill:#5b6570}
+    .brace{fill:none;stroke:#1b2026;stroke-width:1}
+  </style>
+  <text class="lbl" x="40" y="70">Témoin</text>
+  <text class="sm" x="40" y="88">allumé</text>
+  <text class="sm" x="40" y="168">éteint</text>
+  <path class="grid" d="M110 84 H860 M110 164 H860"/>
+  <path class="axis" d="M110 190 H870"/>
+  <!-- 1 long, pause, 4 courts, pause longue, répétition -->
+  <path class="sig" d="M110 164 H140 V84 H260 V164 H340 V84 H370 V164 H400 V84 H430 V164 H460 V84 H490 V164 H520 V84 H550 V164 H700 V84 H820 V164 H860"/>
+  <rect class="lon" x="140" y="84" width="120" height="80"/>
+  <rect class="lon" x="700" y="84" width="120" height="80"/>
+  <path class="brace" d="M140 210 V220 H260 V210 M340 210 V220 H550 V210 M550 210 V220 H700 V210"/>
+  <text class="b" x="200" y="244">1 long = 10</text>
+  <text class="b" x="445" y="244">4 courts = 4</text>
+  <text class="b" x="625" y="244">pause</text>
+  <text class="b" x="760" y="244">répétition</text>
+  <text class="lbl" x="40" y="292">Code lu : 10 + 4 = 14 (vanne de régulation du ralenti, voir la table des codes).</text>
+  <text class="sm" x="40" y="316">Chronogramme de principe : les durées réelles des clignotements ne sont pas documentées.</text>
+</svg>

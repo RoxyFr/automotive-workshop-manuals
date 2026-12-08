@@ -1,0 +1,31 @@
+{
+  "status": "missing",
+  "updated": "2026-12-07",
+  "id": "el-lighting",
+  "title": "Éclairage",
+  "summary": "Ampoules, remplacement et réglage des projecteurs.",
+  "todo": [
+    "Tableau des ampoules EJ9 (type et puissance).",
+    "Remplacement des ampoules.",
+    "Réglage des projecteurs."
+  ],
+  "keywords": [
+    "ampoule",
+    "phare",
+    "projecteur",
+    "feu",
+    "clignotant",
+    "éclairage",
+    "H4"
+  ],
+  "related": [
+    "el-fuses"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Aucune source publique fiable et réutilisable n’a été trouvée pour cette rubrique. Elle reste à documenter ; rien n’a été inventé pour la remplir."
+    }
+  ]
+}

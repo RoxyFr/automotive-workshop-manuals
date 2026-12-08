@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-labelledby="t">
+  <title id="t">Lecture du marquage normalisé d’un pneumatique (exemple 185/60 R14 82H)</title>
+  <style>
+    .side{fill:#2f363d}
+    .rimc{fill:#e9edf0;stroke:#1b2026;stroke-width:1.6}
+    .mk{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:44px;font-weight:600;fill:#e8ecef;letter-spacing:2px}
+    .lead{fill:none;stroke:#0d5c6e;stroke-width:1.2}
+    .call circle{fill:#fff;stroke:#0d5c6e;stroke-width:1.6}.call text{font-family:'IBM Plex Sans',Arial,sans-serif;font-size:13px;font-weight:600;text-anchor:middle;fill:#0d5c6e}
+    .lbl{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:14px;fill:#1b2026}
+    .sm{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:12px;fill:#5b6570}
+  </style>
+  <!-- Portion de flanc -->
+  <path class="side" d="M30 40 H870 V190 H30 Z"/>
+  <path class="rimc" d="M30 190 H870 V230 H30 Z"/>
+  <text class="mk" x="150" y="135">185</text>
+  <text class="mk" x="252" y="135">/</text>
+  <text class="mk" x="282" y="135">60</text>
+  <text class="mk" x="370" y="135">R</text>
+  <text class="mk" x="420" y="135">14</text>
+  <text class="mk" x="540" y="135">82</text>
+  <text class="mk" x="608" y="135">H</text>
+  <!-- repères -->
+  <path class="lead" d="M190 145 V270"/><g class="call" transform="translate(190 284)"><circle r="13"/><text y="4.5">1</text></g>
+  <path class="lead" d="M310 145 V270"/><g class="call" transform="translate(310 284)"><circle r="13"/><text y="4.5">2</text></g>
+  <path class="lead" d="M386 145 V270"/><g class="call" transform="translate(386 284)"><circle r="13"/><text y="4.5">3</text></g>
+  <path class="lead" d="M446 145 V270"/><g class="call" transform="translate(446 284)"><circle r="13"/><text y="4.5">4</text></g>
+  <path class="lead" d="M566 145 V270"/><g class="call" transform="translate(566 284)"><circle r="13"/><text y="4.5">5</text></g>
+  <path class="lead" d="M624 145 V270"/><g class="call" transform="translate(624 284)"><circle r="13"/><text y="4.5">6</text></g>
+  <text class="lbl" x="40" y="330">1 largeur (mm) · 2 série (%) · 3 radial · 4 jante (pouces) · 5 indice de charge · 6 indice de vitesse</text>
+  <text class="sm" x="40" y="24">Exemple de lecture uniquement : ce marquage n’est pas la monte d’origine documentée de l’EJ9.</text>
+</svg>

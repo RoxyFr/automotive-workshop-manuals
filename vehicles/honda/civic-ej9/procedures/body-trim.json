@@ -1,0 +1,26 @@
+{
+  "status": "missing",
+  "updated": "2026-12-07",
+  "id": "body-trim",
+  "title": "Garnitures",
+  "summary": "Garnitures intérieures et extérieures.",
+  "todo": [
+    "Dépose des garnitures de pavillon, de montants et de coffre."
+  ],
+  "keywords": [
+    "garniture",
+    "pavillon",
+    "moquette",
+    "agrafe"
+  ],
+  "related": [
+    "body-care"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Aucune source publique fiable et réutilisable n’a été trouvée pour cette rubrique. Elle reste à documenter ; rien n’a été inventé pour la remplir."
+    }
+  ]
+}

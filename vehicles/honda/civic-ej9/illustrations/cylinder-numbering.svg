@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="t">
+  <title id="t">Moteur D14 : numérotation des cylindres et ordre d’allumage 1-3-4-2 (vue de dessus)</title>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 Z" fill="#0d5c6e"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#1b2026"/></marker>
+  </defs>
+  <style>
+    .o{fill:#ffffff;stroke:#1b2026;stroke-width:1.8;stroke-linejoin:round}
+    .f{fill:#e9edf0;stroke:#1b2026;stroke-width:1.4}
+    .d{fill:none;stroke:#1b2026;stroke-width:1}
+    .bore{fill:#f6f8f9;stroke:#1b2026;stroke-width:1.6}
+    .seq{fill:none;stroke:#0d5c6e;stroke-width:1.6;marker-end:url(#ar)}
+    .lbl{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:14px;fill:#1b2026}
+    .sm{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:12px;fill:#5b6570}
+    .num{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:22px;font-weight:600;fill:#1b2026;text-anchor:middle}
+    .seqt{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:16px;font-weight:600;fill:#0d5c6e}
+  </style>
+  <!-- Carter de distribution -->
+  <rect class="f" x="90" y="110" width="70" height="170"/>
+  <text class="lbl" x="125" y="300" text-anchor="middle">Courroie de</text>
+  <text class="lbl" x="125" y="318" text-anchor="middle">distribution</text>
+  <!-- Bloc -->
+  <rect class="o" x="160" y="100" width="520" height="190"/>
+  <g>
+    <circle class="bore" cx="225" cy="195" r="52"/>
+    <circle class="bore" cx="355" cy="195" r="52"/>
+    <circle class="bore" cx="485" cy="195" r="52"/>
+    <circle class="bore" cx="615" cy="195" r="52"/>
+    <text class="num" x="225" y="203">1</text>
+    <text class="num" x="355" y="203">2</text>
+    <text class="num" x="485" y="203">3</text>
+    <text class="num" x="615" y="203">4</text>
+  </g>
+  <!-- Boîte -->
+  <path class="f" d="M680 120 L760 90 L800 90 L800 300 L760 300 L680 270 Z"/>
+  <text class="lbl" x="770" y="330" text-anchor="middle">Boîte de vitesses</text>
+  <!-- Séquence d'allumage -->
+  <path class="seq" d="M225 135 C280 60 420 60 478 130"/>
+  <path class="seq" d="M500 140 C530 110 580 110 605 135"/>
+  <path class="seq" d="M610 255 C560 330 420 330 365 260"/>
+  <text class="seqt" x="300" y="60">Ordre d’allumage : 1 – 3 – 4 – 2</text>
+  <!-- Repère avant -->
+  <path class="d" d="M420 345 V385" marker-end="url(#ak)"/>
+  <text class="lbl" x="432" y="380">Avant du véhicule</text>
+  <text class="sm" x="40" y="410">Schéma de principe, non à l’échelle. Position du cylindre n° 1 côté distribution : convention Honda, à confirmer.</text>
+</svg>

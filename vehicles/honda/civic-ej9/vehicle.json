@@ -1,0 +1,418 @@
+{
+  "description": "Manuel d’atelier de la Honda Civic EJ9, hayon 3 portes européen à moteur 1,4 litre D14.",
+  "disclaimer": "Documentation indépendante constituée à partir de sources publiques citées page par page. Les valeurs « Plateforme » viennent du manuel du propriétaire Honda de la Civic 1999 US (même génération) ; les valeurs « Non vérifié » d’une source unique ou contradictoire. Les rubriques sans source fiable sont signalées « À compléter » : rien n’y a été inventé.",
+  "keyFacts": [
+    {
+      "label": "Code châssis",
+      "value": "EJ9",
+      "confidence": "verified",
+      "source": "wiki-civic6"
+    },
+    {
+      "label": "Moteurs",
+      "value": "D14A3, D14A4, D14Z1, D14Z2 — 1 396 cm³",
+      "confidence": "verified",
+      "source": "wiki-d-engine"
+    },
+    {
+      "label": "Puissance",
+      "value": "75 PS (1.4i) / 90 PS (1.4iS)",
+      "confidence": "verified",
+      "source": "wiki-d-engine"
+    },
+    {
+      "label": "Boîtes",
+      "value": "Manuelle 5 rapports S40, automatique 4 rapports S4PA",
+      "confidence": "verified",
+      "source": "wiki-d-engine"
+    },
+    {
+      "label": "Empattement",
+      "value": "2 620 mm",
+      "confidence": "verified",
+      "source": "ej9ru"
+    },
+    {
+      "label": "Longueur",
+      "value": "4 171 à 4 190 mm selon les sources",
+      "confidence": "unverified",
+      "source": "ej9ru"
+    }
+  ],
+  "sources": {
+    "honda-om-1999": {
+      "title": "1999 Civic Sedan — Online Reference Owner’s Manual",
+      "publisher": "American Honda Motor Co.",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/om/CV9999/CV9999MAINIDX.pdf",
+      "kind": "manufacturer",
+      "note": "Manuel du propriétaire officiel, marché US, même génération que l’EJ9 (moteurs D16). Utilisé pour les procédures d’entretien courant ; valeurs à confirmer sur EJ9. Texte reformulé, non reproduit."
+    },
+    "ej9ru": {
+      "title": "Technical information EJ9 : 1.4i D14A3 et D14A4 1.4iS",
+      "publisher": "EJ9.RU (club de propriétaires)",
+      "url": "https://www.ej9.ru/en/art/technical_information",
+      "kind": "community",
+      "note": "Page consultée le 7 décembre 2026."
+    },
+    "wiki-d-engine": {
+      "title": "Honda D engine",
+      "publisher": "Wikipedia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Honda_D_engine",
+      "kind": "reference",
+      "note": "Entrées D14A3, D14A4, D14Z1, D14Z2. Consultée le 7 décembre 2026."
+    },
+    "wiki-civic6": {
+      "title": "Honda Civic (sixth generation)",
+      "publisher": "Wikipedia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_(sixth_generation)",
+      "kind": "reference",
+      "note": "Consultée le 7 décembre 2026."
+    },
+    "encycarpedia": {
+      "title": "Honda Civic 1.4i S specs (1996–2000), hatch",
+      "publisher": "encyCARpedia",
+      "url": "https://www.encycarpedia.com/honda/96-civic-1-4i-s-hatch",
+      "kind": "reference"
+    },
+    "carpros-obd1": {
+      "title": "Honda OBD1 code retrieval procedure and definition table",
+      "publisher": "2CarPros",
+      "url": "https://2carpros.com/articles/honda-car-1990-1995-obd1-code-retrieval-procedure-and-definition-table",
+      "kind": "community"
+    },
+    "danny-obd1": {
+      "title": "Honda OBD1 codes",
+      "publisher": "Danny’s Engine Portal",
+      "url": "https://dannysengineportal.com/honda-obd1-codes/",
+      "kind": "community"
+    },
+    "honda-sm-9600": {
+      "title": "Honda Civic 1996-2000 Service Manual",
+      "publisher": "American Honda Motor Co. (consulté sur ManualsLib)",
+      "url": "https://www.manualslib.com/manual/464698/Honda-Civic.html",
+      "kind": "manufacturer",
+      "note": "Manuel d’atelier officiel, marché US, même génération que l’EJ9 (moteurs D16Y, boîte S40). Les numéros de page sont indiqués dans les notes. Valeurs moteur données au niveau « Plateforme » : à confirmer pour les moteurs D14. Texte reformulé, aucune planche reproduite."
+    },
+    "ej9ru-valves": {
+      "title": "Регулировка клапанов (réglage des soupapes) D14",
+      "publisher": "EJ9.RU (club de propriétaires)",
+      "url": "https://www.ej9.ru/art/valve_clearances",
+      "kind": "community",
+      "note": "Jeux aux soupapes des D14A3 / D14A4. Consultée le 7 décembre 2026."
+    },
+    "ej9ru-fuses": {
+      "title": "Схемы предохранителей (schémas des fusibles)",
+      "publisher": "EJ9.RU (club de propriétaires)",
+      "url": "https://www.ej9.ru/advice/fuses",
+      "kind": "community",
+      "note": "Liste commune aux Civic européennes de 6e génération, toutes carrosseries. Consultée le 7 décembre 2026."
+    },
+    "ej9ru-faults": {
+      "title": "Болезни Honda Civic (défauts courants)",
+      "publisher": "EJ9.RU (club de propriétaires)",
+      "url": "https://www.ej9.ru/art/bolezni",
+      "kind": "community",
+      "note": "Retours d’expérience de propriétaires. Consultée le 7 décembre 2026."
+    },
+    "ej9ru-wheels": {
+      "title": "Размеры дисков (колес) Civic (dimensions des jantes)",
+      "publisher": "EJ9.RU (club de propriétaires)",
+      "url": "https://www.ej9.ru/art/disk",
+      "kind": "community",
+      "note": "Fixation des roues et pressions recopiées par la source depuis l’étiquette de portière. Consultée le 7 décembre 2026."
+    }
+  },
+  "categories": [
+    {
+      "id": "general",
+      "title": "Informations générales",
+      "icon": "cat-general",
+      "children": [
+        {
+          "id": "n-gen-identification",
+          "title": "Identification du véhicule",
+          "page": "gen-identification"
+        },
+        {
+          "id": "n-gen-specifications",
+          "title": "Caractéristiques techniques",
+          "page": "gen-specifications"
+        },
+        {
+          "id": "n-gen-dimensions",
+          "title": "Dimensions et masses",
+          "page": "gen-dimensions"
+        },
+        {
+          "id": "n-gen-fluids",
+          "title": "Liquides et capacités",
+          "page": "gen-fluids"
+        },
+        {
+          "id": "n-gen-torque",
+          "title": "Couples de serrage",
+          "page": "gen-torque"
+        },
+        {
+          "id": "n-gen-maintenance",
+          "title": "Entretien périodique",
+          "page": "gen-maintenance"
+        },
+        {
+          "id": "n-gen-safety",
+          "title": "Précautions de sécurité",
+          "page": "gen-safety"
+        }
+      ]
+    },
+    {
+      "id": "engine",
+      "title": "Moteur",
+      "icon": "cat-engine",
+      "children": [
+        {
+          "id": "engine-mech",
+          "title": "Mécanique",
+          "children": [
+            {
+              "id": "n-eng-overview",
+              "title": "Bloc moteur D14",
+              "page": "eng-overview"
+            },
+            {
+              "id": "n-eng-cylinder-head",
+              "title": "Culasse et soupapes",
+              "page": "eng-cylinder-head"
+            },
+            {
+              "id": "n-eng-timing",
+              "title": "Distribution",
+              "page": "eng-timing"
+            },
+            {
+              "id": "n-eng-removal",
+              "title": "Dépose et repose du moteur",
+              "page": "eng-removal"
+            }
+          ]
+        },
+        {
+          "id": "engine-systems",
+          "title": "Circuits",
+          "children": [
+            {
+              "id": "n-eng-lubrication",
+              "title": "Lubrification et vidange",
+              "page": "eng-lubrication"
+            },
+            {
+              "id": "n-eng-cooling",
+              "title": "Refroidissement",
+              "page": "eng-cooling"
+            },
+            {
+              "id": "n-eng-intake",
+              "title": "Admission et filtre à air",
+              "page": "eng-intake"
+            },
+            {
+              "id": "n-eng-exhaust",
+              "title": "Échappement et dépollution",
+              "page": "eng-exhaust"
+            },
+            {
+              "id": "n-eng-fuel",
+              "title": "Alimentation en carburant",
+              "page": "eng-fuel"
+            },
+            {
+              "id": "n-eng-ignition",
+              "title": "Allumage et bougies",
+              "page": "eng-ignition"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transmission",
+      "title": "Transmission",
+      "icon": "cat-transmission",
+      "children": [
+        {
+          "id": "n-tr-manual",
+          "title": "Boîte manuelle S40",
+          "page": "tr-manual"
+        },
+        {
+          "id": "n-tr-automatic",
+          "title": "Boîte automatique S4PA",
+          "page": "tr-automatic"
+        },
+        {
+          "id": "n-tr-clutch",
+          "title": "Embrayage",
+          "page": "tr-clutch"
+        },
+        {
+          "id": "n-tr-differential",
+          "title": "Différentiel",
+          "page": "tr-differential"
+        },
+        {
+          "id": "n-tr-driveshafts",
+          "title": "Arbres de transmission",
+          "page": "tr-driveshafts"
+        }
+      ]
+    },
+    {
+      "id": "chassis",
+      "title": "Châssis et suspension",
+      "icon": "cat-chassis",
+      "children": [
+        {
+          "id": "n-ch-front-suspension",
+          "title": "Suspension avant",
+          "page": "ch-front-suspension"
+        },
+        {
+          "id": "n-ch-rear-suspension",
+          "title": "Suspension arrière",
+          "page": "ch-rear-suspension"
+        },
+        {
+          "id": "n-ch-steering",
+          "title": "Direction",
+          "page": "ch-steering"
+        },
+        {
+          "id": "n-ch-brakes",
+          "title": "Freinage",
+          "page": "ch-brakes"
+        },
+        {
+          "id": "n-ch-wheels",
+          "title": "Roues et pneumatiques",
+          "page": "ch-wheels"
+        }
+      ]
+    },
+    {
+      "id": "electrical",
+      "title": "Électricité",
+      "icon": "cat-electrical",
+      "children": [
+        {
+          "id": "n-el-wiring",
+          "title": "Schémas électriques",
+          "page": "el-wiring"
+        },
+        {
+          "id": "n-el-battery",
+          "title": "Batterie et démarrage de secours",
+          "page": "el-battery"
+        },
+        {
+          "id": "n-el-charging",
+          "title": "Alternateur et charge",
+          "page": "el-charging"
+        },
+        {
+          "id": "n-el-starting",
+          "title": "Démarreur",
+          "page": "el-starting"
+        },
+        {
+          "id": "n-el-lighting",
+          "title": "Éclairage",
+          "page": "el-lighting"
+        },
+        {
+          "id": "n-el-fuses",
+          "title": "Fusibles et relais",
+          "page": "el-fuses"
+        },
+        {
+          "id": "n-el-sensors",
+          "title": "Capteurs de gestion moteur",
+          "page": "el-sensors"
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "title": "Carrosserie et habitacle",
+      "icon": "cat-body",
+      "children": [
+        {
+          "id": "n-body-doors",
+          "title": "Portes",
+          "page": "body-doors"
+        },
+        {
+          "id": "n-body-glass",
+          "title": "Vitres",
+          "page": "body-glass"
+        },
+        {
+          "id": "n-body-dashboard",
+          "title": "Tableau de bord",
+          "page": "body-dashboard"
+        },
+        {
+          "id": "n-body-seats",
+          "title": "Sièges",
+          "page": "body-seats"
+        },
+        {
+          "id": "n-body-trim",
+          "title": "Garnitures",
+          "page": "body-trim"
+        },
+        {
+          "id": "n-body-locking",
+          "title": "Système de verrouillage",
+          "page": "body-locking"
+        },
+        {
+          "id": "n-body-care",
+          "title": "Entretien et anticorrosion",
+          "page": "body-care"
+        }
+      ]
+    },
+    {
+      "id": "diagnostic",
+      "title": "Diagnostic",
+      "icon": "cat-diagnostic",
+      "children": [
+        {
+          "id": "n-diag-self-test",
+          "title": "Lecture des codes défaut",
+          "page": "diag-self-test"
+        },
+        {
+          "id": "n-diag-codes",
+          "title": "Table des codes défaut",
+          "page": "diag-codes"
+        },
+        {
+          "id": "n-diag-warning-lamps",
+          "title": "Témoins d’alerte",
+          "page": "diag-warning-lamps"
+        },
+        {
+          "id": "n-diag-no-start",
+          "title": "Le moteur ne démarre pas",
+          "page": "diag-no-start"
+        },
+        {
+          "id": "n-diag-overheating",
+          "title": "Surchauffe moteur",
+          "page": "diag-overheating"
+        }
+      ]
+    }
+  ]
+}

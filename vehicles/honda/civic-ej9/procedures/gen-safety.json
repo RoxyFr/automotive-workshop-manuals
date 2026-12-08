@@ -1,0 +1,98 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "gen-safety",
+  "title": "Précautions de sécurité",
+  "summary": "Règles à respecter avant toute intervention sur le véhicule.",
+  "keywords": [
+    "sécurité",
+    "monoxyde de carbone",
+    "brûlure",
+    "batterie",
+    "incendie",
+    "chandelles",
+    "cric",
+    "protection"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "kind": "warning",
+      "text": "Avant toute intervention : véhicule sur sol plat, frein de stationnement serré, moteur arrêté, sauf indication contraire de la procédure."
+    },
+    {
+      "type": "table",
+      "caption": "Risques et précautions",
+      "columns": [
+        "Risque",
+        "Précaution"
+      ],
+      "rows": [
+        [
+          "Intoxication au monoxyde de carbone",
+          {
+            "value": "Ne faire tourner le moteur que dans un local correctement ventilé.",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Brûlures",
+          {
+            "value": "Laisser refroidir le moteur et l’échappement avant de toucher une pièce. Ne jamais ouvrir le bouchon de radiateur moteur chaud.",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Pièces en mouvement",
+          {
+            "value": "Ne pas faire tourner le moteur si la procédure ne le demande pas.",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Incendie, explosion",
+          {
+            "value": "Nettoyer les pièces avec un dégraissant du commerce, jamais avec de l’essence. Tenir flammes, étincelles et cigarettes à l’écart de la batterie et du circuit de carburant.",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Batterie",
+          {
+            "value": "Elle dégage de l’hydrogène explosif. Porter des lunettes et des vêtements de protection ; débrancher la borne négative en premier et la rebrancher en dernier.",
+            "source": "honda-om-1999"
+          }
+        ],
+        [
+          "Projection",
+          {
+            "value": "Porter une protection oculaire près de la batterie ou en utilisant de l’air comprimé.",
+            "source": "honda-om-1999"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "caution",
+      "text": "Le véhicule équipé d’ABS comporte un capteur et un faisceau à chaque roue : ne pas les endommager lors du nettoyage sous caisse ou des interventions sur les trains roulants."
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "title": "Points de levage",
+      "text": "Les points de levage et de pose sur chandelles de l’EJ9 n’ont pas été trouvés dans une source fiable."
+    }
+  ],
+  "related": [
+    "el-battery",
+    "eng-cooling",
+    "ch-wheels"
+  ],
+  "sources": [
+    "honda-om-1999"
+  ],
+  "todo": [
+    "Points de levage (cric, pont, chandelles)."
+  ]
+}

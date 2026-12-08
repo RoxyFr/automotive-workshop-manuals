@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-labelledby="t">
+  <title id="t">Ordre de serrage en croix des quatre écrous de roue</title>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#0d5c6e"/></marker>
+  </defs>
+  <style>
+    .tyre{fill:#2a3036}
+    .rim{fill:#f3f5f6;stroke:#1b2026;stroke-width:1.8}
+    .d{fill:none;stroke:#1b2026;stroke-width:1.1}
+    .nut{fill:#ffffff;stroke:#1b2026;stroke-width:1.8}
+    .seq{fill:none;stroke:#0d5c6e;stroke-width:2;marker-end:url(#ar)}
+    .n{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:18px;font-weight:600;fill:#0d5c6e;text-anchor:middle}
+    .lbl{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:14px;fill:#1b2026}
+    .tq{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:16px;font-weight:600;fill:#0d5c6e}
+    .sm{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:12px;fill:#5b6570}
+  </style>
+  <g transform="translate(300 220)">
+    <circle class="tyre" r="190"/>
+    <circle class="rim" r="130"/>
+    <circle class="d" r="112"/>
+    <circle class="d" r="34"/>
+    <circle class="d" r="20"/>
+    <!-- écrous à 90° -->
+    <g><polygon class="nut" points="0,-90 13,-82.5 13,-67.5 0,-60 -13,-67.5 -13,-82.5"/></g>
+    <g><polygon class="nut" points="0,60 13,67.5 13,82.5 0,90 -13,82.5 -13,67.5"/></g>
+    <g><polygon class="nut" points="60,0 67.5,-13 82.5,-13 90,0 82.5,13 67.5,13"/></g>
+    <g><polygon class="nut" points="-90,0 -82.5,-13 -67.5,-13 -60,0 -67.5,13 -82.5,13"/></g>
+    <!-- numéros -->
+    <text class="n" x="0" y="-102">1</text>
+    <text class="n" x="0" y="117">2</text>
+    <text class="n" x="111" y="6">3</text>
+    <text class="n" x="-111" y="6">4</text>
+    <!-- séquence -->
+    <path class="seq" d="M8 -56 L8 52"/>
+    <path class="seq" d="M18 52 C40 30 50 15 56 8"/>
+    <path class="seq" d="M56 -6 L-52 -6"/>
+  </g>
+  <text class="lbl" x="560" y="140">Ordre de serrage : 1 → 2 → 3 → 4</text>
+  <text class="lbl" x="560" y="170">1. Approcher les quatre écrous à la main.</text>
+  <text class="lbl" x="560" y="194">2. Serrer en croix, en plusieurs passes.</text>
+  <text class="lbl" x="560" y="218">3. Passe finale au couple, même ordre.</text>
+  <text class="tq" x="560" y="262">Couple final : 108 N·m</text>
+  <text class="sm" x="560" y="282">Valeur plateforme (Civic 1999 US), à confirmer sur EJ9.</text>
+  <text class="sm" x="40" y="428">Schéma de principe, non à l’échelle.</text>
+</svg>

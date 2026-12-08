@@ -1,0 +1,60 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "eng-intake",
+  "title": "Admission et filtre à air",
+  "summary": "Remplacement de l’élément de filtre à air.",
+  "keywords": [
+    "filtre à air",
+    "boîtier de filtre",
+    "admission",
+    "papillon",
+    "boîtier papillon",
+    "collecteur d’admission"
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "text": "L’élément filtrant se trouve dans le boîtier de filtre à air, dans le compartiment moteur. Le remplacer selon le plan d’entretien."
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Dégrafer les clips du couvercle du boîtier de filtre et retirer le couvercle.",
+          "note": "Le nombre de clips et l’emplacement du boîtier varient selon les versions ; non confirmés sur EJ9."
+        },
+        {
+          "text": "Retirer l’élément usagé."
+        },
+        {
+          "text": "Nettoyer l’intérieur du boîtier avec un chiffon humide."
+        },
+        {
+          "text": "Mettre en place l’élément neuf."
+        },
+        {
+          "text": "Reposer le couvercle et réagrafer les clips."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "text": "D’après Wikipedia, sur les moteurs 75 PS (D14A3, D14Z1), un joint de boîtier papillon spécifique limite l’admission par rapport aux versions 90 PS. Non recoupé."
+    }
+  ],
+  "related": [
+    "eng-fuel",
+    "gen-maintenance"
+  ],
+  "sources": [
+    "honda-om-1999",
+    "wiki-d-engine"
+  ],
+  "todo": [
+    "Référence de l’élément filtrant EJ9.",
+    "Vue d’ensemble du circuit d’admission."
+  ]
+}

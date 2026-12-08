@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450" viewBox="0 0 900 450" role="img" aria-labelledby="t">
+  <title id="t">Emplacement des boîtes à fusibles (vue de dessus, conduite à gauche)</title>
+  <defs>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#1b2026"/></marker>
+  </defs>
+  <style>
+    .o{fill:#ffffff;stroke:#1b2026;stroke-width:1.8;stroke-linejoin:round}
+    .d{fill:none;stroke:#1b2026;stroke-width:1}
+    .glass{fill:#e3e9ec;stroke:#1b2026;stroke-width:1.2}
+    .box{fill:#0d5c6e;stroke:#0d5c6e}
+    .boxd{fill:#ffffff;stroke:#0d5c6e;stroke-width:2;stroke-dasharray:4 3}
+    .bat{fill:#e9edf0;stroke:#1b2026;stroke-width:1.4}
+    .lead{fill:none;stroke:#0d5c6e;stroke-width:1.2}
+    .call circle{fill:#fff;stroke:#0d5c6e;stroke-width:1.6}.call text{font-family:'IBM Plex Sans',Arial,sans-serif;font-size:13px;font-weight:600;text-anchor:middle;fill:#0d5c6e}
+    .lbl{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:14px;fill:#1b2026}
+    .sm{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:12px;fill:#5b6570}
+  </style>
+  <!-- Caisse vue de dessus, avant à gauche -->
+  <g transform="translate(90 70)">
+    <path class="o" d="M30 20 C10 40 0 90 0 140 C0 190 10 240 30 260 L560 268 C600 266 620 240 624 200 L624 80 C620 40 600 14 560 12 Z"/>
+    <path class="d" d="M190 18 L196 262"/>
+    <path class="glass" d="M200 34 C220 60 226 100 226 140 C226 180 220 220 200 246 L260 240 C270 200 272 170 272 140 C272 110 270 80 260 40 Z"/>
+    <path class="glass" d="M520 40 C540 80 544 110 544 140 C544 170 540 200 520 240 L566 236 C578 200 580 170 580 140 C580 110 578 80 566 44 Z"/>
+    <!-- volant à gauche du véhicule (en haut sur cette vue) -->
+    <circle class="d" cx="300" cy="80" r="26"/>
+    <text class="sm" x="330" y="56">Volant</text>
+    <!-- Batterie -->
+    <rect class="bat" x="120" y="44" width="50" height="38"/>
+    <text class="sm" x="122" y="40">Batterie</text>
+    <!-- 1 boîte intérieure, sous planche de bord côté conducteur -->
+    <rect class="boxd" x="228" y="70" width="34" height="26"/>
+    <!-- 2 compartiment moteur, à côté de la batterie -->
+    <rect class="box" x="122" y="92" width="38" height="24"/>
+    <!-- 3 ABS côté passager -->
+    <rect class="box" x="130" y="196" width="34" height="22"/>
+    <path d="M-40 140 H-6" class="d" marker-end="url(#ak)"/>
+    <text class="sm" x="-70" y="128">Avant</text>
+  </g>
+  <path class="lead" d="M335 140 L335 50"/><g class="call" transform="translate(335 36)"><circle r="13"/><text y="4.5">1</text></g>
+  <path class="lead" d="M212 174 H160 V380"/><g class="call" transform="translate(160 394)"><circle r="13"/><text y="4.5">2</text></g>
+  <path class="lead" d="M254 287 L330 360"/><g class="call" transform="translate(342 370)"><circle r="13"/><text y="4.5">3</text></g>
+  <text class="lbl" x="358" y="41">1 : sous la planche de bord, côté conducteur</text>
+  <text class="lbl" x="460" y="390">2 : compartiment moteur, près de la batterie · 3 : boîte ABS (si équipé)</text>
+  <text class="sm" x="40" y="436">Plan de principe d’après la Civic 1999 US (conduite à gauche). Emplacements non confirmés sur EJ9.</text>
+</svg>

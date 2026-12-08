@@ -1,0 +1,49 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "ch-steering",
+  "title": "Direction",
+  "summary": "Direction assistée : contrôle du niveau de liquide.",
+  "keywords": [
+    "direction",
+    "direction assistée",
+    "crémaillère",
+    "PSF",
+    "pompe de direction",
+    "rotule de direction"
+  ],
+  "blocks": [
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Contrôler le niveau moteur froid, sur le côté du réservoir (bouchon rouge)."
+        },
+        {
+          "text": "Le niveau doit se situer entre UPPER LEVEL et LOWER LEVEL. En dessous du repère inférieur, compléter jusqu’au repère supérieur avec du liquide Honda PSF."
+        },
+        {
+          "text": "Un niveau bas peut signaler une fuite : faire contrôler le circuit rapidement."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "caution",
+      "text": "Maintenir le volant en butée à gauche ou à droite peut endommager la pompe de direction assistée."
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Dépose de la crémaillère, réglages et couples de serrage non documentés."
+    }
+  ],
+  "related": [
+    "gen-fluids",
+    "ch-front-suspension"
+  ],
+  "sources": [
+    "honda-om-1999"
+  ]
+}

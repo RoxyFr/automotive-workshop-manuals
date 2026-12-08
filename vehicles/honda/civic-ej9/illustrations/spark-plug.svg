@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="t">
+  <title id="t">Bougie d’allumage : électrodes et mesure de l’écartement</title>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 Z" fill="#0d5c6e"/></marker>
+  </defs>
+  <style>
+    .o{fill:#ffffff;stroke:#1b2026;stroke-width:1.8;stroke-linejoin:round}
+    .f{fill:#e9edf0;stroke:#1b2026;stroke-width:1.6;stroke-linejoin:round}
+    .cer{fill:#f7f4ee;stroke:#1b2026;stroke-width:1.6}
+    .d{fill:none;stroke:#1b2026;stroke-width:1}
+    .dim{stroke:#0d5c6e;stroke-width:1.4;fill:none;marker-start:url(#ar);marker-end:url(#ar)}
+    .lead{fill:none;stroke:#1b2026;stroke-width:.9}
+    .call circle{fill:#fff;stroke:#1b2026;stroke-width:1.4}.call text{font-family:'IBM Plex Sans',Arial,sans-serif;font-size:13px;font-weight:600;text-anchor:middle;fill:#1b2026}
+    .lbl{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:14px;fill:#1b2026}
+    .sm{font-family:'IBM Plex Sans',Arial,Helvetica,sans-serif;font-size:12px;fill:#5b6570}
+  </style>
+  <!-- Vue d'ensemble -->
+  <g transform="translate(140 40)">
+    <rect class="cer" x="-14" y="0" width="28" height="90"/>
+    <path class="d" d="M-14 20 H14 M-14 30 H14 M-14 40 H14"/>
+    <path class="f" d="M-24 90 H24 V140 H-24 Z"/>
+    <path class="f" d="M-18 140 H18 V230 H-18 Z"/>
+    <path class="d" d="M-18 150 L18 156 M-18 160 L18 166 M-18 170 L18 176 M-18 180 L18 186 M-18 190 L18 196 M-18 200 L18 206 M-18 210 L18 216"/>
+    <rect class="o" x="-3" y="230" width="6" height="22"/>
+    <path class="o" d="M-14 230 V262 H6" fill="none"/>
+    <text class="sm" x="-60" y="300">Vue d’ensemble</text>
+    <rect x="-34" y="218" width="68" height="54" fill="none" stroke="#0d5c6e" stroke-dasharray="4 3"/>
+  </g>
+  <path d="M174 250 L420 120" stroke="#0d5c6e" stroke-dasharray="4 3" fill="none"/>
+  <!-- Détail agrandi -->
+  <g transform="translate(560 60)">
+    <path class="f" d="M-120 0 H120 V60 H-120 Z"/>
+    <path class="cer" d="M-40 60 H40 L30 110 H-30 Z"/>
+    <rect class="o" x="-11" y="110" width="22" height="70"/>
+    <!-- électrode de masse en L -->
+    <path class="o" d="M-120 60 V240 H22 V218 H-98 V60 Z"/>
+    <!-- écartement -->
+    <line class="dim" x1="50" y1="180" x2="50" y2="218"/>
+    <path class="d" d="M11 180 H62 M22 218 H62" stroke-dasharray="3 3"/>
+    <!-- cale -->
+    <rect x="-60" y="190" width="140" height="10" fill="#d4dbe0" stroke="#1b2026" stroke-width="1" transform="rotate(0)"/>
+  </g>
+  <path class="lead" d="M560 220 L700 300"/><g class="call" transform="translate(712 306)"><circle r="12"/><text y="4.5">1</text></g>
+  <path class="lead" d="M470 300 L470 345"/><g class="call" transform="translate(470 358)"><circle r="12"/><text y="4.5">2</text></g>
+  <path class="lead" d="M610 240 L760 210"/><g class="call" transform="translate(774 207)"><circle r="12"/><text y="4.5">3</text></g>
+  <text class="sm" x="40" y="400">Schéma de principe, non à l’échelle. Valeur d’écartement du D14 non documentée : ne pas utiliser la valeur d’un autre moteur.</text>
+</svg>

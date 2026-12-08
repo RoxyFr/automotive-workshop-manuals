@@ -1,0 +1,28 @@
+{
+  "status": "missing",
+  "updated": "2026-12-07",
+  "id": "body-glass",
+  "title": "Vitres",
+  "summary": "Lève-vitres et vitrages.",
+  "todo": [
+    "Dépose du lève-vitre et de la vitre de porte.",
+    "Remplacement du hayon vitré."
+  ],
+  "keywords": [
+    "vitre",
+    "lève-vitre",
+    "pare-brise",
+    "lunette arrière",
+    "mécanisme"
+  ],
+  "related": [
+    "body-care"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Aucune source publique fiable et réutilisable n’a été trouvée pour cette rubrique. Elle reste à documenter ; rien n’a été inventé pour la remplir."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "eng-exhaust",
+  "title": "Échappement et dépollution",
+  "summary": "Catalyseur et sondes lambda.",
+  "keywords": [
+    "échappement",
+    "catalyseur",
+    "sonde lambda",
+    "sonde à oxygène",
+    "dépollution",
+    "Euro 2"
+  ],
+  "blocks": [
+    {
+      "type": "specs",
+      "items": [
+        {
+          "label": "Norme de dépollution",
+          "value": "Euro 2",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        },
+        {
+          "label": "Catalyseur",
+          "value": "Oui",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        },
+        {
+          "label": "Sondes lambda",
+          "value": "1 (phase 1) ; 2 (phase restylée 1999–2001)",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "missing",
+      "text": "Implantation de la ligne d’échappement, couples de serrage et procédure de remplacement non documentés."
+    }
+  ],
+  "related": [
+    "el-sensors",
+    "diag-codes"
+  ],
+  "sources": [
+    "ej9ru"
+  ],
+  "todo": [
+    "Vue éclatée de la ligne d’échappement.",
+    "Couples de serrage des sondes lambda et des brides."
+  ]
+}

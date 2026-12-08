@@ -1,0 +1,242 @@
+{
+  "status": "partial",
+  "updated": "2026-12-07",
+  "id": "ch-brakes",
+  "title": "Freinage",
+  "summary": "Cotes d’usure, couples, purge et contrôle des freins.",
+  "keywords": [
+    "ABS",
+    "DOT 3",
+    "disque",
+    "frein",
+    "freinage",
+    "liquide de frein",
+    "maître-cylindre",
+    "plaquette",
+    "plaquettes",
+    "purge",
+    "tambour",
+    "usure",
+    "étrier"
+  ],
+  "blocks": [
+    {
+      "type": "specs",
+      "items": [
+        {
+          "label": "Freins avant",
+          "value": "Disques ventilés, Ø 240 mm ou 262 mm selon version",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        },
+        {
+          "label": "Freins arrière",
+          "value": "Tambours",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        },
+        {
+          "label": "ABS",
+          "value": "En option",
+          "confidence": "unverified",
+          "source": "ej9ru"
+        },
+        {
+          "label": "Circuit",
+          "value": "Double circuit",
+          "confidence": "platform",
+          "source": "honda-om-1999"
+        },
+        {
+          "label": "Liquide",
+          "value": "Honda DOT 3 (DOT 4 en dépannage ; DOT 5 interdit)",
+          "confidence": "platform",
+          "source": "honda-om-1999"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "source": "honda-om-1999",
+      "items": [
+        {
+          "text": "Contrôler mensuellement le niveau dans le réservoir de liquide de frein (bouchon gris) : entre MIN et MAX."
+        },
+        {
+          "text": "Un niveau au repère MIN ou en dessous signale un besoin d’intervention : faire rechercher une fuite ou des plaquettes usées."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "warning",
+      "text": "Si la pédale s’enfonce plus que d’habitude, le système fonctionne sur un seul circuit : distances d’arrêt fortement allongées. Ralentir avec le frein moteur, s’arrêter en sécurité et faire remorquer le véhicule."
+    },
+    {
+      "type": "specs",
+      "caption": "Cotes d’usure",
+      "items": [
+        {
+          "label": "Épaisseur du disque avant",
+          "value": "20,9 – 21,8 mm (limite de rectification 19,0 mm)",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 64. Même génération de châssis."
+        },
+        {
+          "label": "Voile du disque avant",
+          "value": "0,10 mm maxi",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Mesuré à 10 mm du bord, roue maintenue par ses écrous serrés à 108 N·m avec rondelles. Manuel d’atelier Honda US, p. 1164. Même génération de châssis."
+        },
+        {
+          "label": "Parallélisme du disque avant",
+          "value": "0,015 mm maxi",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 1164. Même génération de châssis."
+        },
+        {
+          "label": "Plaquettes avant",
+          "value": "9,5 – 10,5 mm (limite 1,6 mm)",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Étrier type 5410. Manuel d’atelier Honda US, p. 64. Même génération de châssis."
+        },
+        {
+          "label": "Tambour arrière : diamètre intérieur",
+          "value": "200 mm (limite 201 mm)",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 64. Même génération de châssis."
+        },
+        {
+          "label": "Garniture de frein arrière (tambour)",
+          "value": "4,0 mm (limite 2,0 mm)",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 64. Même génération de châssis."
+        },
+        {
+          "label": "Disque arrière (versions à disques)",
+          "value": "8,9 – 9,1 mm (limite 8,0 mm)",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 64. Même génération de châssis."
+        },
+        {
+          "label": "Plaquettes arrière (versions à disques)",
+          "value": "7,0 – 8,0 mm (limite 1,6 mm)",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 64. Même génération de châssis."
+        },
+        {
+          "label": "Hauteur de pédale (boîte manuelle)",
+          "value": "156,5 mm",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 64. Même génération de châssis."
+        },
+        {
+          "label": "Garde de pédale",
+          "value": "1 – 5 mm",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 64. Même génération de châssis."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "text": "La plaquette intérieure avant porte un témoin d’usure qui frotte contre le disque et émet un crissement quand la limite approche."
+    },
+    {
+      "type": "torque",
+      "caption": "Couples de serrage",
+      "items": [
+        {
+          "fastener": "Vis de support d’étrier avant (M12)",
+          "nm": "108",
+          "kgfm": "11,0",
+          "lbfft": "80",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 1136. Même génération de châssis."
+        },
+        {
+          "fastener": "Vis d’étrier avant (type 5410)",
+          "nm": "32",
+          "kgfm": "3,3",
+          "lbfft": "24",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 1166. Même génération de châssis."
+        },
+        {
+          "fastener": "Vis de purge avant",
+          "nm": "9",
+          "kgfm": "0,9",
+          "lbfft": "6,5",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 1168. Même génération de châssis."
+        },
+        {
+          "fastener": "Vis de purge arrière, tambour",
+          "nm": "7",
+          "kgfm": "0,7",
+          "lbfft": "5,1",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 1168. Même génération de châssis."
+        },
+        {
+          "fastener": "Vis de purge arrière, disque",
+          "nm": "9",
+          "kgfm": "0,9",
+          "lbfft": "6,5",
+          "confidence": "platform",
+          "source": "honda-sm-9600",
+          "note": "Manuel d’atelier Honda US, p. 1168. Même génération de châssis."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Purger le circuit"
+    },
+    {
+      "type": "steps",
+      "source": "honda-sm-9600",
+      "items": [
+        {
+          "text": "Remplir le réservoir jusqu’au repère MAX avec du liquide Honda DOT 3 neuf, et le maintenir à ce niveau pendant toute la purge."
+        },
+        {
+          "text": "Purger chaque roue dans cet ordre : 1. arrière droite, 2. avant gauche, 3. arrière gauche, 4. avant droite.",
+          "note": "Purger jusqu’à ce que le liquide sorte sans bulles d’air."
+        },
+        {
+          "text": "Serrer les vis de purge au couple prescrit, puis contrôler la course de pédale avant de rouler."
+        }
+      ]
+    }
+  ],
+  "related": [
+    "gen-fluids",
+    "diag-warning-lamps",
+    "ch-wheels"
+  ],
+  "sources": [
+    "ej9ru",
+    "honda-om-1999",
+    "honda-sm-9600"
+  ],
+  "todo": [
+    "Diamètre des disques par version EJ9.",
+    "Procédure de remplacement des plaquettes illustrée."
+  ]
+}
